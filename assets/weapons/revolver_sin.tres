@@ -8,6 +8,7 @@
 [resource]
 script = ExtResource("3_f4jfr")
 id = "Revolver_Sin"
+identify = Array[String](["Revolver", "\"Older than you.\""])
 weapon_img = ExtResource("4_q8mfu")
 bullet = ExtResource("1_d2r4l")
 bullet_type = "Projectile"
@@ -19,4 +20,5 @@ clip_size = 6
 reload_time = 4.0
 aim_length = 50.0
 ready_audio = ExtResource("2_q8mfu")
+damage_level = 1
 metadata/_custom_type_script = "uid://bgp4l7nl10lfi"

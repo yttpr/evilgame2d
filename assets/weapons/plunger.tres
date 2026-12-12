@@ -8,6 +8,7 @@
 [resource]
 script = ExtResource("3_kotcq")
 id = "Plunger"
+identify = Array[String](["Plunger", "\"Don't be hesitant to share.\""])
 weapon_img = ExtResource("4_tkbko")
 bullet = ExtResource("1_tkbko")
 bullet_type = "Projectile"
@@ -19,4 +20,5 @@ clip_size = 6
 shot_delay = 0.25
 reload_time = 3.5
 ready_audio = ExtResource("2_ke5ex")
+damage_level = 2
 metadata/_custom_type_script = "uid://bgp4l7nl10lfi"

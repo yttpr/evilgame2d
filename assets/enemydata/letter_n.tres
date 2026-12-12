@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="EnemyData" format=3 uid="uid://bo413oyntdedd"]
+
+[ext_resource type="Script" uid="uid://r0bmhk8523kb" path="res://scripts/enemy/enemy_data.gd" id="1_6vkif"]
+[ext_resource type="Texture2D" uid="uid://bhubwknkj050o" path="res://sprites/enemies/EvilGame2D_Letter_N_WIP.png" id="1_lwol0"]
+
+[resource]
+script = ExtResource("1_6vkif")
+ID = "Letter_N"
+image = ExtResource("1_lwol0")
+health = 2
+danger = 1
+description = "\"Actions have consequences.\""
+special = "Only attacks when not at full health."
+metadata/_custom_type_script = "uid://r0bmhk8523kb"

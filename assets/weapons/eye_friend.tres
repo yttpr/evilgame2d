@@ -8,6 +8,7 @@
 [resource]
 script = ExtResource("3_1b5i2")
 id = "Eye_Friend"
+identify = Array[String](["Eye Friend", "\"They help me.\"", "Summons stationary turrets"])
 weapon_img = ExtResource("4_n14rt")
 bullet = ExtResource("1_n14rt")
 bullet_type = "Hitscan"
@@ -20,4 +21,6 @@ shot_delay = 0.2
 reload_time = 8.0
 ready_audio = ExtResource("2_n14rt")
 audio_mod = -6.0
+damage_level = 1
+special_info = "My little friends."
 metadata/_custom_type_script = "uid://bgp4l7nl10lfi"

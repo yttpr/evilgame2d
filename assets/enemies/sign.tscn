@@ -22,9 +22,11 @@ radius = 24.0
 size = Vector2(61, 111.5)
 
 [node name="Sign" type="CharacterBody2D" unique_id=1327791293 node_paths=PackedStringArray("sprites", "marker")]
-collision_layer = 544
+collision_layer = 33312
 collision_mask = 8
 script = ExtResource("1_aqhb8")
+ID = "Sign"
+Identify = Array[String](["Sign of the Dead", "\"What's done is done.\""])
 sprites = NodePath("image")
 HP = 20
 healthtype = "Sin"
@@ -55,7 +57,7 @@ script = ExtResource("6_5xuly")
 shape = SubResource("CircleShape2D_hv2lo")
 
 [node name="hitbox" type="Area2D" parent="." unique_id=340127500 node_paths=PackedStringArray("body")]
-collision_layer = 32
+collision_layer = 32800
 collision_mask = 4
 script = ExtResource("7_u7y7b")
 body = NodePath("..")

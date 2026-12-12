@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="EnemyData" format=3 uid="uid://bll0l2xo3l35y"]
+
+[ext_resource type="Texture2D" uid="uid://dkbexhqxcdh8y" path="res://sprites/enemies/EvilGame2d_foxtrot_WIP.png" id="1_5qp4m"]
+[ext_resource type="Script" uid="uid://r0bmhk8523kb" path="res://scripts/enemy/enemy_data.gd" id="1_er86s"]
+
+[resource]
+script = ExtResource("1_er86s")
+ID = "Foxtrot"
+image = ExtResource("1_5qp4m")
+health = 1
+danger = 1
+description = "\"One by one, two by two...\""
+special = "Attacks whenever any enemy is damaged."
+metadata/_custom_type_script = "uid://r0bmhk8523kb"

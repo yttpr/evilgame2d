@@ -7,10 +7,12 @@
 [resource]
 script = ExtResource("3_8slhm")
 id = "HexedScope"
+identify = Array[String](["Hexed Scope", "Increase all damage dealt by 1.", "On being damaged, un-loads the current weapon."])
 image = ExtResource("1_crulv")
 logic = ExtResource("2_crulv")
 addition_mod = Dictionary[String, float]({
 "GetDmgAmt": 1.0
 })
 cost_type = "Danger"
+description = "All shots deal 1 extra damage. Taking damage fully unloads the active weapon."
 metadata/_custom_type_script = "uid://dpfdpn0uv0xmi"

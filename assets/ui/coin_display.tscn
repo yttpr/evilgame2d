@@ -3,6 +3,10 @@
 [ext_resource type="Material" uid="uid://deaiqobly2dbe" path="res://sprites/objects/shader/unshaded_material.tres" id="1_4qy7m"]
 [ext_resource type="Script" uid="uid://3warfvpuma6i" path="res://scripts/player/coin_displayu.gd" id="1_3447x"]
 [ext_resource type="Texture2D" uid="uid://bxxjdfrh8vt1q" path="res://sprites/ui/coin_icon.png" id="2_mdi67"]
+[ext_resource type="Script" uid="uid://b8xtkyolhdy8h" path="res://scripts/game/WeaponIconIdentifier.gd" id="4_bee53"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_e4hdn"]
+size = Vector2(72, 28)
 
 [node name="CoinDisplay" type="Node2D" unique_id=2051199142 node_paths=PackedStringArray("label")]
 material = ExtResource("1_4qy7m")
@@ -22,11 +26,22 @@ text = "999
 "
 vertical_alignment = 1
 max_lines_visible = 1
-visible_characters = 3
 visible_characters_behavior = 3
-visible_ratio = 1.5
 
 [node name="CoinIcon" type="Sprite2D" parent="." unique_id=1396726681]
 modulate = Color(0.95, 0.83916664, 0, 1)
 use_parent_material = true
 texture = ExtResource("2_mdi67")
+
+[node name="WeaponIconIdentifier" type="Area2D" parent="." unique_id=1105027787 node_paths=PackedStringArray("icon")]
+collision_layer = 32768
+collision_mask = 0
+script = ExtResource("4_bee53")
+IdentifyUI = Array[String](["", "", ""])
+icon = NodePath("..")
+coins = true
+metadata/_custom_type_script = "uid://b8xtkyolhdy8h"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="WeaponIconIdentifier" unique_id=1483829408]
+position = Vector2(22, 0)
+shape = SubResource("RectangleShape2D_e4hdn")

@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="EnemyData" format=3 uid="uid://bougp5ebm1fmn"]
+
+[ext_resource type="Script" uid="uid://r0bmhk8523kb" path="res://scripts/enemy/enemy_data.gd" id="1_7mq1x"]
+[ext_resource type="Texture2D" uid="uid://dg0bgfgyb4rnb" path="res://sprites/enemies/EvilGame2D_Delusion_WIP.png" id="1_3488q"]
+
+[resource]
+script = ExtResource("1_7mq1x")
+ID = "Delusion"
+image = ExtResource("1_3488q")
+health = 1
+danger = 1
+description = "\"The mind is a mysterious thing.\""
+special = "Causes darkness when nearby."
+metadata/_custom_type_script = "uid://r0bmhk8523kb"

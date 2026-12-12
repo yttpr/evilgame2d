@@ -7,7 +7,9 @@
 [resource]
 script = ExtResource("3_kbev7")
 id = "Stargazer"
+identify = Array[String](["Stargazer", "\"I see no gods.\"", "Active item, continually hold Right Click to slow time."])
 image = ExtResource("1_ev883")
 active = true
 logic = ExtResource("2_d38go")
+description = "Continually use to slow down time."
 metadata/_custom_type_script = "uid://dpfdpn0uv0xmi"

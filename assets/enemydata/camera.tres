@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="EnemyData" format=3 uid="uid://cnhc5hykj582"]
+
+[ext_resource type="Texture2D" uid="uid://ciq4q6wytnij0" path="res://sprites/enemies/EvilGame2D_camera_WIP.png" id="1_k70n6"]
+[ext_resource type="Script" uid="uid://r0bmhk8523kb" path="res://scripts/enemy/enemy_data.gd" id="1_mh6m8"]
+
+[resource]
+script = ExtResource("1_mh6m8")
+ID = "Camera"
+image = ExtResource("1_k70n6")
+frames = 8
+health = 2
+danger = 2
+description = "\"Big Brother is watching.\""
+special = "Only becomes aggressive if it sees you shoot."
+metadata/_custom_type_script = "uid://r0bmhk8523kb"

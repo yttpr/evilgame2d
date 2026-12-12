@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="EnemyData" format=3 uid="uid://card3i6cw0x2o"]
+
+[ext_resource type="Texture2D" uid="uid://bx4iiwm3qpbqd" path="res://sprites/enemies/EvilGame2D_Skeleton_WIP.png" id="1_ggpy6"]
+[ext_resource type="Script" uid="uid://r0bmhk8523kb" path="res://scripts/enemy/enemy_data.gd" id="1_i0x67"]
+
+[resource]
+script = ExtResource("1_i0x67")
+ID = "Skeleton_Shooter"
+image = ExtResource("1_ggpy6")
+health = 1
+danger = 1
+description = "\"Nothing to report.\""
+metadata/_custom_type_script = "uid://r0bmhk8523kb"

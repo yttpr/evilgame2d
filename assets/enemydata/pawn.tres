@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="EnemyData" format=3 uid="uid://co3ucy24pww62"]
+
+[ext_resource type="Script" uid="uid://r0bmhk8523kb" path="res://scripts/enemy/enemy_data.gd" id="1_0xg0q"]
+[ext_resource type="Texture2D" uid="uid://3jurltk6uppw" path="res://sprites/enemies/EvilGame2D_Pawn_WIP.png" id="1_66q83"]
+
+[resource]
+script = ExtResource("1_0xg0q")
+ID = "Pawn"
+image = ExtResource("1_66q83")
+health = 1
+danger = 2
+description = "\"Et tu, Brutus?\""
+metadata/_custom_type_script = "uid://r0bmhk8523kb"

@@ -8,6 +8,7 @@
 [resource]
 script = ExtResource("3_qk8lq")
 id = "Gerald"
+identify = Array[String](["Gerald", "\"Just a toy.\"", "Projectile shotgun"])
 weapon_img = ExtResource("4_64dmt")
 bullet = ExtResource("1_64dmt")
 bullet_type = "Projectile"
@@ -20,4 +21,5 @@ clip_size = 4
 shot_delay = 0.15
 reload_time = 7.0
 ready_audio = ExtResource("2_lgqh1")
+damage_level = 3
 metadata/_custom_type_script = "uid://bgp4l7nl10lfi"

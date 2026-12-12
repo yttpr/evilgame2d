@@ -2,6 +2,8 @@ class_name BaseBody
 
 extends CharacterBody2D
 
+@export var ID : String = "None"
+@export var Identify : Array[String]
 @export var sprites : Sprite2D
 
 @export var HP : int = 1

@@ -1,0 +1,146 @@
+[gd_scene format=3 uid="uid://bli7fnguy4c1k"]
+
+[ext_resource type="Material" uid="uid://deaiqobly2dbe" path="res://sprites/objects/shader/unshaded_material.tres" id="1_hmqkj"]
+[ext_resource type="Script" uid="uid://cwx2sceub5exu" path="res://scripts/game/IdentifierTextHandler.gd" id="1_r7hcn"]
+
+[node name="textholder" type="Node2D" unique_id=77681398 node_paths=PackedStringArray("main_label", "all_labels")]
+scale = Vector2(1.5, 1.5)
+script = ExtResource("1_r7hcn")
+main_label = NodePath("main")
+all_labels = [NodePath("top_left"), NodePath("main"), NodePath("top_right"), NodePath("bottom_left"), NodePath("bottom_center"), NodePath("bottom_right")]
+
+[node name="main" type="Label" parent="." unique_id=1555540551]
+z_index = 8
+material = ExtResource("1_hmqkj")
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -112.666664
+offset_top = -61.333332
+offset_right = 116.333336
+offset_bottom = -4.333332
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.44313726)
+theme_override_constants/outline_size = 2
+theme_override_font_sizes/font_size = 12
+text = "Nameless
+\"Nobody Will Get Hurt.\"
+Stay still when you're in its line of sight."
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="top_left" type="Label" parent="." unique_id=772019571]
+z_index = 8
+material = ExtResource("1_hmqkj")
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -64.99999
+offset_top = -61.333332
+offset_right = -3.9999924
+offset_bottom = -4.333332
+grow_horizontal = 0
+grow_vertical = 0
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.44313726)
+theme_override_constants/outline_size = 2
+theme_override_font_sizes/font_size = 12
+text = "Nameless
+\"Nothing.\"
+Is Nothing"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="top_right" type="Label" parent="." unique_id=1545639012]
+z_index = 8
+material = ExtResource("1_hmqkj")
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = 3.6666615
+offset_top = -61.333332
+offset_right = 64.666664
+offset_bottom = -4.333332
+grow_vertical = 0
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.44313726)
+theme_override_constants/outline_size = 2
+theme_override_font_sizes/font_size = 12
+text = "Nameless
+\"Nothing.\"
+Is Nothing"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="bottom_center" type="Label" parent="." unique_id=1627946562]
+z_index = 8
+material = ExtResource("1_hmqkj")
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -113.33333
+offset_top = 0.66666794
+offset_right = 115.66667
+offset_bottom = 57.66667
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.44313726)
+theme_override_constants/outline_size = 2
+theme_override_font_sizes/font_size = 12
+text = "Nameless
+\"Nobody Will Get Hurt.\"
+Stay still when you're in its line of sight."
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="bottom_left" type="Label" parent="." unique_id=984689494]
+z_index = 8
+material = ExtResource("1_hmqkj")
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -65.66633
+offset_top = 0.66666794
+offset_right = -4.6663284
+offset_bottom = 57.66667
+grow_horizontal = 0
+grow_vertical = 0
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.44313726)
+theme_override_constants/outline_size = 2
+theme_override_font_sizes/font_size = 12
+text = "Nameless
+\"Nothing.\"
+Is Nothing"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="bottom_right" type="Label" parent="." unique_id=947747456]
+z_index = 8
+material = ExtResource("1_hmqkj")
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = 2.9999948
+offset_top = 0.66666794
+offset_right = 64.0
+offset_bottom = 57.66667
+grow_vertical = 0
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.44313726)
+theme_override_constants/outline_size = 2
+theme_override_font_sizes/font_size = 12
+text = "Nameless
+\"Nothing.\"
+Is Nothing"
+horizontal_alignment = 1
+vertical_alignment = 1

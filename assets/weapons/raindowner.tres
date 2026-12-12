@@ -8,6 +8,7 @@
 [resource]
 script = ExtResource("3_qxmdg")
 id = "Raindowner"
+identify = Array[String](["Raindowner", "\"Is it the sky falling?\"", "Hits anywhere on the screen."])
 weapon_img = ExtResource("4_n1dic")
 bullet = ExtResource("1_n1dic")
 bullet_type = "Projectile"
@@ -20,4 +21,6 @@ shot_delay = 0.08
 reload_time = 5.0
 ready_audio = ExtResource("2_n1dic")
 audio_mod = -6.0
+damage_level = 1
+special_info = "Targets at mouse position."
 metadata/_custom_type_script = "uid://bgp4l7nl10lfi"

@@ -8,6 +8,7 @@
 [resource]
 script = ExtResource("3_vbp6y")
 id = "DrowningHigh"
+identify = Array[String](["Drowning High", "\"Wherever the current takes me.\"", "The fish move randomly."])
 weapon_img = ExtResource("4_3kxec")
 bullet = ExtResource("1_m4ufa")
 bullet_type = "Projectile"
@@ -21,4 +22,6 @@ shot_delay = 0.3
 reload_time = 4.0
 ready_audio = ExtResource("2_3kxec")
 audio_mod = -6.0
+damage_level = 2
+special_info = "The fish have their own minds."
 metadata/_custom_type_script = "uid://bgp4l7nl10lfi"

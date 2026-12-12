@@ -26,10 +26,12 @@ radius = 24.0
 size = Vector2(61, 101)
 
 [node name="Camera" type="CharacterBody2D" unique_id=1327791293 node_paths=PackedStringArray("brain", "sprites", "marker", "constant_noise_maker")]
-collision_layer = 544
+collision_layer = 33312
 collision_mask = 8
 script = ExtResource("1_0dihm")
 brain = NodePath("brain")
+ID = "Camera"
+Identify = Array[String](["Mechanical Lens", "\"No Firearm Zone.\"", "It doesn't notice you unless you shoot."])
 sprites = NodePath("image")
 HP = 18
 healthtype = "Sin"
@@ -80,7 +82,7 @@ script = ExtResource("7_nxxmh")
 metadata/_custom_type_script = "uid://dbrac607rkeer"
 
 [node name="hitbox" type="Area2D" parent="." unique_id=340127500 node_paths=PackedStringArray("body")]
-collision_layer = 32
+collision_layer = 32800
 collision_mask = 4
 script = ExtResource("8_krtjk")
 body = NodePath("..")

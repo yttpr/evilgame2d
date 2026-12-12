@@ -38,6 +38,9 @@ func _set_weapons_data(datas : Array[WeaponData]) -> void:
 			displays[i].frame.modulate = Color.WHITE
 			#displays[i].cooldown.modulate = Color.WHITE
 		displays[i].weapon.texture = datas[i].weapon_img
+		displays[i].identifier.IdentifyUI = datas[i].identify
+		if !displays[i].identifier.IdentifyUI or displays[i].identifier.IdentifyUI.size() <= 0:
+			displays[i].identifier.IdentifyUI = [""]
 	
 	#clean extra
 	if datas.size() < displays.size():

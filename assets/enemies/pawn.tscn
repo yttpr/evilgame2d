@@ -22,9 +22,11 @@ radius = 24.0
 size = Vector2(61, 70.5)
 
 [node name="Pawn" type="CharacterBody2D" unique_id=1327791293 node_paths=PackedStringArray("sprites", "marker")]
-collision_layer = 544
+collision_layer = 33312
 collision_mask = 8
 script = ExtResource("1_03im0")
+ID = "Pawn"
+Identify = Array[String](["Pawn A", "\"Traitor.\""])
 sprites = NodePath("image")
 HP = 6
 healthtype = "Sin"
@@ -53,7 +55,7 @@ script = ExtResource("7_7fnhd")
 shape = SubResource("CircleShape2D_hv2lo")
 
 [node name="hitbox" type="Area2D" parent="." unique_id=340127500 node_paths=PackedStringArray("body")]
-collision_layer = 32
+collision_layer = 32800
 collision_mask = 4
 script = ExtResource("8_pgcw5")
 body = NodePath("..")

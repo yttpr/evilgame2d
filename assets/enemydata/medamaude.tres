@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="EnemyData" format=3 uid="uid://bqii4lp0yr6lu"]
+
+[ext_resource type="Script" uid="uid://r0bmhk8523kb" path="res://scripts/enemy/enemy_data.gd" id="1_u5evt"]
+[ext_resource type="Texture2D" uid="uid://d0aejdds6njbq" path="res://sprites/enemies/EvilGame2D_eyepalm_WIP.png" id="1_yiijs"]
+
+[resource]
+script = ExtResource("1_u5evt")
+ID = "Medamaude"
+image = ExtResource("1_yiijs")
+health = 2
+danger = 2
+description = "\"Dreaming of somewhere far, far away...\""
+special = "Can't see very far."
+metadata/_custom_type_script = "uid://r0bmhk8523kb"

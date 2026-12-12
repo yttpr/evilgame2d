@@ -206,7 +206,8 @@ func _input(event: InputEvent) -> void:
 				return
 		if !Manager.world:
 			return
-		_shoot()
+		if !Manager.lock_shooting:
+			_shoot()
 
 @export var source_mod : String = "abcdefghijklmnopqrstuvwxyz"
 var source_index : int = 0

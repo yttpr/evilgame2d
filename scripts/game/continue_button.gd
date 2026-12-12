@@ -22,7 +22,7 @@ func _botton_pressed() -> void:
 			Manager.Player.items._clear_items()
 		else:
 			Manager._toggle_pause()
-		GlobalNoise._play_sound(audio, 0, 0.7)
+		#GlobalNoise._play_sound(audio, 0, 0.7)
 func _play_sound() -> void:
 	GlobalNoise._play_sound(audio, 0)
 	#p.ignore_pause = true

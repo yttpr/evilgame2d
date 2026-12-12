@@ -13,6 +13,8 @@ extends BaseBody
 @export var items : ItemHandler
 
 func _set_data(chara : CharacterData) -> void:
+	if Identify and Identify.size() > 0:
+		Identify[0] = chara.id
 	var reset = Manager.current_chara != chara
 	if reset:
 		Manager.current_hp = ceili(items._check_items("MaxHP", chara.HP, chara, self))

@@ -36,9 +36,11 @@ shader_parameter/max_dist = 55.0
 shader_parameter/num = 0.0
 
 [node name="Inthedark" type="CharacterBody2D" unique_id=1327791293 node_paths=PackedStringArray("sprites", "marker")]
-collision_layer = 544
+collision_layer = 33312
 collision_mask = 8
 script = ExtResource("1_ft6e8")
+ID = "InTheDark"
+Identify = Array[String](["In The Dark", "\"Absurdism.\"", "If it can't see you, it'll get to you."])
 sprites = NodePath("image")
 HP = 200
 healthtype = "Sin"
@@ -84,7 +86,7 @@ metadata/_custom_type_script = "uid://basegtvj2kev"
 shape = SubResource("CircleShape2D_hv2lo")
 
 [node name="hitbox" type="Area2D" parent="." unique_id=340127500 node_paths=PackedStringArray("body")]
-collision_layer = 32
+collision_layer = 32800
 collision_mask = 4
 script = ExtResource("7_26mjw")
 body = NodePath("..")

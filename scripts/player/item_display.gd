@@ -80,8 +80,7 @@ func _point_passive(index : int) -> void:
 	if index >= passives.size() or index < 0:
 		return
 	active_index = index
-	pointer.get_parent().remove_child(pointer)
-	passives[index].add_child(pointer)
+	pointer.reparent(passives[index], false)
 	pointer.position = Vector2.ZERO
 	pointer.scale = Vector2.ONE * 0.5
 
@@ -103,17 +102,21 @@ func _set_item_data() -> void:
 	if !Manager.Player.items.active:
 		active.weapon.texture = null
 		active.type.texture = null
+		active.identifier.IdentifyUI = ["You currently have no Active Item."]
 	else:
 		active.weapon.texture = Manager.Player.items.active.data.image
 		_set_item_cost(active, Manager.Player.items.active.data)
+		active.identifier.IdentifyUI = Manager.Player.items.active.data.identify
 	
 	for i in passives.size():
 		if !Manager.Player.items.passives[i]:
 			passives[i].weapon.texture = null
 			passives[i].type.texture = null
+			passives[i].identifier.IdentifyUI = ["This Passive item slot is currently empty."]
 		else:
 			passives[i].weapon.texture = Manager.Player.items.passives[i].data.image
 			_set_item_cost(passives[i], Manager.Player.items.passives[i].data)
+			passives[i].identifier.IdentifyUI = Manager.Player.items.passives[i].data.identify
 
 func _set_item_cost(display : WeaponPortrait, data : ItemData) -> void:
 	if data.cost_type == "Heart":

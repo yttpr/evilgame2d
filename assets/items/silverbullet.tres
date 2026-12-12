@@ -7,6 +7,8 @@
 [resource]
 script = ExtResource("2_lawp0")
 id = "SilverBullet"
+identify = Array[String](["Silver Bullet", "Gain a bullet whenever an enemy dies."])
 image = ExtResource("1_lawp0")
 logic = ExtResource("2_smkxp")
+description = "Gain a bullet whenever an enemy dies."
 metadata/_custom_type_script = "uid://dpfdpn0uv0xmi"

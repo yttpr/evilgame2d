@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="EnemyData" format=3 uid="uid://byxrrcwo7kbt4"]
+
+[ext_resource type="Script" uid="uid://r0bmhk8523kb" path="res://scripts/enemy/enemy_data.gd" id="1_00ydq"]
+[ext_resource type="Texture2D" uid="uid://cx7skqqgi5npf" path="res://sprites/enemies/EvilGame2D_papereater_WIP.png" id="1_h3j2j"]
+
+[resource]
+script = ExtResource("1_00ydq")
+ID = "Papereater"
+image = ExtResource("1_h3j2j")
+health = 1
+danger = 2
+description = "\"Eats paper.\""
+special = "Tries to move towards the mouse."
+metadata/_custom_type_script = "uid://r0bmhk8523kb"

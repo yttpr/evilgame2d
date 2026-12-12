@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://0cp7rfhwgixt" path="res://scripts/objects/nonsolid_destructible.gd" id="1_mhopu"]
 [ext_resource type="Resource" uid="uid://bwp0mmuf1i7bq" path="res://assets/objects/metal_gibs.tres" id="2_mhopu"]
 [ext_resource type="Texture2D" uid="uid://dgu61gm20xjlp" path="res://sprites/objects/yield.png" id="3_mhopu"]
+[ext_resource type="PackedScene" uid="uid://bkubwbjyo8t" path="res://assets/ui/identifier_hitbox.tscn" id="4_rwuik"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_hv2lo"]
 size = Vector2(64, 64)
@@ -16,6 +17,7 @@ outlines = Array[PackedVector2Array]([PackedVector2Array(42, -42, 42, 42, -42, 4
 collision_layer = 264
 collision_mask = 0
 script = ExtResource("1_mhopu")
+Identify = Array[String](["WIP", "\"The future is variable.\""])
 HP = 100
 image = NodePath("Sprite2D")
 gibs = ExtResource("2_mhopu")
@@ -28,4 +30,9 @@ texture = ExtResource("3_mhopu")
 
 [node name="NavigationRegion2D" type="NavigationRegion2D" parent="." unique_id=1958771761]
 navigation_polygon = SubResource("NavigationPolygon_hv2lo")
-navigation_layers = 6
+navigation_layers = 32774
+
+[node name="identifier_hitbox" parent="." unique_id=1065231699 node_paths=PackedStringArray("destruct") instance=ExtResource("4_rwuik")]
+position = Vector2(0, -51)
+scale = Vector2(1, 1.6399994)
+destruct = NodePath("..")

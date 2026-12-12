@@ -5,6 +5,7 @@
 [ext_resource type="Resource" uid="uid://bwp0mmuf1i7bq" path="res://assets/objects/metal_gibs.tres" id="3_6x55e"]
 [ext_resource type="AudioStream" uid="uid://dawfia5p5hplf" path="res://audio/noise/weapon/explosion_light.ogg" id="3_gjho7"]
 [ext_resource type="Texture2D" uid="uid://ds2hhx2iavdwe" path="res://sprites/objects/exploding_barrel.png" id="4_c4x4o"]
+[ext_resource type="PackedScene" uid="uid://bkubwbjyo8t" path="res://assets/ui/identifier_hitbox.tscn" id="6_ephry"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_hv2lo"]
 size = Vector2(64, 64)
@@ -15,7 +16,7 @@ polygons = Array[PackedInt32Array]([PackedInt32Array(0, 1, 2, 3)])
 outlines = Array[PackedVector2Array]([PackedVector2Array(42, -42, 42, 42, -42, 42, -42, -42)])
 
 [node name="explosive_cos" type="StaticBody2D" unique_id=653630647 node_paths=PackedStringArray("shoot_from", "image")]
-collision_layer = 264
+collision_layer = 33032
 collision_mask = 0
 script = ExtResource("1_6x55e")
 bullet = ExtResource("2_6x55e")
@@ -27,6 +28,7 @@ damage_type = "Cos"
 knockback = 1000.0
 explosion_sound = ExtResource("3_gjho7")
 volume_mod = 20.0
+Identify = Array[String](["Explosive Barrel", "\"Aligned with the Cos axis.\"", "Can be destroyed."])
 HP = 8
 image = NodePath("Sprite2D")
 gibs = ExtResource("3_6x55e")
@@ -44,3 +46,7 @@ navigation_layers = 6
 
 [node name="pointer" type="Node2D" parent="." unique_id=1208534671]
 position = Vector2(0, -38)
+
+[node name="identifier_hitbox" parent="." unique_id=1065231699 node_paths=PackedStringArray("destruct") instance=ExtResource("6_ephry")]
+position = Vector2(0, -27)
+destruct = NodePath("..")

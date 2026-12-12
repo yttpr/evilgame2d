@@ -23,9 +23,11 @@ radius = 24.0
 size = Vector2(61, 106.5)
 
 [node name="Lullaby" type="CharacterBody2D" unique_id=1327791293 node_paths=PackedStringArray("sprites", "marker")]
-collision_layer = 544
+collision_layer = 33312
 collision_mask = 8
 script = ExtResource("1_gmk8a")
+ID = "Lullaby"
+Identify = Array[String](["ILOVEYOU", "\"Imperfect Lullaby...\"", "Moves when not pointed at."])
 sprites = NodePath("image")
 HP = 66
 healthtype = "Sin"
@@ -34,6 +36,7 @@ gibs = ExtResource("2_0odm0")
 hit_sound = ExtResource("3_0odm0")
 marker = NodePath("marker_holder/marker")
 mov_spd = 400
+flies = true
 despawn_time = -1.0
 despawn_length = -1.0
 water_scaling = 1.5
@@ -58,7 +61,7 @@ script = ExtResource("6_at5t8")
 shape = SubResource("CircleShape2D_hv2lo")
 
 [node name="hitbox" type="Area2D" parent="." unique_id=340127500 node_paths=PackedStringArray("body")]
-collision_layer = 32
+collision_layer = 32800
 collision_mask = 4
 script = ExtResource("7_7jok4")
 body = NodePath("..")

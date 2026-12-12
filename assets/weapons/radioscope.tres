@@ -8,6 +8,7 @@
 [resource]
 script = ExtResource("1_lrurr")
 id = "Radioscope"
+identify = Array[String](["Radioscope", "\"Look to the stars.\""])
 weapon_img = ExtResource("3_1u224")
 bullet = ExtResource("1_6t8ud")
 bullet_type = "Hitscan"
@@ -21,4 +22,5 @@ reload_time = 4.2
 aim_bounces = true
 aim_length = 500.0
 ready_audio = ExtResource("2_1u224")
+damage_level = 2
 metadata/_custom_type_script = "uid://bgp4l7nl10lfi"

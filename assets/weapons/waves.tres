@@ -9,6 +9,7 @@
 [resource]
 script = ExtResource("3_3buf8")
 id = "Waves"
+identify = Array[String](["Waves", "\"Memento.\"", "Hold to charge, release to fire. Semi-incorporeal."])
 weapon_img = ExtResource("4_vp5u0")
 bullet = ExtResource("1_vp5u0")
 bullet_type = "Projectile_9"
@@ -28,4 +29,6 @@ chargeup_sound = ExtResource("2_3buf8")
 charge_sound_mod = 2.5
 charge_sound_max_pitch = 3.15
 ready_audio = ExtResource("2_acg62")
+damage_level = 3
+charge_weapon = true
 metadata/_custom_type_script = "uid://bgp4l7nl10lfi"

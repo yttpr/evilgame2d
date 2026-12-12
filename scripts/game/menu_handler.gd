@@ -136,6 +136,7 @@ func _hide() -> void:
 func _exit() -> void:
 	if current_tween:
 		current_tween.kill()
+	GlobalNoise._play_sound(ui_audio, 0, 0.7)
 	_animate_border("Exit")
 	for button in buttons:
 		button.visible = false

@@ -2,6 +2,8 @@ class_name BaseDestructible
 
 extends StaticBody2D
 
+@export var Identify : Array[String]
+
 @export var HP : int = 10
 
 @export var image : Sprite2D

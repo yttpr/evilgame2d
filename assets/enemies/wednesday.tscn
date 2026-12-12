@@ -16,6 +16,7 @@
 [ext_resource type="AudioStream" uid="uid://cwf52rvirqhrf" path="res://audio/noise/enemies/wednesday_answer.wav" id="14_3l3sx"]
 [ext_resource type="Script" uid="uid://1cayia4by8hq" path="res://scripts/objects/flicker_light.gd" id="14_tw43q"]
 [ext_resource type="PackedScene" uid="uid://cslq5nolrttiq" path="res://assets/ui/enemy_hitbox.tscn" id="16_ey36b"]
+[ext_resource type="PackedScene" uid="uid://bkubwbjyo8t" path="res://assets/ui/identifier_hitbox.tscn" id="17_j8v4b"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_hv2lo"]
 radius = 24.0
@@ -31,9 +32,11 @@ fill_from = Vector2(0.5086806, 0.5190972)
 fill_to = Vector2(0.8350694, 0.8315972)
 
 [node name="Wednesday" type="CharacterBody2D" unique_id=1327791293 node_paths=PackedStringArray("sprites", "marker")]
-collision_layer = 2048
+collision_layer = 34816
 collision_mask = 0
 script = ExtResource("1_4uhe7")
+ID = "Wednesday"
+Identify = Array[String](["Wednesday", "\"Just listen...\"", "Interact to pick up the phone."])
 sprites = NodePath("image")
 HP = 99
 healthtype = "Cos"
@@ -156,5 +159,9 @@ texture = SubResource("GradientTexture2D_1cm6p")
 
 [node name="ImageHitbox" parent="." unique_id=1922032395 instance=ExtResource("16_ey36b")]
 scale = Vector2(0.75, 0.75)
+
+[node name="identifier_hitbox" parent="." unique_id=1065231699 node_paths=PackedStringArray("body") instance=ExtResource("17_j8v4b")]
+position = Vector2(0, -80)
+body = NodePath("..")
 
 [connection signal="velocity_computed" from="brain/NavigationAgent2D" to="brain" method="_on_navigation_agent_2d_velocity_computed"]

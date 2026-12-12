@@ -3,6 +3,7 @@ class_name ItemData
 extends Resource
 
 @export var id : String
+@export var identify : Array[String]
 @export var image : Texture2D
 @export var active : bool
 @export var logic : Script
@@ -22,3 +23,6 @@ extends Resource
 
 # extra
 @export var reset_player : bool
+
+# terminal info
+@export var description : String

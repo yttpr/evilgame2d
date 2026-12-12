@@ -8,6 +8,8 @@ var trigger_delay : float
 
 func _listen_alert(alert_name : String, sender : Node2D, args : Variant) -> void:
 	super._listen_alert(alert_name, sender, args)
+	if alert_name != "EnemyHit":
+		return
 	if trigger_delay > 0:
 		return
 	await get_tree().create_timer(0.05).timeout

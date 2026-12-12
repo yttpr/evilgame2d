@@ -7,9 +7,11 @@
 [resource]
 script = ExtResource("3_nrehs")
 id = "Healpot"
+identify = Array[String](["Healpot", "Active item, Right Click to use.", "Consume to fully heal."])
 image = ExtResource("1_k88k1")
 active = true
 logic = ExtResource("2_wfjk8")
 cost_type = "Item"
 check_player_health = true
+description = "Consume to fully heal."
 metadata/_custom_type_script = "uid://dpfdpn0uv0xmi"

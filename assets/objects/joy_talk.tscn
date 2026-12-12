@@ -7,17 +7,19 @@
 [ext_resource type="Script" uid="uid://dbrac607rkeer" path="res://scripts/game/basic_audio.gd" id="5_iuuj7"]
 [ext_resource type="Script" uid="uid://cvil36t7bqgcp" path="res://scripts/enemy/wander_pathfinding.gd" id="6_gwpe6"]
 [ext_resource type="Material" uid="uid://deaiqobly2dbe" path="res://sprites/objects/shader/unshaded_material.tres" id="7_g0mw3"]
+[ext_resource type="PackedScene" uid="uid://bkubwbjyo8t" path="res://assets/ui/identifier_hitbox.tscn" id="8_rld14"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_hv2lo"]
 radius = 24.0
 
 [node name="Character" type="CharacterBody2D" unique_id=1327791293 node_paths=PackedStringArray("label")]
-collision_layer = 2048
+collision_layer = 34816
 collision_mask = 0
 script = ExtResource("1_2qpqg")
 label = NodePath("Label")
 dialogue = Array[String](["\"At least my wares are honest!\"", "\"Honey, integrity doesn't sell.\"", "\"Do you want to make a trade, my friend?\"", "\"A gun for a gun.\"", "\"All things have a price, you know.\"", "\"Hey, I need weapons too pal!\"", "\"Are you interested in my wares?\"", "\"Consider the following! Economy.\"", "\"Stupid quotes for Joy.\"", "\"Skibidi awesome.\"", "\"I'm sigma.\"", "\"Can I have all your assets?\"", "\"We are two of the same kind! Need weapons.\"", "\"Please enjoy my expensive carpet!\"", "\"So... what do you think?\"", "\"I scam the elderly for fun.\""])
 talk_time = 3.0
+Identify = Array[String](["Joy", "\"Let's begin engaging in commerce!\""])
 HP = 10
 points = 0
 hit_mod = 6.0
@@ -81,5 +83,9 @@ theme_override_font_sizes/font_size = 12
 text = "\"If you're gonna take these guns, you clearly don't need the health as much as I do...\""
 horizontal_alignment = 1
 vertical_alignment = 1
+
+[node name="identifier_hitbox" parent="." unique_id=1065231699 node_paths=PackedStringArray("body") instance=ExtResource("8_rld14")]
+position = Vector2(0, -32)
+body = NodePath("..")
 
 [connection signal="velocity_computed" from="brain/NavigationAgent2D" to="brain" method="_on_navigation_agent_2d_velocity_computed"]

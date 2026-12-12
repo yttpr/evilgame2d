@@ -8,6 +8,7 @@
 [resource]
 script = ExtResource("3_yg8ne")
 id = "Horn"
+identify = Array[String](["Horn", "\"The magic of music.\"", "Projectiles cause random inertia"])
 weapon_img = ExtResource("4_lyruc")
 bullet = ExtResource("1_lyruc")
 bullet_type = "Projectile"
@@ -21,4 +22,6 @@ shot_delay = 0.1
 reload_time = 5.0
 ready_audio = ExtResource("2_lyruc")
 audio_mod = -6.0
+damage_level = 1
+special_info = "Noisy."
 metadata/_custom_type_script = "uid://bgp4l7nl10lfi"

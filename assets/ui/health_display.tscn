@@ -4,6 +4,10 @@
 [ext_resource type="Material" uid="uid://deaiqobly2dbe" path="res://sprites/objects/shader/unshaded_material.tres" id="2_kojvo"]
 [ext_resource type="Texture2D" uid="uid://ckrme788cy7vt" path="res://sprites/ui/heart_icon.png" id="2_l8w5f"]
 [ext_resource type="Texture2D" uid="uid://ciuph2mwujrec" path="res://sprites/ui/overheal_icon.png" id="4_q030i"]
+[ext_resource type="Script" uid="uid://b8xtkyolhdy8h" path="res://scripts/game/WeaponIconIdentifier.gd" id="5_3a1iq"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_hv2lo"]
+size = Vector2(29, 28)
 
 [node name="HealthDisplay" type="Node2D" unique_id=687447478 node_paths=PackedStringArray("icons")]
 material = ExtResource("2_kojvo")
@@ -20,6 +24,32 @@ material = ExtResource("2_kojvo")
 position = Vector2(32, 0)
 texture = ExtResource("2_l8w5f")
 
+[node name="WeaponIconIdentifier" type="Area2D" parent="HeartIcon2" unique_id=1409499495 node_paths=PackedStringArray("icon")]
+collision_layer = 32768
+collision_mask = 0
+script = ExtResource("5_3a1iq")
+IdentifyUI = Array[String](["", "", ""])
+icon = NodePath("..")
+health = true
+metadata/_custom_type_script = "uid://b8xtkyolhdy8h"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="HeartIcon2/WeaponIconIdentifier" unique_id=1883133334]
+position = Vector2(0.5, 0)
+shape = SubResource("RectangleShape2D_hv2lo")
+
 [node name="HeartIcon" type="Sprite2D" parent="." unique_id=777845541]
 material = ExtResource("2_kojvo")
 texture = ExtResource("2_l8w5f")
+
+[node name="WeaponIconIdentifier" type="Area2D" parent="HeartIcon" unique_id=1324927144 node_paths=PackedStringArray("icon")]
+collision_layer = 32768
+collision_mask = 0
+script = ExtResource("5_3a1iq")
+IdentifyUI = Array[String](["", "", ""])
+icon = NodePath("..")
+health = true
+metadata/_custom_type_script = "uid://b8xtkyolhdy8h"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="HeartIcon/WeaponIconIdentifier" unique_id=1041237312]
+position = Vector2(0.5, 0)
+shape = SubResource("RectangleShape2D_hv2lo")

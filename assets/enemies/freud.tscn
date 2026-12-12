@@ -24,7 +24,7 @@ radius = 28.0
 size = Vector2(61, 70.5)
 
 [node name="Freud" type="CharacterBody2D" unique_id=1327791293 node_paths=PackedStringArray("brain", "weapon", "sprites", "marker")]
-collision_layer = 544
+collision_layer = 33312
 collision_mask = 8
 script = ExtResource("1_q2g43")
 brain = NodePath("brain")
@@ -35,6 +35,8 @@ damage_type = "Sin"
 knockback = 300.0
 source_name = "Enemy_Projectile"
 cooldown_time = 0.7
+ID = "Freud"
+Identify = Array[String](["Don't Touch Me", "\"Don't Touch Me.\"", "Be careful when near it."])
 sprites = NodePath("image")
 HP = 13
 healthtype = "Sin"
@@ -66,7 +68,7 @@ script = ExtResource("6_qyxqh")
 shape = SubResource("CircleShape2D_hv2lo")
 
 [node name="hitbox" type="Area2D" parent="." unique_id=340127500 node_paths=PackedStringArray("body")]
-collision_layer = 32
+collision_layer = 32800
 collision_mask = 4
 script = ExtResource("7_oi56s")
 body = NodePath("..")

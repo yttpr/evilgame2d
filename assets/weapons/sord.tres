@@ -8,10 +8,11 @@
 [resource]
 script = ExtResource("3_b86i1")
 id = "Sord"
+identify = Array[String](["Sord", "\"Sord\"", "Sord."])
 weapon_img = ExtResource("4_kvm4e")
 bullet = ExtResource("1_kvm4e")
 bullet_type = "Melee"
-weapon_type = "Magic"
+weapon_type = "Melee"
 damage_amt = 1
 damage_type = "Sin"
 knockback = 750.0
@@ -20,4 +21,5 @@ ready_audio = ExtResource("2_kvm4e")
 inert = true
 melee = true
 melee_range = 128.0
+damage_level = 1
 metadata/_custom_type_script = "uid://bgp4l7nl10lfi"

@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="EnemyData" format=3 uid="uid://5b8qtvs0051c"]
+
+[ext_resource type="Texture2D" uid="uid://bwtveot7j7m1y" path="res://sprites/enemies/EvilGame2D_inthedark_WIP.png" id="1_jgkm4"]
+[ext_resource type="Script" uid="uid://r0bmhk8523kb" path="res://scripts/enemy/enemy_data.gd" id="1_jipkm"]
+
+[resource]
+script = ExtResource("1_jipkm")
+ID = "InTheDark"
+image = ExtResource("1_jgkm4")
+health = 5
+danger = 3
+description = "\"In the dark.\""
+special = "Causes darkness when nearby."
+metadata/_custom_type_script = "uid://r0bmhk8523kb"

@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://d1htkwex8rk0i" path="res://scripts/objects/base_destructible.gd" id="1_jk48y"]
 [ext_resource type="Resource" uid="uid://1qnnsf147g2g" path="res://assets/objects/green_gibs.tres" id="2_jk48y"]
 [ext_resource type="Texture2D" uid="uid://bmiy0srb336u7" path="res://sprites/objects/green_sign.png" id="3_g8jbb"]
+[ext_resource type="PackedScene" uid="uid://bkubwbjyo8t" path="res://assets/ui/identifier_hitbox.tscn" id="4_g8jbb"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_hv2lo"]
 size = Vector2(64, 64)
@@ -33,9 +34,10 @@ polygons = Array[PackedInt32Array]([PackedInt32Array(0, 1, 2, 3)])
 outlines = Array[PackedVector2Array]([PackedVector2Array(42, -42, 42, 42, -42, 42, -42, -42)])
 
 [node name="Sign" type="StaticBody2D" unique_id=653630647 node_paths=PackedStringArray("image")]
-collision_layer = 264
+collision_layer = 33032
 collision_mask = 0
 script = ExtResource("1_jk48y")
+Identify = Array[String](["Exit Sign", "Can be destroyed."])
 image = NodePath("Sprite2D")
 gibs = ExtResource("2_jk48y")
 
@@ -83,3 +85,8 @@ texture_scale = 2.5
 [node name="NavigationRegion2D" type="NavigationRegion2D" parent="." unique_id=1958771761]
 navigation_polygon = SubResource("NavigationPolygon_hv2lo")
 navigation_layers = 6
+
+[node name="identifier_hitbox" parent="." unique_id=1065231699 node_paths=PackedStringArray("destruct") instance=ExtResource("4_g8jbb")]
+position = Vector2(1, -21)
+scale = Vector2(1.520001, 1)
+destruct = NodePath("..")

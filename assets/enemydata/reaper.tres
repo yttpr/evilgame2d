@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="EnemyData" format=3 uid="uid://glxfvvkej6t1"]
+
+[ext_resource type="Texture2D" uid="uid://bcjmmwnb1j8tp" path="res://sprites/enemies/EvilGame2D_Reaper_WIP.png" id="1_8w5gv"]
+[ext_resource type="Script" uid="uid://r0bmhk8523kb" path="res://scripts/enemy/enemy_data.gd" id="1_dpsk0"]
+
+[resource]
+script = ExtResource("1_dpsk0")
+ID = "Reaper"
+image = ExtResource("1_8w5gv")
+health = 2
+danger = 3
+description = "\"The scent of death permeates.\""
+special = "Only moves when you move."
+metadata/_custom_type_script = "uid://r0bmhk8523kb"

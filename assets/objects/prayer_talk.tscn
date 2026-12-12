@@ -6,6 +6,7 @@
 [ext_resource type="Script" uid="uid://dbrac607rkeer" path="res://scripts/game/basic_audio.gd" id="5_uik5b"]
 [ext_resource type="Script" uid="uid://cvil36t7bqgcp" path="res://scripts/enemy/wander_pathfinding.gd" id="6_jq5sr"]
 [ext_resource type="Material" uid="uid://deaiqobly2dbe" path="res://sprites/objects/shader/unshaded_material.tres" id="7_bi6hi"]
+[ext_resource type="PackedScene" uid="uid://bkubwbjyo8t" path="res://assets/ui/identifier_hitbox.tscn" id="7_wvkdw"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_hv2lo"]
 radius = 24.0
@@ -17,6 +18,7 @@ script = ExtResource("1_wvkdw")
 label = NodePath("Label")
 dialogue = Array[String](["\"Even when everything else is gone, I'll remain...\"", "\"Research funds aren't infinite, you know.\"", "\"I'll need every last coin.\"", "\"Scientific breakthroughs don't come for free.\"", "\"Everything has a price, right?\"", "\"If you play well enough, do you even really need the coins?\"", "\"They say complex enough technology is indistinguishable from magic.\"", "\"My research has been making great strides, you know.\"", "\"By utilizing your financial assets, I can do so much work...\"", "\"Supply and demand, you know.\"", "\"...Are you done yet?\"", "\"I'd prefer your money over your company.\"", "\"Everything you have will fade away one day. So why not use your resources now?\"", "\"Even if you die, your legacy could outlast you... if you fund my research.\""])
 talk_time = 3.0
+Identify = Array[String](["Prayer", "\"...It's this one again.\""])
 HP = 10
 points = 0
 hit_mod = 6.0
@@ -79,5 +81,9 @@ theme_override_font_sizes/font_size = 12
 text = "\"If you're gonna take these guns, you clearly don't need the health as much as I do...\""
 horizontal_alignment = 1
 vertical_alignment = 1
+
+[node name="identifier_hitbox" parent="." unique_id=1065231699 node_paths=PackedStringArray("body") instance=ExtResource("7_wvkdw")]
+position = Vector2(2, -40)
+body = NodePath("..")
 
 [connection signal="velocity_computed" from="brain/NavigationAgent2D" to="brain" method="_on_navigation_agent_2d_velocity_computed"]

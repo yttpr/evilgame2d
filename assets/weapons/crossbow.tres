@@ -8,6 +8,7 @@
 [resource]
 script = ExtResource("3_vcua1")
 id = "Crossbow"
+identify = Array[String](["Crossbow", "\"All I have left.\""])
 weapon_img = ExtResource("4_h0i04")
 bullet = ExtResource("1_gwm35")
 bullet_type = "Hitscan"
@@ -20,4 +21,5 @@ clip_size = 1
 reload_time = 3.0
 aim_length = 350.0
 ready_audio = ExtResource("2_h0i04")
+damage_level = 2
 metadata/_custom_type_script = "uid://bgp4l7nl10lfi"

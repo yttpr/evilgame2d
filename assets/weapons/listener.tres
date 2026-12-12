@@ -8,6 +8,7 @@
 [resource]
 script = ExtResource("3_ttxms")
 id = "Listener"
+identify = Array[String](["Listener", "\"Don't...\"", "Random levels of pain."])
 weapon_img = ExtResource("4_67528")
 bullet = ExtResource("1_67528")
 bullet_type = "Hitscan"
@@ -19,4 +20,6 @@ clip_size = 6
 shot_delay = 0.66
 reload_time = 8.0
 ready_audio = ExtResource("2_tarqa")
+damage_level = 3
+special_info = "May or may not hurt a lot."
 metadata/_custom_type_script = "uid://bgp4l7nl10lfi"

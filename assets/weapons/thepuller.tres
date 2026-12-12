@@ -8,6 +8,7 @@
 [resource]
 script = ExtResource("3_g57j3")
 id = "ThePuller"
+identify = Array[String](["The Puller", "\"Originally for fish.\"", "Pulls targets towards you."])
 weapon_img = ExtResource("4_y3kgr")
 bullet = ExtResource("1_y3kgr")
 bullet_type = "Projectile"
@@ -20,4 +21,6 @@ clip_size = 10
 shot_delay = 0.15
 reload_time = 5.5
 ready_audio = ExtResource("2_y3kgr")
+damage_level = 1
+special_info = "The puller."
 metadata/_custom_type_script = "uid://bgp4l7nl10lfi"

@@ -8,6 +8,7 @@
 [resource]
 script = ExtResource("3_icuxp")
 id = "Antigun"
+identify = Array[String](["Antigun", "\"From Antiworld.\"", "Shoots backwards."])
 weapon_img = ExtResource("4_4pgl0")
 bullet = ExtResource("1_4pgl0")
 bullet_type = "Projectile"
@@ -21,4 +22,5 @@ shot_delay = 0.15
 reload_time = 2.5
 aim_length = 225.0
 ready_audio = ExtResource("2_gtv08")
+special_info = "From Antiworld."
 metadata/_custom_type_script = "uid://bgp4l7nl10lfi"

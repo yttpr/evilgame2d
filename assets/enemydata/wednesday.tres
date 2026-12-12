@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="EnemyData" format=3 uid="uid://dagr1qf350exd"]
+
+[ext_resource type="Script" uid="uid://r0bmhk8523kb" path="res://scripts/enemy/enemy_data.gd" id="1_7mv0q"]
+[ext_resource type="Texture2D" uid="uid://bpq6b3tq1puq6" path="res://sprites/enemies/EvilGame2D_phone_WIP.png" id="1_d7ujh"]
+
+[resource]
+script = ExtResource("1_7mv0q")
+ID = "Wednesday"
+image = ExtResource("1_d7ujh")
+danger = 3
+description = "\"Don't pick up, just listen.\""
+special = "Attacks if not interacted with in time."
+metadata/_custom_type_script = "uid://r0bmhk8523kb"

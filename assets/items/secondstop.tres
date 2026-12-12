@@ -6,8 +6,10 @@
 [resource]
 script = ExtResource("2_h1t37")
 id = "SecondStop"
+identify = Array[String](["Second Stop", "\"Between here and there.\"", "Increases knockback dealt."])
 image = ExtResource("1_5k353")
 multi_mod = Dictionary[String, float]({
 "GetDmgKnockback": 3.0
 })
+description = "Triple knockback dealt."
 metadata/_custom_type_script = "uid://dpfdpn0uv0xmi"

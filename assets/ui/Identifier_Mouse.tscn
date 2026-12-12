@@ -1,0 +1,104 @@
+[gd_scene format=3 uid="uid://ds1qj1eqiwird"]
+
+[ext_resource type="Script" uid="uid://bfok67ybunh0n" path="res://scripts/game/Identifier.gd" id="1_aaawc"]
+[ext_resource type="Texture2D" uid="uid://dj7pkb1ikqbi2" path="res://sprites/weapons/identifier_icon.png" id="2_al2py"]
+[ext_resource type="AudioStream" uid="uid://wgxrj6aj03mt" path="res://audio/noise/ui/ui_press.wav" id="2_kts5t"]
+[ext_resource type="AudioStream" uid="uid://cjckj5upnsip6" path="res://audio/noise/ui/identifier_pickup.wav" id="2_v6j0p"]
+[ext_resource type="Material" uid="uid://deaiqobly2dbe" path="res://sprites/objects/shader/unshaded_material.tres" id="3_t6s68"]
+[ext_resource type="Script" uid="uid://b0ybj1gixsp4a" path="res://scripts/player/weapon_icon.gd" id="4_jfwry"]
+[ext_resource type="Texture2D" uid="uid://dfmtgq5at0i75" path="res://sprites/ui/weapon_frame.png" id="5_kts5t"]
+[ext_resource type="PackedScene" uid="uid://bli7fnguy4c1k" path="res://assets/ui/Identifier_Text.tscn" id="6_2qt8l"]
+[ext_resource type="Script" uid="uid://dho6hnbegskvt" path="res://scripts/game/IdentifyIconIdentifier.gd" id="6_jfwry"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_v6j0p"]
+height = 64.0
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_hv2lo"]
+size = Vector2(86, 89)
+
+[node name="IdentifierMouse" type="Area2D" unique_id=22183074 node_paths=PackedStringArray("collider", "ui_holder", "icon", "text_holder")]
+collision_layer = 0
+collision_mask = 32768
+script = ExtResource("1_aaawc")
+collider = NodePath("CollisionShape2D")
+ui_holder = NodePath("UI")
+active_c = Color(1, 1, 1, 1)
+inactive_c = Color(0.5294118, 0.5294118, 0.5294118, 1)
+icon = NodePath("icon")
+text_holder = NodePath("textholder")
+text_holder_scene = ExtResource("6_2qt8l")
+active_sound = ExtResource("2_v6j0p")
+active_pitch = 0.85
+deactive_sound = ExtResource("2_kts5t")
+deactive_pitch = 0.7
+metadata/_custom_type_script = "uid://bfok67ybunh0n"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1223954693]
+position = Vector2(-281, 78)
+shape = SubResource("CapsuleShape2D_v6j0p")
+
+[node name="icon" type="Sprite2D" parent="." unique_id=1342444936]
+visible = false
+z_index = 6
+material = ExtResource("3_t6s68")
+rotation = -0.7853982
+texture = ExtResource("2_al2py")
+hframes = 2
+
+[node name="textholder" parent="." unique_id=77681398 instance=ExtResource("6_2qt8l")]
+
+[node name="UI" type="Node2D" parent="." unique_id=852667882 node_paths=PackedStringArray("frame", "weapon", "cooldown")]
+material = ExtResource("3_t6s68")
+script = ExtResource("4_jfwry")
+frame = NodePath("frame")
+weapon = NodePath("weapon")
+cooldown = NodePath("cooldown")
+
+[node name="frame" type="Sprite2D" parent="UI" unique_id=66728285]
+material = ExtResource("3_t6s68")
+scale = Vector2(0.666, 0.666)
+texture = ExtResource("5_kts5t")
+
+[node name="weapon" type="Sprite2D" parent="UI" unique_id=1411500999]
+z_index = 1
+material = ExtResource("3_t6s68")
+rotation = -0.62137437
+scale = Vector2(0.999, 0.999)
+texture = ExtResource("2_al2py")
+hframes = 2
+frame = 1
+
+[node name="cooldown" type="Node2D" parent="UI" unique_id=488579275]
+visible = false
+position = Vector2(0, 42)
+
+[node name="ColorRect" type="ColorRect" parent="UI/cooldown" unique_id=1286028849]
+z_index = -1
+material = ExtResource("3_t6s68")
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -42.0
+offset_top = -84.0
+offset_right = 42.0
+grow_horizontal = 2
+color = Color(1, 1, 1, 0.4862745)
+
+[node name="IdentifyIconIdentifier" type="Area2D" parent="." unique_id=188385883 node_paths=PackedStringArray("icon")]
+collision_layer = 32768
+collision_mask = 0
+script = ExtResource("6_jfwry")
+IdentifyUI = Array[String](["Identifier", "Identifies things.", "Hold ALT or click to activate."])
+icon = NodePath("../UI")
+metadata/_custom_type_script = "uid://dho6hnbegskvt"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="IdentifyIconIdentifier" unique_id=1768927781]
+position = Vector2(-1, 0.5)
+shape = SubResource("RectangleShape2D_hv2lo")
+
+[connection signal="area_entered" from="." to="." method="_on_body_entered"]
+[connection signal="area_exited" from="." to="." method="_on_body_exited"]
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
+[connection signal="body_exited" from="." to="." method="_on_body_exited"]
+[connection signal="mouse_entered" from="IdentifyIconIdentifier" to="." method="_icon_mouse_enter"]
+[connection signal="mouse_exited" from="IdentifyIconIdentifier" to="." method="_icon_mouse_exit"]

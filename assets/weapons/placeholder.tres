@@ -8,6 +8,7 @@
 [resource]
 script = ExtResource("1_kjkgf")
 id = "Placeholder"
+identify = Array[String](["Placeholder", "\"Test weapon.\""])
 weapon_img = ExtResource("2_qdegr")
 bullet = ExtResource("1_p82qg")
 bullet_type = "Projectile"
@@ -21,4 +22,5 @@ shot_delay = 0.2
 reload_time = 2.0
 aim_length = 225.0
 ready_audio = ExtResource("2_tgabw")
+damage_level = 1
 metadata/_custom_type_script = "uid://bgp4l7nl10lfi"

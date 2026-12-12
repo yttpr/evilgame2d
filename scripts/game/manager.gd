@@ -6,6 +6,11 @@ var lock_input : bool :
 var in_console : bool
 var in_terminal : bool
 
+var lock_shooting : bool :
+	get:
+		return lock_input or in_identify
+var in_identify : bool
+
 var run_bools : Dictionary = {}
 ##deprecated
 var save_bools : Dictionary = {}

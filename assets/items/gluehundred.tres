@@ -6,9 +6,11 @@
 [resource]
 script = ExtResource("2_5fed0")
 id = "GlueHundred"
+identify = Array[String](["#5 Glue Hundred", "\"Hi guys!\"", "Increase max health by 2."])
 image = ExtResource("1_0ggcb")
 addition_mod = Dictionary[String, float]({
 "MaxHP": 2.0
 })
 reset_player = true
+description = "Increase max health."
 metadata/_custom_type_script = "uid://dpfdpn0uv0xmi"

@@ -8,13 +8,15 @@
 [resource]
 script = ExtResource("3_bgqat")
 id = "Screwdriver"
+identify = Array[String](["Screwdriver", "\"Does nothing.\"", "You can use this as a dud object to rearrange your weapon hotbar."])
 weapon_img = ExtResource("3_ont8e")
 bullet = ExtResource("1_crjbg")
 bullet_type = "None"
-weapon_type = "Bullet"
+weapon_type = "None"
 damage_type = "NULL"
 pierce_amt = -1
 ready_audio = ExtResource("2_ont8e")
 audio_mod = -4.0
 inert = true
+special_info = "Can be used to reorganize hotbar. Non-functional as a weapon."
 metadata/_custom_type_script = "uid://bgp4l7nl10lfi"

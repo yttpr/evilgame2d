@@ -7,10 +7,12 @@
 [resource]
 script = ExtResource("3_aaigw")
 id = "Greed"
+identify = Array[String](["Greed", "All enemies produce an additional coin on death.", "This item is destroyed on being damaged."])
 image = ExtResource("1_lkff1")
 logic = ExtResource("2_o48qf")
 addition_mod = Dictionary[String, float]({
 "DropCoins": 1.0
 })
 cost_type = "Item"
+description = "Enemies drop an additional coin. Destroyed on taking damage."
 metadata/_custom_type_script = "uid://dpfdpn0uv0xmi"

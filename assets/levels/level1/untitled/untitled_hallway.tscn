@@ -49,6 +49,7 @@ color = Color(0.16078432, 0.16078432, 0.16078432, 1)
 [node name="WIP" parent="." unique_id=653630647 instance=ExtResource("6_x162k")]
 position = Vector2(160, -416)
 nonsolid = false
+Identify = Array[String](["WIP", "\"The future is variable.\"", "Can be destroyed."])
 HP = 33
 
 [node name="Door" parent="." unique_id=67649119 instance=ExtResource("12_28bhb")]

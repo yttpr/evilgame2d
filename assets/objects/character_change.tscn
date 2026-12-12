@@ -6,17 +6,22 @@
 [ext_resource type="Script" uid="uid://c8vv5ekfq0ng4" path="res://scripts/player/player_animator.gd" id="5_iqjpu"]
 [ext_resource type="AudioStream" uid="uid://vc430uo7v28u" path="res://audio/noise/player/soft_footstep.wav" id="6_4lqet"]
 [ext_resource type="Script" uid="uid://dbrac607rkeer" path="res://scripts/game/basic_audio.gd" id="7_7fglp"]
+[ext_resource type="Script" uid="uid://uvpai4td262g" path="res://scripts/player/character_hitbox.gd" id="8_s6wva"]
 [ext_resource type="Script" uid="uid://cvil36t7bqgcp" path="res://scripts/enemy/wander_pathfinding.gd" id="12_srenx"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_hv2lo"]
 radius = 24.0
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_d4phk"]
+size = Vector2(61, 101)
+
 [node name="Character" type="CharacterBody2D" unique_id=1327791293 node_paths=PackedStringArray("image")]
-collision_layer = 2048
+collision_layer = 34816
 collision_mask = 0
 script = ExtResource("1_djkd4")
 image = NodePath("image")
 noise = ExtResource("2_eswfa")
+Identify = Array[String](["", "Interact with to change playable character"])
 hit_mod = 6.0
 mov_spd = 60
 inertia_decay = 0.5
@@ -64,5 +69,17 @@ radius = 16.0
 neighbor_distance = 100.0
 max_neighbors = 3
 debug_path_custom_color = Color(1, 0, 1, 1)
+
+[node name="hitbox" type="Area2D" parent="." unique_id=335496853 node_paths=PackedStringArray("body")]
+collision_layer = 32768
+collision_mask = 0
+script = ExtResource("8_s6wva")
+body = NodePath("..")
+hitbox_type = "Single"
+sources = Array[String](["Hitscan"])
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="hitbox" unique_id=593678768]
+position = Vector2(0, -48)
+shape = SubResource("RectangleShape2D_d4phk")
 
 [connection signal="velocity_computed" from="brain/NavigationAgent2D" to="brain" method="_on_navigation_agent_2d_velocity_computed"]

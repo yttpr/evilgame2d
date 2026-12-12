@@ -96,6 +96,7 @@ ui_down={
 2d_physics/layer_12="interactible"
 2d_physics/layer_13="pit_top"
 2d_physics/layer_14="block_player"
+2d_physics/layer_16="Identifiable"
 avoidance/layer_1="unit"
 
 [navigation]

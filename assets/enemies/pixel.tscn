@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://bxxm5lvni412f"]
 
-[ext_resource type="Script" uid="uid://r4tnof8jady5" path="res://scripts/player/base_body.gd" id="1_xjbfi"]
+[ext_resource type="Script" uid="uid://bgc28j7hartfs" path="res://scripts/enemy/decay_enemy_body.gd" id="1_gvf2x"]
+[ext_resource type="PackedScene" uid="uid://c8i17q61kb26s" path="res://assets/enemies/pixel_clone.tscn" id="2_bcg1a"]
 [ext_resource type="Resource" uid="uid://dl7u0fglil8yw" path="res://assets/enemies/gibs/pixel_gibs.tres" id="2_xjbfi"]
 [ext_resource type="AudioStream" uid="uid://c4q8sbruw12c5" path="res://audio/noise/enemies/pixel_hit.mp3" id="3_xjbfi"]
 [ext_resource type="Texture2D" uid="uid://c3n07udb5ei0r" path="res://sprites/enemies/EvilGame2D_Pixel_WIP.png" id="4_xjbfi"]
@@ -22,13 +23,17 @@ radius = 24.0
 size = Vector2(61, 67)
 
 [node name="Pixel" type="CharacterBody2D" unique_id=1327791293 node_paths=PackedStringArray("sprites", "marker")]
-collision_layer = 544
+collision_layer = 33312
 collision_mask = 8
-script = ExtResource("1_xjbfi")
+script = ExtResource("1_gvf2x")
+enemydata = ExtResource("2_bcg1a")
+on_self = false
+spawn_amt = 1
+ID = "Pixel"
+Identify = Array[String](["Dead Pixel", "\"Connected to its partner, across the universe\"", "Alternates attack axes, teleports in short jumps."])
 sprites = NodePath("image")
 HP = 6
 healthtype = "Cos"
-points = 2
 gibs = ExtResource("2_xjbfi")
 hit_sound = ExtResource("3_xjbfi")
 hit_mod = 20.0
@@ -56,7 +61,7 @@ script = ExtResource("6_2crbr")
 shape = SubResource("CircleShape2D_hv2lo")
 
 [node name="hitbox" type="Area2D" parent="." unique_id=340127500 node_paths=PackedStringArray("body")]
-collision_layer = 32
+collision_layer = 32800
 collision_mask = 4
 script = ExtResource("7_savvc")
 body = NodePath("..")

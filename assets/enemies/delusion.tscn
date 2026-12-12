@@ -31,9 +31,11 @@ shader_parameter/max_dist = 55.0
 shader_parameter/num = 0.0
 
 [node name="Delusion" type="CharacterBody2D" unique_id=1327791293 node_paths=PackedStringArray("sprites", "marker")]
-collision_layer = 544
+collision_layer = 33312
 collision_mask = 8
 script = ExtResource("1_5tttm")
+ID = "Delusion"
+Identify = Array[String](["Delusion", "\"We are real.\"", "Causes darkness when nearby."])
 sprites = NodePath("image")
 HP = 8
 healthtype = "Cos"
@@ -63,7 +65,7 @@ script = ExtResource("6_mgssf")
 shape = SubResource("CircleShape2D_hv2lo")
 
 [node name="hitbox" type="Area2D" parent="." unique_id=340127500 node_paths=PackedStringArray("body")]
-collision_layer = 32
+collision_layer = 32800
 collision_mask = 4
 script = ExtResource("7_jbdtg")
 body = NodePath("..")

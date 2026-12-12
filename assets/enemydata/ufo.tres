@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="EnemyData" format=3 uid="uid://bij74jihsr7ky"]
+
+[ext_resource type="Texture2D" uid="uid://tt5crwrgp2an" path="res://sprites/enemies/EvilGame2D_toyufo_WIP.png" id="1_2gc4r"]
+[ext_resource type="Script" uid="uid://r0bmhk8523kb" path="res://scripts/enemy/enemy_data.gd" id="1_rkpft"]
+
+[resource]
+script = ExtResource("1_rkpft")
+ID = "Ufo"
+image = ExtResource("1_2gc4r")
+health = 1
+danger = 2
+description = "\"Let me out to play!\""
+metadata/_custom_type_script = "uid://r0bmhk8523kb"

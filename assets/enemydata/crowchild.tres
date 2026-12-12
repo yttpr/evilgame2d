@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="EnemyData" format=3 uid="uid://sryjpjuqr6ld"]
+
+[ext_resource type="Texture2D" uid="uid://cui3y8a8c2tnk" path="res://sprites/enemies/EvilGame2D_child_WIP.png" id="1_2fdno"]
+[ext_resource type="Script" uid="uid://r0bmhk8523kb" path="res://scripts/enemy/enemy_data.gd" id="1_dhw8r"]
+
+[resource]
+script = ExtResource("1_dhw8r")
+ID = "CrowChild"
+image = ExtResource("1_2fdno")
+health = 1
+danger = 3
+description = "\"I don't want to grow up...\""
+metadata/_custom_type_script = "uid://r0bmhk8523kb"

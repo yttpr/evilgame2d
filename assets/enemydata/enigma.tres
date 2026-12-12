@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="EnemyData" format=3 uid="uid://jpa7o4ojahxr"]
+
+[ext_resource type="Script" uid="uid://r0bmhk8523kb" path="res://scripts/enemy/enemy_data.gd" id="1_i1img"]
+[ext_resource type="Texture2D" uid="uid://c3eim2lsue4qe" path="res://sprites/enemies/EvilGame2D_Enigma.png" id="1_s8eqm"]
+
+[resource]
+script = ExtResource("1_i1img")
+ID = "Enigma"
+image = ExtResource("1_s8eqm")
+health = 1
+danger = 2
+description = "\"But we care about you!\""
+metadata/_custom_type_script = "uid://r0bmhk8523kb"

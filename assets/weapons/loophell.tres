@@ -8,6 +8,7 @@
 [resource]
 script = ExtResource("3_djmpi")
 id = "LoopHell"
+identify = Array[String](["Loop Hell", "\"We're late.\"", "A small wave of 3 projectiles."])
 weapon_img = ExtResource("4_hyyjh")
 bullet = ExtResource("1_hyyjh")
 bullet_type = "Projectile"
@@ -21,4 +22,5 @@ shot_delay = 0.12
 reload_time = 7.7
 aim_length = 225.0
 ready_audio = ExtResource("2_hyyjh")
+damage_level = 2
 metadata/_custom_type_script = "uid://bgp4l7nl10lfi"

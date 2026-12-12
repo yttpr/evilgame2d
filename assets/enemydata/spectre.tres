@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="EnemyData" format=3 uid="uid://b5xn8gge552at"]
+
+[ext_resource type="Texture2D" uid="uid://b0pr32017imxv" path="res://sprites/enemies/EvilGame2D_spectre_WIP.png" id="1_hdte5"]
+[ext_resource type="Script" uid="uid://r0bmhk8523kb" path="res://scripts/enemy/enemy_data.gd" id="1_lhh2t"]
+
+[resource]
+script = ExtResource("1_lhh2t")
+ID = "Spectre"
+image = ExtResource("1_hdte5")
+health = 1
+danger = 2
+description = "\"Remnants of ancient magic...\""
+special = "Phases through walls."
+metadata/_custom_type_script = "uid://r0bmhk8523kb"

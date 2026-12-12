@@ -23,9 +23,11 @@ radius = 24.0
 size = Vector2(61, 101)
 
 [node name="Medamaude" type="CharacterBody2D" unique_id=1327791293 node_paths=PackedStringArray("sprites", "marker")]
-collision_layer = 544
+collision_layer = 33312
 collision_mask = 8
 script = ExtResource("1_ijjo7")
+ID = "Medamaude"
+Identify = Array[String](["Medamaude", "\"Far away from here...\"", "Ironically has poor eyesight."])
 sprites = NodePath("image")
 HP = 27
 healthtype = "Cos"
@@ -57,7 +59,7 @@ script = ExtResource("6_1ppq4")
 shape = SubResource("CircleShape2D_hv2lo")
 
 [node name="hitbox" type="Area2D" parent="." unique_id=340127500 node_paths=PackedStringArray("body")]
-collision_layer = 32
+collision_layer = 32800
 collision_mask = 4
 script = ExtResource("7_yyrey")
 body = NodePath("..")
@@ -85,6 +87,7 @@ texture = ExtResource("10_rcv2q")
 script = ExtResource("11_rtvco")
 vision_range = 180.0
 limit_range = 150.0
+can_target_delay = 0.15
 bored_time = 5.0
 wander_time = 3.0
 wander_chance = 0.6
@@ -112,7 +115,7 @@ damage_type = "Cos"
 dmg_amt = 2
 charge_time = 1.0
 max_clip = 9
-shot_delay = 0.4
+shot_delay = 0.2
 reload_time = 0.6
 move_during_charge = true
 move_during_reload = true

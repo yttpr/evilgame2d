@@ -33,6 +33,7 @@
 [ext_resource type="AudioStream" uid="uid://bg07yyatg10vk" path="res://audio/noise/ui/item_break.wav" id="26_3dhyy"]
 [ext_resource type="Script" uid="uid://b4p350jv3c3hl" path="res://scripts/player/shift_shower.gd" id="29_sd4fq"]
 [ext_resource type="Texture2D" uid="uid://23uke0k47tj0" path="res://sprites/ui/ui_filled_circle.png" id="31_x2cal"]
+[ext_resource type="Script" uid="uid://uvpai4td262g" path="res://scripts/player/character_hitbox.gd" id="34_ufw8r"]
 
 [sub_resource type="SegmentShape2D" id="SegmentShape2D_hv2lo"]
 a = Vector2(-59, 0)
@@ -75,6 +76,9 @@ shader = ExtResource("14_dxrr8")
 shader_parameter/outline_color = Color(1, 1, 0, 1)
 shader_parameter/outline_mod = -1.0
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_semgp"]
+size = Vector2(61, 101)
+
 [node name="PlayerCharacter" type="CharacterBody2D" unique_id=1327791293 node_paths=PackedStringArray("img", "Hitbox", "camera", "ui", "weapon_handler", "items", "sprites")]
 collision_layer = 1030
 collision_mask = 12424
@@ -87,6 +91,7 @@ camera = NodePath("camera")
 ui = NodePath("camera/PlayerUi")
 weapon_handler = NodePath("weapon_manager")
 items = NodePath("ItemHandler")
+Identify = Array[String](["", "The Player Character"])
 sprites = NodePath("image")
 HP = 10
 healthtype = "Cos"
@@ -374,6 +379,19 @@ texture = ExtResource("31_x2cal")
 script = ExtResource("14_ocs0c")
 source = NodePath("..")
 metadata/_custom_type_script = "uid://basegtvj2kev"
+
+[node name="identifier_hitbox" type="Area2D" parent="." unique_id=1926026216 node_paths=PackedStringArray("body")]
+position = Vector2(0, -40)
+collision_layer = 32768
+collision_mask = 0
+script = ExtResource("34_ufw8r")
+body = NodePath("..")
+hitbox_type = "Single"
+sources = Array[String](["Hitscan"])
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="identifier_hitbox" unique_id=2108005550]
+position = Vector2(-1, -11)
+shape = SubResource("RectangleShape2D_semgp")
 
 [connection signal="area_entered" from="image/weapon/DamageCollider" to="image/weapon/DamageCollider" method="_on_body_entered"]
 [connection signal="body_entered" from="image/weapon/DamageCollider" to="image/weapon/DamageCollider" method="_on_body_entered"]

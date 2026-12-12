@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="EnemyData" format=3 uid="uid://vn4kmfmf35bk"]
+
+[ext_resource type="Texture2D" uid="uid://bwfdfchcig7dp" path="res://sprites/enemies/EvilGame2D_convoi_WIP.png" id="1_k5qjv"]
+[ext_resource type="Script" uid="uid://r0bmhk8523kb" path="res://scripts/enemy/enemy_data.gd" id="1_pd64f"]
+
+[resource]
+script = ExtResource("1_pd64f")
+ID = "Convoi"
+image = ExtResource("1_k5qjv")
+health = 3
+description = "\"Happy birthday. Here's your present!\""
+metadata/_custom_type_script = "uid://r0bmhk8523kb"

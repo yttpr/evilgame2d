@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="EnemyData" format=3 uid="uid://d0noivagebspv"]
+
+[ext_resource type="Script" uid="uid://r0bmhk8523kb" path="res://scripts/enemy/enemy_data.gd" id="1_8fyp1"]
+[ext_resource type="Texture2D" uid="uid://00nafkyvtv7o" path="res://sprites/enemies/EvilGame2D_evileye_WIP.png" id="1_njec5"]
+
+[resource]
+script = ExtResource("1_8fyp1")
+ID = "Evileye"
+image = ExtResource("1_njec5")
+health = 5
+danger = 3
+description = "\"I'll watch you fall.\""
+metadata/_custom_type_script = "uid://r0bmhk8523kb"

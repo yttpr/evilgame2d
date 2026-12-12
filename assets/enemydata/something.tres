@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="EnemyData" format=3 uid="uid://b35fv7rnnrpau"]
+
+[ext_resource type="Texture2D" uid="uid://dybii7cc41pfl" path="res://sprites/enemies/EvilGame2D_something_WIP.png" id="1_dv8e2"]
+[ext_resource type="Script" uid="uid://r0bmhk8523kb" path="res://scripts/enemy/enemy_data.gd" id="1_x4iuu"]
+
+[resource]
+script = ExtResource("1_x4iuu")
+ID = "Something"
+image = ExtResource("1_dv8e2")
+health = 2
+danger = 1
+description = "\"It's easier to be no one than someone.\""
+special = "Spawns Derogatories on death."
+metadata/_custom_type_script = "uid://r0bmhk8523kb"

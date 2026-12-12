@@ -8,6 +8,7 @@
 [resource]
 script = ExtResource("3_1okya")
 id = "MechanicalSmg"
+identify = Array[String](["Mechanical SMG", "\"Magnum opus.\""])
 weapon_img = ExtResource("4_qps0g")
 bullet = ExtResource("1_qps0g")
 bullet_type = "Projectile"
@@ -20,4 +21,5 @@ clip_size = 20
 shot_delay = 0.1
 reload_time = 5.0
 ready_audio = ExtResource("2_td11i")
+damage_level = 1
 metadata/_custom_type_script = "uid://bgp4l7nl10lfi"

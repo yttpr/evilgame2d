@@ -8,6 +8,7 @@
 [resource]
 script = ExtResource("3_8elqt")
 id = "Roulettes"
+identify = Array[String](["Roulettes", "\"All in good fun.\"", "Random projectiles."])
 weapon_img = ExtResource("4_nw57q")
 bullet = ExtResource("1_uqy88")
 bullet_type = "???"
@@ -19,4 +20,6 @@ shot_delay = 0.15
 reload_time = 7.77
 aim_length = 75.0
 ready_audio = ExtResource("2_xbqkl")
+damage_level = 1
+special_info = "Gamble responsibly."
 metadata/_custom_type_script = "uid://bgp4l7nl10lfi"

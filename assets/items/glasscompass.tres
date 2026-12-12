@@ -6,8 +6,10 @@
 [resource]
 script = ExtResource("2_sc1a0")
 id = "GlassCompass"
+identify = Array[String](["Glass Compass", "\"See beyond destination\"", "Slightly increase movement speed."])
 image = ExtResource("1_3pt5i")
 multi_mod = Dictionary[String, float]({
 "GetSpd": 1.4
 })
+description = "Move faster."
 metadata/_custom_type_script = "uid://dpfdpn0uv0xmi"

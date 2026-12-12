@@ -8,6 +8,7 @@
 [resource]
 script = ExtResource("3_4njxq")
 id = "Raygun"
+identify = Array[String](["Raygun", "\"More than a toy.\""])
 weapon_img = ExtResource("4_g07l0")
 bullet = ExtResource("1_g07l0")
 bullet_type = "Hitscan"
@@ -20,4 +21,5 @@ clip_size = 10
 shot_delay = 0.12
 reload_time = 5.0
 ready_audio = ExtResource("2_sr0yp")
+damage_level = 1
 metadata/_custom_type_script = "uid://bgp4l7nl10lfi"

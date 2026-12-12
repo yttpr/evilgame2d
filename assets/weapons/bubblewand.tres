@@ -8,6 +8,7 @@
 [resource]
 script = ExtResource("3_lyfde")
 id = "BubbleWand"
+identify = Array[String](["Bubble Wand", "\"Bouncy!\""])
 weapon_img = ExtResource("4_i017b")
 bullet = ExtResource("1_r124s")
 bullet_type = "Projectile_9"
@@ -22,4 +23,6 @@ shot_delay = 1.0
 reload_time = 5.0
 ready_audio = ExtResource("2_i017b")
 audio_mod = -6.0
+damage_level = 2
+special_info = "Bouncy."
 metadata/_custom_type_script = "uid://bgp4l7nl10lfi"

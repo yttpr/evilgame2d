@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="EnemyData" format=3 uid="uid://cp0qhktrfeq0o"]
+
+[ext_resource type="Texture2D" uid="uid://c433avjesadls" path="res://sprites/enemies/EvilGame2D_pumkin_WIP.png" id="1_g8h0k"]
+[ext_resource type="Script" uid="uid://r0bmhk8523kb" path="res://scripts/enemy/enemy_data.gd" id="1_lhdlq"]
+
+[resource]
+script = ExtResource("1_lhdlq")
+ID = "Pumpkin"
+image = ExtResource("1_g8h0k")
+health = 2
+danger = 2
+description = "\"Happy Halloween!!!\""
+metadata/_custom_type_script = "uid://r0bmhk8523kb"

@@ -8,6 +8,7 @@
 [resource]
 script = ExtResource("3_lwrjq")
 id = "NewToy"
+identify = Array[String](["New Toy", "\"It's best to avoid getting too close to them.\"", "Aligned with both axes."])
 weapon_img = ExtResource("4_kooj5")
 bullet = ExtResource("1_aqk30")
 bullet_type = "Projectile"
@@ -20,4 +21,6 @@ shot_delay = 0.4
 reload_time = 5.0
 aim_length = 65.0
 ready_audio = ExtResource("2_kooj5")
+damage_level = 2
+special_info = "Deals both damage types."
 metadata/_custom_type_script = "uid://bgp4l7nl10lfi"

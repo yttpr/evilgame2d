@@ -24,9 +24,11 @@ radius = 30.0
 size = Vector2(61, 73.5)
 
 [node name="Windle" type="CharacterBody2D" unique_id=1327791293 node_paths=PackedStringArray("sprites", "marker", "constant_noise_maker")]
-collision_layer = 544
+collision_layer = 33312
 collision_mask = 8
 script = ExtResource("1_v42r4")
+ID = "Windle"
+Identify = Array[String](["Windle", "\"Let me follow you forever...\""])
 sprites = NodePath("image")
 HP = 6
 healthtype = "Cos"
@@ -62,7 +64,7 @@ script = ExtResource("6_bnh8u")
 shape = SubResource("CircleShape2D_hv2lo")
 
 [node name="hitbox" type="Area2D" parent="." unique_id=340127500 node_paths=PackedStringArray("body")]
-collision_layer = 32
+collision_layer = 32800
 collision_mask = 4
 script = ExtResource("7_0yjqw")
 body = NodePath("..")

@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="EnemyData" format=3 uid="uid://cypvqnkltgxdk"]
+
+[ext_resource type="Texture2D" uid="uid://dvytvgpbcraf3" path="res://sprites/enemies/EvilGame2D_tank_WIP.png" id="1_khr81"]
+[ext_resource type="Script" uid="uid://r0bmhk8523kb" path="res://scripts/enemy/enemy_data.gd" id="1_tw8in"]
+
+[resource]
+script = ExtResource("1_tw8in")
+ID = "Tank"
+image = ExtResource("1_khr81")
+health = 4
+danger = 3
+description = "\"No one wins in war.\""
+metadata/_custom_type_script = "uid://r0bmhk8523kb"

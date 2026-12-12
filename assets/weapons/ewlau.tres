@@ -8,6 +8,7 @@
 [resource]
 script = ExtResource("3_samla")
 id = "Ewlau"
+identify = Array[String](["Ewlau", "\"My other.\"", "Shoots from the mouse towards the player. Has a bayonet."])
 weapon_img = ExtResource("4_qk1xj")
 bullet = ExtResource("1_qk1xj")
 bullet_type = "Projectile"
@@ -23,4 +24,6 @@ aim_length = 55.0
 ready_audio = ExtResource("2_qk1xj")
 melee = true
 melee_range = 12.0
+damage_level = 1
+special_info = "Reverses from the mouse."
 metadata/_custom_type_script = "uid://bgp4l7nl10lfi"

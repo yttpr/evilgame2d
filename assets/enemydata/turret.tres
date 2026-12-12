@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="EnemyData" format=3 uid="uid://b1n8mh5yo2afb"]
+
+[ext_resource type="Texture2D" uid="uid://d10tvtsr4y54w" path="res://sprites/enemies/EvilGame2D_turret_WIP.png" id="1_8rhxg"]
+[ext_resource type="Script" uid="uid://r0bmhk8523kb" path="res://scripts/enemy/enemy_data.gd" id="1_810py"]
+
+[resource]
+script = ExtResource("1_810py")
+ID = "Turret"
+image = ExtResource("1_8rhxg")
+use_frame = 3
+health = 2
+danger = 3
+description = "\"Tools designed only to cause harm.\""
+metadata/_custom_type_script = "uid://r0bmhk8523kb"

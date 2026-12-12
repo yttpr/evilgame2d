@@ -7,6 +7,8 @@
 [resource]
 script = ExtResource("2_yqx7t")
 id = "Dial"
+identify = Array[String](["Dial", "\"Don't pick up...\"", "Reloads guns automatically over time."])
 image = ExtResource("1_yqx7t")
 logic = ExtResource("2_f1w7l")
+description = "Slowly reload inactive weapons."
 metadata/_custom_type_script = "uid://dpfdpn0uv0xmi"

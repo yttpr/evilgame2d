@@ -8,6 +8,7 @@
 [resource]
 script = ExtResource("3_by0j1")
 id = "Moonlight"
+identify = Array[String](["Moonlight", "\"Sonata in C# minor.\"", "Hold down Shoot to accelerate projectiles."])
 weapon_img = ExtResource("4_spaou")
 bullet = ExtResource("1_spaou")
 bullet_type = "Projectile_9"
@@ -21,4 +22,7 @@ shot_delay = 0.15
 reload_time = 1.8
 skip_auto_reload = true
 ready_audio = ExtResource("2_spaou")
+damage_level = 1
+charge_weapon = true
+special_info = "Hold to increase projectile speed."
 metadata/_custom_type_script = "uid://bgp4l7nl10lfi"

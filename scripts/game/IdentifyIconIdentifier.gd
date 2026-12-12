@@ -1,0 +1,3 @@
+class_name IdentifyIconIdentifier
+
+extends WeaponIconIdentifier

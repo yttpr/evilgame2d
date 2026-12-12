@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="EnemyData" format=3 uid="uid://bb88q5m8hgajx"]
+
+[ext_resource type="Script" uid="uid://r0bmhk8523kb" path="res://scripts/enemy/enemy_data.gd" id="1_03x3i"]
+[ext_resource type="Texture2D" uid="uid://bajfoehire18o" path="res://sprites/enemies/EvilGame2D_obelisk_WIP.png" id="1_05gvp"]
+
+[resource]
+script = ExtResource("1_03x3i")
+ID = "Obelisk"
+image = ExtResource("1_05gvp")
+health = 3
+danger = 2
+description = "\"The perfect geometry.\""
+special = "Swaps health color constantly."
+metadata/_custom_type_script = "uid://r0bmhk8523kb"

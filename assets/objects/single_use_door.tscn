@@ -4,6 +4,7 @@
 [ext_resource type="Texture2D" uid="uid://ul310w41cksl" path="res://sprites/objects/door.png" id="2_00b28"]
 [ext_resource type="Texture2D" uid="uid://bgy244ribkjl4" path="res://sprites/objects/boarded_door.png" id="3_00b28"]
 [ext_resource type="Script" uid="uid://dbrac607rkeer" path="res://scripts/game/basic_audio.gd" id="3_wfplp"]
+[ext_resource type="PackedScene" uid="uid://bkubwbjyo8t" path="res://assets/ui/identifier_hitbox.tscn" id="5_wfplp"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_00b28"]
 size = Vector2(64, 23)
@@ -15,6 +16,7 @@ script = ExtResource("1_nn1ww")
 image = NodePath("Sprite2D")
 unlockedicon = ExtResource("2_00b28")
 lockedicon = ExtResource("3_00b28")
+Identify = Array[String](["Door", "", "Interact with to enter."])
 HP = 0
 points = 0
 i_frame_time = 0.0
@@ -33,3 +35,7 @@ texture = ExtResource("2_00b28")
 
 [node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=1110922268]
 script = ExtResource("3_wfplp")
+
+[node name="identifier_hitbox" parent="." unique_id=1065231699 node_paths=PackedStringArray("body") instance=ExtResource("5_wfplp")]
+position = Vector2(1, -40)
+body = NodePath("..")

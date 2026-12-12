@@ -7,6 +7,10 @@
 [ext_resource type="Texture2D" uid="uid://o77tpc5rh57k" path="res://sprites/weapons/EvilGame2D_Sniper_WIP.png" id="2_jglkh"]
 [ext_resource type="Texture2D" uid="uid://c402sdeegs6vv" path="res://sprites/ui/reload.png" id="3_jokgr"]
 [ext_resource type="Texture2D" uid="uid://pkw34oukcabh" path="res://sprites/weapons/placeholder_weapon.png" id="3_oj31e"]
+[ext_resource type="Script" uid="uid://b8xtkyolhdy8h" path="res://scripts/game/WeaponIconIdentifier.gd" id="7_fqk8w"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_hv2lo"]
+size = Vector2(80, 82)
 
 [node name="WeaponDisplay" type="Node2D" unique_id=1940058706 node_paths=PackedStringArray("displays", "reload")]
 material = ExtResource("1_5frv2")
@@ -23,12 +27,13 @@ material = ExtResource("1_5frv2")
 scale = Vector2(2.5, 2.5)
 texture = ExtResource("3_jokgr")
 
-[node name="primary" type="Node2D" parent="." unique_id=353433729 node_paths=PackedStringArray("frame", "weapon", "cooldown")]
+[node name="primary" type="Node2D" parent="." unique_id=353433729 node_paths=PackedStringArray("frame", "weapon", "cooldown", "identifier")]
 material = ExtResource("1_5frv2")
 script = ExtResource("2_0axah")
 frame = NodePath("frame")
 weapon = NodePath("weapon")
 cooldown = NodePath("cooldown")
+identifier = NodePath("WeaponIconIdentifier")
 
 [node name="frame" type="Sprite2D" parent="primary" unique_id=1515207231]
 material = ExtResource("1_5frv2")
@@ -59,13 +64,24 @@ offset_right = 42.0
 grow_horizontal = 2
 color = Color(1, 1, 1, 0.4862745)
 
-[node name="secondary" type="Node2D" parent="." unique_id=843991189 node_paths=PackedStringArray("frame", "weapon", "cooldown")]
+[node name="WeaponIconIdentifier" type="Area2D" parent="primary" unique_id=1882321773 node_paths=PackedStringArray("icon")]
+collision_layer = 32768
+collision_mask = 0
+script = ExtResource("7_fqk8w")
+icon = NodePath("..")
+metadata/_custom_type_script = "uid://b8xtkyolhdy8h"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="primary/WeaponIconIdentifier" unique_id=802461869]
+shape = SubResource("RectangleShape2D_hv2lo")
+
+[node name="secondary" type="Node2D" parent="." unique_id=843991189 node_paths=PackedStringArray("frame", "weapon", "cooldown", "identifier")]
 material = ExtResource("1_5frv2")
 position = Vector2(90, 0)
 script = ExtResource("2_0axah")
 frame = NodePath("frame")
 weapon = NodePath("weapon")
 cooldown = NodePath("cooldown")
+identifier = NodePath("WeaponIconIdentifier")
 
 [node name="frame" type="Sprite2D" parent="secondary" unique_id=326102357]
 material = ExtResource("1_5frv2")
@@ -95,3 +111,13 @@ offset_top = -84.0
 offset_right = 42.0
 grow_horizontal = 2
 color = Color(1, 1, 1, 0.4862745)
+
+[node name="WeaponIconIdentifier" type="Area2D" parent="secondary" unique_id=995283082 node_paths=PackedStringArray("icon")]
+collision_layer = 32768
+collision_mask = 0
+script = ExtResource("7_fqk8w")
+icon = NodePath("..")
+metadata/_custom_type_script = "uid://b8xtkyolhdy8h"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="secondary/WeaponIconIdentifier" unique_id=1530928286]
+shape = SubResource("RectangleShape2D_hv2lo")

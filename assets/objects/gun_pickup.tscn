@@ -8,7 +8,7 @@
 radius = 24.0
 
 [node name="Gun" type="CharacterBody2D" unique_id=1327791293 node_paths=PackedStringArray("image", "label")]
-collision_layer = 2048
+collision_layer = 34816
 collision_mask = 0
 script = ExtResource("1_ib0f4")
 image = NodePath("image")
@@ -16,6 +16,7 @@ max_hotbar_size = 10
 label = NodePath("Label")
 label_off_time = 0.5
 marker_offset = Vector2(0, 100)
+Identify = Array[String]([""])
 HP = 0
 points = 0
 i_frame_time = 0.0

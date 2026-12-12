@@ -28,9 +28,11 @@ radius = 24.0
 radius = 48.0
 
 [node name="Evileye" type="CharacterBody2D" unique_id=1327791293 node_paths=PackedStringArray("sprites", "marker", "constant_noise_maker")]
-collision_layer = 544
+collision_layer = 33312
 collision_mask = 8
 script = ExtResource("1_mwc0d")
+ID = "Evileye"
+Identify = Array[String](["Evileye", "\"One day you will die.\"", "Keep moving."])
 sprites = NodePath("image")
 HP = 500
 healthtype = "Sin"
@@ -70,7 +72,7 @@ script = ExtResource("6_x0v5y")
 shape = SubResource("CircleShape2D_hv2lo")
 
 [node name="hitbox" type="Area2D" parent="." unique_id=340127500 node_paths=PackedStringArray("body")]
-collision_layer = 32
+collision_layer = 32800
 collision_mask = 4
 script = ExtResource("7_sqqnu")
 body = NodePath("..")

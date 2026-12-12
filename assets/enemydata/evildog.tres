@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="EnemyData" format=3 uid="uid://baqw40wbl8itt"]
+
+[ext_resource type="Texture2D" uid="uid://dqb04nuqwndg1" path="res://sprites/enemies/EvilGame2D_Dog_WIP.png" id="1_lmnbj"]
+[ext_resource type="Script" uid="uid://r0bmhk8523kb" path="res://scripts/enemy/enemy_data.gd" id="1_qjwre"]
+
+[resource]
+script = ExtResource("1_qjwre")
+ID = "Evildog"
+image = ExtResource("1_lmnbj")
+health = 2
+danger = 2
+description = "\"Succumb to me.\""
+special = "Swaps health color on taking damage."
+metadata/_custom_type_script = "uid://r0bmhk8523kb"

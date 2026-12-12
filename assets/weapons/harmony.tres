@@ -8,6 +8,7 @@
 [resource]
 script = ExtResource("3_yv8o6")
 id = "Harmony"
+identify = Array[String](["Harmony", "\"But nothing could compare...\"", "High velocity explosive projectile. Causes self damage."])
 weapon_img = ExtResource("4_omry0")
 bullet = ExtResource("1_omry0")
 bullet_type = "Projectile"
@@ -18,4 +19,7 @@ knockback = 1885.0
 clip_size = 1
 reload_time = 5.0
 ready_audio = ExtResource("2_omry0")
+damage_level = 3
+self_damage = true
+special_info = "But nothing compares to the sound it makes when it eats a human."
 metadata/_custom_type_script = "uid://bgp4l7nl10lfi"

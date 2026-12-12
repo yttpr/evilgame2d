@@ -8,6 +8,7 @@
 [resource]
 script = ExtResource("3_hxohx")
 id = "Cascade"
+identify = Array[String](["Cascade", "\"The stars shine bright tonight.\"", "Projectiles double and bounce."])
 weapon_img = ExtResource("4_fpjyv")
 bullet = ExtResource("1_fpjyv")
 bullet_type = "Projectile"
@@ -19,4 +20,6 @@ clip_size = 1
 reload_time = 5.0
 ready_audio = ExtResource("2_g66ul")
 audio_mod = -6.0
+damage_level = 1
+special_info = "Constellation maker."
 metadata/_custom_type_script = "uid://bgp4l7nl10lfi"

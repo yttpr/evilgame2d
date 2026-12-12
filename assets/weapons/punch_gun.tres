@@ -8,6 +8,7 @@
 [resource]
 script = ExtResource("3_vunu4")
 id = "Punch_Gun"
+identify = Array[String](["Punch Gun", "\"POW!\"", "Has significant knockback."])
 weapon_img = ExtResource("4_jscu6")
 bullet = ExtResource("1_unhro")
 bullet_type = "Power"
@@ -19,4 +20,6 @@ clip_size = 4
 shot_delay = 0.8
 reload_time = 4.5
 ready_audio = ExtResource("2_jscu6")
+damage_level = 1
+special_info = "Punches very far."
 metadata/_custom_type_script = "uid://bgp4l7nl10lfi"

@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="EnemyData" format=3 uid="uid://ckg7ardobdni5"]
+
+[ext_resource type="Texture2D" uid="uid://djmrnrdejlwje" path="res://sprites/enemies/EvilGame2D_Lullaby_WIP.png" id="1_dnk05"]
+[ext_resource type="Script" uid="uid://r0bmhk8523kb" path="res://scripts/enemy/enemy_data.gd" id="1_qoi68"]
+
+[resource]
+script = ExtResource("1_qoi68")
+ID = "Lullaby"
+image = ExtResource("1_dnk05")
+health = 4
+danger = 3
+description = "\"Don't you remember this song? I used to sing it to you when you were little.\""
+special = "Won't move when looked at. Teleports away when stared at for a while."
+metadata/_custom_type_script = "uid://r0bmhk8523kb"

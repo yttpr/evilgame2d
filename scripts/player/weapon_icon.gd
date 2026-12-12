@@ -7,3 +7,5 @@ extends Node2D
 @export var weapon : Sprite2D
 @export var cooldown : Node2D
 @export var type : Sprite2D
+
+@export var identifier : WeaponIconIdentifier

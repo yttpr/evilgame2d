@@ -8,6 +8,7 @@
 [resource]
 script = ExtResource("3_mfjpm")
 id = "Swarm"
+identify = Array[String](["Swarm", "\"Where does one go when they die?\"", "Butterflies pathfind to targets."])
 weapon_img = ExtResource("4_vqi0g")
 bullet = ExtResource("1_vqi0g")
 bullet_type = "Projectile"
@@ -19,4 +20,6 @@ clip_size = 7
 shot_delay = 0.2
 reload_time = 3.0
 ready_audio = ExtResource("2_qtdfc")
+damage_level = 1
+special_info = "Hunts down the adversaries."
 metadata/_custom_type_script = "uid://bgp4l7nl10lfi"

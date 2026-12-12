@@ -23,9 +23,11 @@ radius = 31.0
 size = Vector2(87.875, 95.875)
 
 [node name="Tank" type="CharacterBody2D" unique_id=1327791293 node_paths=PackedStringArray("sprites", "marker", "constant_noise_maker")]
-collision_layer = 544
+collision_layer = 33312
 collision_mask = 8
 script = ExtResource("1_xw3sy")
+ID = "Tank"
+Identify = Array[String](["Semi-Realistic Tank", "\"Biological in nature.\""])
 sprites = NodePath("image")
 HP = 99
 healthtype = "Sin"
@@ -62,7 +64,7 @@ script = ExtResource("7_aipyi")
 shape = SubResource("CircleShape2D_hv2lo")
 
 [node name="hitbox" type="Area2D" parent="." unique_id=340127500 node_paths=PackedStringArray("body")]
-collision_layer = 32
+collision_layer = 32800
 collision_mask = 4
 script = ExtResource("8_uyqka")
 body = NodePath("..")

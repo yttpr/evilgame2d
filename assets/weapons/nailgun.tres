@@ -8,6 +8,7 @@
 [resource]
 script = ExtResource("3_3l6vr")
 id = "Nailgun"
+identify = Array[String](["Nailgun", "\"How to cause pain.\"", ""])
 weapon_img = ExtResource("4_5jtxf")
 bullet = ExtResource("1_jlkhj")
 bullet_type = "Projectile"
@@ -20,4 +21,5 @@ shot_delay = 0.02
 reload_time = 11.5
 aim_length = 50.0
 ready_audio = ExtResource("2_5jtxf")
+damage_level = 1
 metadata/_custom_type_script = "uid://bgp4l7nl10lfi"

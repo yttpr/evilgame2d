@@ -3,6 +3,7 @@ class_name WeaponData
 extends Resource
 
 @export var id : String
+@export var identify : Array[String]
 
 @export var weapon_img : Texture2D
 @export var bullet : PackedScene
@@ -40,3 +41,10 @@ extends Resource
 
 @export var melee : bool
 @export var melee_range : float
+
+# terminal info
+##0-3, none, low, medium, high
+@export var damage_level : int
+@export var self_damage : bool
+@export var charge_weapon : bool
+@export var special_info : String

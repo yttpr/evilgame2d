@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://bkubwbjyo8t"]
+
+[ext_resource type="Script" uid="uid://uvpai4td262g" path="res://scripts/player/character_hitbox.gd" id="1_ejwcq"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ng2gj"]
+size = Vector2(61, 101)
+
+[node name="identifier_hitbox" type="Area2D" unique_id=1065231699]
+collision_layer = 32768
+collision_mask = 0
+script = ExtResource("1_ejwcq")
+hitbox_type = "Single"
+sources = Array[String](["Hitscan"])
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=552373703]
+position = Vector2(-1, -11)
+shape = SubResource("RectangleShape2D_ng2gj")

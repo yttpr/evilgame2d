@@ -51,6 +51,8 @@ func _ready() -> void:
 		health_cost = Manager._get_run_arg(objectname + "_hearts")
 	
 	image.texture = weapon.image
+	Identify = weapon.identify
+	if !Identify or Identify.size() <= 0: Identify = [""]
 	label.visible = false
 
 @export var include_starters : bool
@@ -105,6 +107,8 @@ func _run() -> void:
 				Manager._set_run_bool(weapon.id, true)
 			weapon = current
 			image.texture = weapon.image
+			Identify = weapon.identify
+			if !Identify or Identify.size() <= 0: Identify = [""]
 			health_cost = 0
 			coin_cost = 0
 			Manager._set_run_arg(self.objectname, weapon.id.to_lower())
@@ -124,6 +128,8 @@ func _run() -> void:
 				Manager._set_run_bool(weapon.id, true)
 			weapon = current
 			image.texture = weapon.image
+			Identify = weapon.identify
+			if !Identify or Identify.size() <= 0: Identify = [""]
 			health_cost = 0
 			coin_cost = 0
 			Manager._set_run_arg(self.objectname, weapon.id.to_lower())

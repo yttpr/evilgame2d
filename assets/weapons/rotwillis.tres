@@ -8,6 +8,7 @@
 [resource]
 script = ExtResource("3_tejaj")
 id = "Rotwillis"
+identify = Array[String](["Rotwillis", "\"Souls of the dead.\"", "Hunts targets through the semi-incorporeal."])
 weapon_img = ExtResource("4_7q42c")
 bullet = ExtResource("1_7q42c")
 bullet_type = "Projectile"
@@ -22,4 +23,6 @@ shot_delay = 0.3
 reload_time = 12.0
 ready_audio = ExtResource("2_wk4d8")
 audio_mod = -6.0
+damage_level = 1
+special_info = "Hunts through walls."
 metadata/_custom_type_script = "uid://bgp4l7nl10lfi"

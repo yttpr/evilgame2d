@@ -6,6 +6,7 @@
 [ext_resource type="Script" uid="uid://d1htkwex8rk0i" path="res://scripts/objects/base_destructible.gd" id="4_81w1g"]
 [ext_resource type="Resource" uid="uid://bqv2aw2xge0mj" path="res://assets/objects/health_gibs.tres" id="5_mmkls"]
 [ext_resource type="Texture2D" uid="uid://e80v8mhgioca" path="res://sprites/objects/expensivedispenser.png" id="6_wxsos"]
+[ext_resource type="PackedScene" uid="uid://bkubwbjyo8t" path="res://assets/ui/identifier_hitbox.tscn" id="7_te4yr"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_hv2lo"]
 size = Vector2(64, 64)
@@ -26,7 +27,7 @@ fill_from = Vector2(0.5086806, 0.5190972)
 fill_to = Vector2(0.8350694, 0.8315972)
 
 [node name="HealthInteractible" type="CharacterBody2D" unique_id=2134730539 node_paths=PackedStringArray("body", "label", "talker")]
-collision_layer = 2048
+collision_layer = 34816
 collision_mask = 0
 script = ExtResource("1_wxsos")
 body = NodePath("Healing")
@@ -39,6 +40,7 @@ label_off_time = 0.5
 talker = NodePath("dialogue")
 talk_time = 3.0
 marker_offset = Vector2(0, -16)
+Identify = Array[String](["Overhealth Station", "Interact with to buy healing.", "Also allows the purchase of temporary overheal for increased prices."])
 despawn_time = -1.0
 despawn_length = -1.0
 metadata/_custom_type_script = "uid://d2l51ws3oab8m"
@@ -123,3 +125,7 @@ theme_override_font_sizes/font_size = 12
 text = "Already at full health!"
 horizontal_alignment = 1
 vertical_alignment = 1
+
+[node name="identifier_hitbox" parent="." unique_id=1065231699 node_paths=PackedStringArray("body") instance=ExtResource("7_te4yr")]
+position = Vector2(0, -64)
+body = NodePath("..")

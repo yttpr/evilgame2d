@@ -27,7 +27,7 @@ tracer_time = 0.06
 shot_sound = ExtResource("2_120ep")
 audio_mod = 6.0
 make_gibs = true
-death_quote = Array[String](["\"N.\"", "\"Nn.\"", "\"You caused this.\"", "\"You broke the rules.\"", "\"Punishment.\"", "\"Justice.\"", "\"Name.\"", "\"Identification.\"", "\"Number.\"", "\"Your fault.\"", "\"Actions have consequences.\""])
+death_quote = Array[String](["\"N.\"", "\"Nn.\"", "\"You caused this.\"", "\"You broke the rules.\"", "\"Punishment.\"", "\"Justice.\"", "\"Name.\"", "\"Identification.\"", "\"Number.\"", "\"Your fault.\"", "\"Actions have consequences.\"", "\"The Reckoner arrives.\"", "\"The apocalypse comes.\"", "\"The end is approaching...\""])
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1458183932]
 material = ExtResource("3_263hc")

@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="EnemyData" format=3 uid="uid://b0lx3d2gv30af"]
+
+[ext_resource type="Script" uid="uid://r0bmhk8523kb" path="res://scripts/enemy/enemy_data.gd" id="1_srfsi"]
+[ext_resource type="Texture2D" uid="uid://bmjxjnt5dame3" path="res://sprites/enemies/EvilGame2D_ODE_WIP.png" id="1_yegr8"]
+
+[resource]
+script = ExtResource("1_srfsi")
+ID = "Ode"
+image = ExtResource("1_yegr8")
+health = 2
+danger = 1
+description = "\"There's something in the forest...\""
+metadata/_custom_type_script = "uid://r0bmhk8523kb"

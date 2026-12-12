@@ -7,12 +7,14 @@
 [resource]
 script = ExtResource("3_ep8ue")
 id = "BrokenGun"
+identify = Array[String](["Broken Gun?", "\"It's a stick.\"", "This is not a weapon."])
 weapon_img = ExtResource("3_rvbbq")
 bullet_type = "None"
-weapon_type = "Bullet"
+weapon_type = "None"
 damage_type = "NULL"
 pierce_amt = -1
 ready_audio = ExtResource("2_r3su1")
 audio_mod = -4.0
 inert = true
+special_info = "Non-functional."
 metadata/_custom_type_script = "uid://bgp4l7nl10lfi"

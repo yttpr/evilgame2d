@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="EnemyData" format=3 uid="uid://cr3ot5r0ji11v"]
+
+[ext_resource type="Script" uid="uid://r0bmhk8523kb" path="res://scripts/enemy/enemy_data.gd" id="1_6u52x"]
+[ext_resource type="Texture2D" uid="uid://b54pdy6k00rqw" path="res://sprites/enemies/EvilGame2D_derogatory_WIP.png" id="1_5434u"]
+
+[resource]
+script = ExtResource("1_6u52x")
+ID = "Derogatory"
+image = ExtResource("1_5434u")
+health = 1
+danger = 1
+description = "\"Someone always does.\""
+metadata/_custom_type_script = "uid://r0bmhk8523kb"

@@ -7,8 +7,10 @@
 [resource]
 script = ExtResource("3_80m1n")
 id = "FrequencyIsolator"
+identify = Array[String](["Frequency Isolator", "Blocks damage, on a cooldown."])
 image = ExtResource("1_gkul2")
 logic = ExtResource("2_gkul2")
 cost_type = "Cooldown"
 cost_amt = 120.0
+description = "Block an instance of damage."
 metadata/_custom_type_script = "uid://dpfdpn0uv0xmi"

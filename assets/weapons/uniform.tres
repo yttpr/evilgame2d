@@ -8,6 +8,7 @@
 [resource]
 script = ExtResource("3_3rqf4")
 id = "Uniform"
+identify = Array[String](["Uniform", "\"Nobody's even to blame.\""])
 weapon_img = ExtResource("4_2sr11")
 bullet = ExtResource("1_2sr11")
 bullet_type = "Hitscan"
@@ -20,4 +21,5 @@ clip_size = 10
 shot_delay = 0.12
 reload_time = 5.0
 ready_audio = ExtResource("2_4ibd7")
+damage_level = 1
 metadata/_custom_type_script = "uid://bgp4l7nl10lfi"

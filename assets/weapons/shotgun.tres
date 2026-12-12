@@ -8,6 +8,7 @@
 [resource]
 script = ExtResource("2_0so2b")
 id = "Shotgun"
+identify = Array[String](["Shotgun", "\"No explanation necessary.\""])
 weapon_img = ExtResource("4_0so2b")
 bullet = ExtResource("1_5dbhs")
 bullet_type = "Hitscan"
@@ -18,4 +19,5 @@ knockback = 350.0
 clip_size = 2
 reload_time = 2.5
 ready_audio = ExtResource("2_1ayb6")
+damage_level = 2
 metadata/_custom_type_script = "uid://bgp4l7nl10lfi"

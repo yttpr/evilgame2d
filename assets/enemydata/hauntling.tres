@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="EnemyData" format=3 uid="uid://c7oy4xok80qu6"]
+
+[ext_resource type="Texture2D" uid="uid://bhwiax8q2433f" path="res://sprites/enemies/EvilGame2D_hauntling_WIP.png" id="1_ss73k"]
+[ext_resource type="Script" uid="uid://r0bmhk8523kb" path="res://scripts/enemy/enemy_data.gd" id="1_uiu1i"]
+
+[resource]
+script = ExtResource("1_uiu1i")
+ID = "Hauntling"
+image = ExtResource("1_ss73k")
+health = 1
+danger = 1
+description = "\"In the shadows of your house... In the corners of you room...\""
+special = "Can only be seen when directly looked at. Can only see when seen."
+metadata/_custom_type_script = "uid://r0bmhk8523kb"

@@ -4,8 +4,11 @@ extends BaseInteractible
 @export var image : Sprite2D
 @export var noise : AudioStream
 
+
 func _ready() -> void:
 	self.image.texture = chara.image
+	if Identify and Identify.size() > 0:
+		Identify[0] = chara.id
 	image.always_animate = chara.idle_anims
 	if chara.idle_anims:
 		image.hframes = 8
@@ -19,6 +22,8 @@ func _run() -> void:
 	Manager.Player.weapon_handler._reset_arrays()
 	chara = old
 	self.image.texture = chara.image
+	if Identify and Identify.size() > 0:
+		Identify[0] = chara.id
 	image.always_animate = chara.idle_anims
 	if chara.idle_anims:
 		image.hframes = 8
@@ -39,6 +44,8 @@ func _process(delta: float) -> void:
 	if Manager.Player.data == chara:
 		chara = ResourceLoader.load("res://assets/characters/saturn_character.tres")
 		self.image.texture = chara.image
+		if Identify and Identify.size() > 0:
+			Identify[0] = chara.id
 		if chara.idle_anims:
 			image.hframes = 8
 		else:

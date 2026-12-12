@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="EnemyData" format=3 uid="uid://bxyhg57y1pj3j"]
+
+[ext_resource type="Texture2D" uid="uid://c17ntnhrfe84c" path="res://sprites/enemies/EvilGame2D_Machine_WIP.png" id="1_7aopr"]
+[ext_resource type="Script" uid="uid://r0bmhk8523kb" path="res://scripts/enemy/enemy_data.gd" id="1_rm50s"]
+
+[resource]
+script = ExtResource("1_rm50s")
+ID = "Machine"
+image = ExtResource("1_7aopr")
+health = 3
+danger = 2
+description = "\"Yours, Truly.\""
+metadata/_custom_type_script = "uid://r0bmhk8523kb"

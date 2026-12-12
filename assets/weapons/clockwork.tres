@@ -8,6 +8,7 @@
 [resource]
 script = ExtResource("3_hl6b7")
 id = "Clockwork"
+identify = Array[String](["Clockwork", "\"Like it.\"", "Burst fire in 3s."])
 weapon_img = ExtResource("4_2stbr")
 bullet = ExtResource("1_l0teq")
 bullet_type = "Projectile_9"
@@ -22,4 +23,5 @@ shot_delay = 0.65
 reload_time = 3.5
 aim_length = 125.0
 ready_audio = ExtResource("2_l0teq")
+damage_level = 2
 metadata/_custom_type_script = "uid://bgp4l7nl10lfi"

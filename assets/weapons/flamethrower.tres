@@ -8,6 +8,7 @@
 [resource]
 script = ExtResource("3_kn38x")
 id = "Flamethrower"
+identify = Array[String](["Flamethrower", "\"Throws flames\"", "Causes self damage."])
 weapon_img = ExtResource("4_2tvkv")
 bullet = ExtResource("1_2tvkv")
 bullet_type = "Projectile"
@@ -19,4 +20,6 @@ clip_size = 15
 shot_delay = 0.1
 reload_time = 6.0
 ready_audio = ExtResource("2_7jli4")
+damage_level = 1
+self_damage = true
 metadata/_custom_type_script = "uid://bgp4l7nl10lfi"
