@@ -372,7 +372,7 @@ func _process(delta: float) -> void:
 	if current_clip >= max_clip:
 		_silent_end_reload()
 	if !mouse_down and do_charge:
-		if charge_tick <= 0:
+		if charge_tick <= 0 and !Manager.lock_shooting and !Manager.lock_input:
 			_shoot()
 		charge_tick += delta
 		if charge_tick > chargeup_time:
