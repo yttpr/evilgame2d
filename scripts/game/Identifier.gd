@@ -41,7 +41,7 @@ func _ready() -> void:
 var clicked : bool
 var hotkey : bool
 func _input(event: InputEvent) -> void:
-	if event is InputEventKey and event.keycode == KEY_ALT:
+	if event is InputEventKey and event.keycode == Manager.identifier_key:
 		hotkey = event.pressed
 		if (!hotkey):
 			clicked = false
@@ -58,6 +58,10 @@ func _physics_process(delta: float) -> void:
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
 	_update_text_holder()
+	
+	if Manager.hide_identifier_button == ui_holder.visible:
+		ui_holder.visible = !Manager.hide_identifier_button
+	
 	if Manager.is_paused or Manager.lock_input or !Manager.Player or Manager.Player.is_dead: 
 		return
 	
@@ -66,11 +70,9 @@ func _process(delta: float) -> void:
 		identify_active = trigger
 		if trigger: 
 			GlobalNoise._play_sound(active_sound, active_mod, active_pitch)
-			Manager.in_identify = true
 		else: 
 			GlobalNoise._play_sound(deactive_sound, deactive_mod, deactive_pitch)
-			if !over_button:
-				Manager.in_identify = false
+
 	
 	if over_button or identify_active:
 		ui_holder.modulate = active_c
@@ -133,12 +135,15 @@ func _on_body_exited(body: Node2D) -> void:
 		objects_game.erase(body)
 
 func _icon_mouse_enter() -> void:
+	if Manager.hide_identifier_button:
+		return
 	over_button = true
 	Manager.in_identify = true
 func _icon_mouse_exit() -> void:
+	if Manager.hide_identifier_button:
+		return
 	over_button = false
-	if !identify_active:
-		Manager.in_identify = false
+	Manager.in_identify = false
 
 func _get_priority_text() -> Array[String]:
 	if objects_ui.size() > 0:

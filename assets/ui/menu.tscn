@@ -24,6 +24,11 @@
 [ext_resource type="Texture2D" uid="uid://cmus8eiud5cec" path="res://sprites/weapons/projectiles/star_bullet.png" id="18_4epor"]
 [ext_resource type="Texture2D" uid="uid://bg8oj8jvbe8d3" path="res://sprites/ui/noise_name.png" id="20_08n47"]
 [ext_resource type="Texture2D" uid="uid://cu2mb0231nynj" path="res://sprites/ui/music_name.png" id="21_s5pc3"]
+[ext_resource type="Texture2D" uid="uid://dnlrrm233rm2c" path="res://sprites/ui/identifier_enabled_unpressed.png" id="25_fblmb"]
+[ext_resource type="Texture2D" uid="uid://dh40pprijf5ka" path="res://sprites/ui/identifier_enabled_pressed.png" id="26_4q6pu"]
+[ext_resource type="Script" uid="uid://dhxe6jktcc2cx" path="res://scripts/game/identifier_toggle_button.gd" id="27_1svmb"]
+[ext_resource type="Texture2D" uid="uid://cm00g7po1q2as" path="res://sprites/ui/identifier_disabled_unpressed.png" id="28_jartt"]
+[ext_resource type="Texture2D" uid="uid://m756pr2hq0rx" path="res://sprites/ui/identifier_disabled_pressed.png" id="29_wo1xl"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_yofms"]
 content_margin_left = 4.0
@@ -54,7 +59,7 @@ grow_vertical = 2
 size_flags_horizontal = 4
 script = ExtResource("1_ugq0a")
 border = NodePath("TextureRect")
-buttons = [NodePath("TextureButton"), NodePath("ExitButton"), NodePath("SettingsButton"), NodePath("SuicideButton")]
+buttons = [NodePath("TextureButton"), NodePath("ExitButton"), NodePath("SettingsButton"), NodePath("SuicideButton"), NodePath("IdentifierToggleButton")]
 audiosliders = [NodePath("Noise"), NodePath("SettingsButton"), NodePath("Music"), NodePath("image_holder_audio")]
 death_handler = NodePath("text_holder")
 in_time = 1.0
@@ -130,6 +135,24 @@ script = ExtResource("12_f7xw6")
 handler = NodePath("..")
 death_quotes = Array[String](["\"You can't run away forever.\"", "\"You really hate me that much?\"", "\"Don't you want to be here?\"", "\"Do you want to leave that much?\"", "\"I'm sorry I'm not enough for you...\"", "\"I'll miss you.\"", "\"See you soon.\"", "\"See you later, I suppose.\"", "\"...I guess it's your life to live...\"", "\"Are you really sure you want to do this?\""])
 metadata/_custom_type_script = "uid://bwwv6jctl5q3t"
+
+[node name="IdentifierToggleButton" type="TextureButton" parent="." unique_id=1641389822]
+z_index = 25
+material = ExtResource("1_eroip")
+layout_mode = 0
+offset_left = 216.0
+offset_top = -98.0
+offset_right = 728.0
+offset_bottom = 158.0
+scale = Vector2(0.5, 0.5)
+texture_normal = ExtResource("25_fblmb")
+texture_hover = ExtResource("26_4q6pu")
+script = ExtResource("27_1svmb")
+normal_enabled = ExtResource("25_fblmb")
+hover_enabled = ExtResource("26_4q6pu")
+normal_disabled = ExtResource("28_jartt")
+hover_disabled = ExtResource("29_wo1xl")
+metadata/_custom_type_script = "uid://dhxe6jktcc2cx"
 
 [node name="TextureRect" type="Sprite2D" parent="." unique_id=571275672]
 z_index = 8
@@ -1173,5 +1196,6 @@ texture = ExtResource("21_s5pc3")
 [connection signal="pressed" from="ExitButton" to="ExitButton" method="_botton_pressed"]
 [connection signal="pressed" from="SettingsButton" to="." method="_toggle_audio"]
 [connection signal="pressed" from="SuicideButton" to="SuicideButton" method="_botton_pressed"]
+[connection signal="pressed" from="IdentifierToggleButton" to="IdentifierToggleButton" method="_botton_pressed"]
 [connection signal="value_changed" from="Noise" to="Noise" method="_on_value_changed"]
 [connection signal="value_changed" from="Music" to="Music" method="_on_value_changed"]

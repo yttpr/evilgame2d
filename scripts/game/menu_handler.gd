@@ -108,9 +108,12 @@ func _enter(ignore_tween : bool = false) -> void:
 			c._play_sound()
 		if button is SuicideButton:
 			if Manager.Player.is_dead:
-				var s : SuicideButton = button
-				s.visible = false
-				s.disabled = true
+				button.visible = false
+				button.disabled = true
+		if button is IdentifierToggleButton:
+			if Manager.Player.is_dead:
+				button.visible = false
+				button.disabled = true
 	if Manager.Player.is_dead:
 		for slider in audiosliders:
 			slider.visible = false

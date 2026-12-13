@@ -3,6 +3,10 @@ class_name LevelManager
 extends Node2D
 
 @export var is_spawn : bool
+
+@export var enable_tutorial : bool
+@export var tutorial_spawn_id : int
+
 @export var canvasmodulate : CanvasModulate
 var orig_color : Color
 
@@ -31,6 +35,10 @@ func _ready() -> void:
 	Bosses = []
 	Manager.world = self
 	if Manager.Player:
+		if enable_tutorial and Manager.first_time_playing:
+			Manager.spawn_loc = tutorial_spawn_id
+			Manager.first_time_playing = false
+			Manager._save_config_data()
 		Music.noise.global_position = entries[Manager.spawn_loc]
 		Manager.Player.global_position = entries[Manager.spawn_loc]
 		Manager.Player.camera.current_position = Manager.Player.camera.follow_node.global_position

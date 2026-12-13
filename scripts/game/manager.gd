@@ -8,7 +8,7 @@ var in_terminal : bool
 
 var lock_shooting : bool :
 	get:
-		return lock_input or in_identify
+		return lock_input or (in_identify and !hide_identifier_button)
 var in_identify : bool
 
 var run_bools : Dictionary = {}
@@ -189,6 +189,8 @@ func _open_menu(value : bool) -> void:
 			if menu:
 				menu._exit()
 
+var hide_identifier_button : bool
+
 var show_hitboxes : bool
 func _input(event):
 	if lock_input:
@@ -196,9 +198,9 @@ func _input(event):
 	
 	if event is InputEventKey and event.pressed:
 		#zoom in
-		if event.keycode == KEY_ESCAPE or event.keycode == KEY_BACKSPACE or event.keycode == KEY_P:
+		if event.keycode == Manager.pause_key_special or event.keycode == Manager.pause_key_letter:
 			_toggle_pause()
-		elif event.keycode == KEY_CTRL:
+		elif event.keycode == hitbox_key:
 			show_hitboxes = !show_hitboxes
 
 var ui_fail : AudioStream
@@ -209,7 +211,7 @@ var water_animation : Texture2D
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
-	var load_amt : float = 24.0
+	var load_amt : float = 25.0
 	var load_cur : float = 0.0
 	
 	var loading : LoadingMenu = preload("res://assets/ui/loading_menu.tscn").instantiate()
@@ -222,6 +224,11 @@ func _ready() -> void:
 	
 	_load_config_data()
 	_get_default_config_data()
+	
+	load_cur += 1
+	loading._update_bar(load_cur / load_amt)
+	
+	_setup_default_hotkeys()
 	
 	load_cur += 1
 	loading._update_bar(load_cur / load_amt)
@@ -557,6 +564,7 @@ func _make_afterimage(img : Sprite2D, lifetime : float = 0.8) -> AfterImage:
 	return a
 
 var configuration : ConfigFile
+var first_time_playing : bool = true
 func _get_config_path() -> String:
 	if OS.get_name() == "Web":
 		return "user://config.ini"
@@ -569,16 +577,20 @@ func _load_config_data() -> void:
 func _save_config_data() -> void:
 	if !configuration:
 		return
+	configuration.set_value("config", "tutorial", first_time_playing)
 	configuration.set_value("config", "zoom", current_zoom)
 	configuration.set_value("config", "item", current_item_index)
 	configuration.set_value("config", "music", AudioServer.get_bus_volume_linear(AudioServer.get_bus_index("Music")))
 	configuration.set_value("config", "noise", AudioServer.get_bus_volume_linear(AudioServer.get_bus_index("Noise")))
+	configuration.set_value("config", "hide_identifier", hide_identifier_button)
 	configuration.set_value("config", "character", current_chara.id.to_lower())
 	configuration.save(_get_config_path())
 func _get_default_config_data() -> void:
+	first_time_playing = configuration.get_value("config", "tutorial", true)
 	current_zoom = configuration.get_value("config", "zoom", -1)
 	current_item_index = configuration.get_value("config", "item", 0)
 	_get_config_audio_data()
+	hide_identifier_button = configuration.get_value("config", "hide_identifier", false)
 	var charaName = configuration.get_value("config", "character", "saturn")
 	current_chara = ResourceLoader.load("res://assets/characters/" + charaName + "_character.tres")
 	current_weapons.assign(current_chara.base_weapons)
@@ -616,3 +628,15 @@ func _save_current_score() -> void:
 	if score_data.has_section_key("scores", current_chara.id.to_lower()) and score_data.get_value("scores", current_chara.id.to_lower()) < points:
 		score_data.set_value("scores", current_chara.id.to_lower(), points)
 		_save_scores_data()
+
+# hotkeys
+var identifier_key : int
+var hitbox_key : int
+var pause_key_special : int
+var pause_key_letter : int
+
+func _setup_default_hotkeys() -> void:
+	identifier_key = KEY_CTRL
+	hitbox_key = KEY_ALT
+	pause_key_special = KEY_ESCAPE
+	pause_key_letter = KEY_P
