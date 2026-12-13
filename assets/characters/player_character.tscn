@@ -155,7 +155,7 @@ position = Vector2(59, 0)
 shape = SubResource("SegmentShape2D_hv2lo")
 
 [node name="FrameCopy" type="Sprite2D" parent="image/weapon/DamageCollider" unique_id=842146234]
-modulate = Color(1, 1, 0, 1)
+modulate = Color(1, 1, 1, 0.2)
 material = ExtResource("12_ayaf2")
 texture = ExtResource("12_x2cal")
 script = ExtResource("14_ocs0c")

@@ -1,10 +1,12 @@
-res://assets/enemies/delusion.tscn
+res://assets/enemies/medamaude.tscn
 res://sprites/characters/shaders/walloutline.gdshader
 res://assets/map/basic_ground_tileset.tres
 res://assets/map/basic_walls_tileset.tres
-res://sprites/objects/shader/shadow.gdshader
 res://sprites/objects/shader/all_light.gdshader
 res://sprites/map/shader/wall_window.gdshader
 res://sprites/enemies/gibs/blood_floor_shader.gdshader
+res://sprites/objects/shader/shadow.gdshader
 res://sprites/characters/shaders/maskshader.gdshader
-res://scripts/player/weapon_handler.gd
+res://assets/levels/test_room.tscn
+res://config.ini
+res://assets/characters/player_character.tscn
