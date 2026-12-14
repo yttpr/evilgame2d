@@ -33,3 +33,5 @@ res://assets/items/dial.tres
 res://assets/objects/yield.tscn
 res://assets/objects/bucket.tscn
 res://scripts/objects/base_destructible.gd
+res://assets/objects/explosive_cos.tscn
+res://assets/objects/explosive_sin.tscn

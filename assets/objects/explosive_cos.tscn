@@ -28,8 +28,8 @@ damage_type = "Cos"
 knockback = 1000.0
 explosion_sound = ExtResource("3_gjho7")
 volume_mod = 20.0
-Identify = Array[String](["Explosive Barrel", "\"Aligned with the Cos axis.\"", "Can be destroyed."])
-HP = 8
+Identify = Array[String](["Explosive Barrel", "Aligned with the Cos axis.", "Can be destroyed."])
+HP = 4
 image = NodePath("Sprite2D")
 gibs = ExtResource("3_6x55e")
 

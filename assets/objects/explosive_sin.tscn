@@ -28,8 +28,8 @@ damage_type = "Sin"
 knockback = 2000.0
 explosion_sound = ExtResource("3_ug2af")
 volume_mod = 20.0
-Identify = Array[String](["Explosive Barrel", "\"Aligned with the Sin axis.\"", "Can be destroyed."])
-HP = 8
+Identify = Array[String](["Explosive Barrel", "Aligned with the Sin axis.", "Can be destroyed."])
+HP = 4
 image = NodePath("Sprite2D")
 gibs = ExtResource("3_mrplq")
 
