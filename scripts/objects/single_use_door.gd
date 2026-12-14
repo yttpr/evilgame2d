@@ -7,11 +7,14 @@ extends DoorInteractible
 @export var unlockedicon : Texture2D
 @export var lockedicon : Texture2D
 
+@export var locked_id : Array[String]
+
 func _ready() -> void:
 	super._ready()
 	locked = Manager._check_run_bool(key)
 	if locked:
 		image.texture = lockedicon
+		Identify = locked_id
 	else:
 		image.texture = unlockedicon
 

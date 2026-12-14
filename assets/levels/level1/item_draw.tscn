@@ -64,6 +64,7 @@ position = Vector2(86, -442)
 [node name="Door" parent="." unique_id=711438134 instance=ExtResource("14_f6f1e")]
 position = Vector2(0, -768)
 key = "CattenShop1"
+locked_id = Array[String](["It's locked."])
 room = "res://assets/levels/level1/level2/swapshop.tscn"
 
 [node name="HangingLight" parent="." unique_id=1485522281 instance=ExtResource("13_oxmsw")]

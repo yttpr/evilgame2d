@@ -7,6 +7,7 @@ extends Node2D
 @export var min_alpha : float = 0.0
 
 @export var rate : float = 0.85
+@export var dec_rate : float = 0.3
 
 
 # Called when the node enters the scene tree for the first time.
@@ -18,11 +19,10 @@ func _ready() -> void:
 func _process(delta: float) -> void:
 	if !Manager.Player:
 		return
-	var mod = rate * delta
 	
 	if Manager.Player.velocity.length() > 0.0:
-		body.modulate.a = min(max_alpha, body.modulate.a + mod)
+		body.modulate.a = min(max_alpha, body.modulate.a + rate * delta)
 	else:
-		body.modulate.a = max(min_alpha, body.modulate.a - mod)
+		body.modulate.a = max(min_alpha, body.modulate.a - dec_rate * delta)
 	
 	#print(body.modulate)
