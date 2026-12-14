@@ -126,6 +126,8 @@ func _on_body_entered(body) -> void:
 	if "IdentifyUI" in body and body.IdentifyUI and body.IdentifyUI.size() > 0:
 		objects_ui.append(body)
 	elif "Identify" in body and body.Identify and body.Identify.size() > 0:
+		if "_is_destroyed" in _get_object_base(body) and _get_object_base(body)._is_destroyed():
+				return
 		objects_game.append(body)
 
 func _on_body_exited(body: Node2D) -> void:

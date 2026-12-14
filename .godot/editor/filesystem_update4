@@ -30,3 +30,6 @@ res://assets/levels/level1/level2/swapshop.tscn
 res://assets/levels/level1/level2/corridor.tscn
 res://scripts/player/player_camera.gd
 res://assets/items/dial.tres
+res://assets/objects/yield.tscn
+res://assets/objects/bucket.tscn
+res://scripts/objects/base_destructible.gd

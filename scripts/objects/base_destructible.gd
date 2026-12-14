@@ -78,8 +78,13 @@ func _destroy() -> void:
 	tween.tween_property(image, "scale", Vector2.ONE * 1.01, 0.05)
 	tween.tween_callback(_clean)
 
+func _is_destroyed() -> bool:
+	return destroyed
+
 var skip_gibs : bool
 func _clean() -> void:
+	print("object cleaned")
+	print(destroyed)
 	image.visible = false
 	if gibs and !skip_gibs:
 		Manager._make_gibs(self.global_position, inertia / 10, gibs)
