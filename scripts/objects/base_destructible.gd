@@ -83,8 +83,6 @@ func _is_destroyed() -> bool:
 
 var skip_gibs : bool
 func _clean() -> void:
-	print("object cleaned")
-	print(destroyed)
 	image.visible = false
 	if gibs and !skip_gibs:
 		Manager._make_gibs(self.global_position, inertia / 10, gibs)

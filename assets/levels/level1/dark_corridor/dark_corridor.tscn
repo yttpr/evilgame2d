@@ -345,18 +345,8 @@ position = Vector2(3029, 482)
 flicker = true
 only_near = true
 
-[node name="HangingLight48" parent="." unique_id=1428396444 instance=ExtResource("6_d5jl0")]
-position = Vector2(3038, 124)
-flicker = true
-only_near = true
-
-[node name="HangingLight49" parent="." unique_id=938204853 instance=ExtResource("6_d5jl0")]
-position = Vector2(3067, 281)
-flicker = true
-only_near = true
-
 [node name="HangingLight50" parent="." unique_id=304467070 instance=ExtResource("6_d5jl0")]
-position = Vector2(2928, 195)
+position = Vector2(2915, 182)
 flicker = true
 only_near = true
 
