@@ -17,3 +17,4 @@ res://assets/objects/lamp.tscn
 res://scripts/objects/flicker_light.gd
 res://scripts/objects/in_editor_light_flipper.gd
 res://sprites/map/trees/tree_single_proper.tres
+res://assets/levels/level1/dark_corridor/dark_corridor.tscn

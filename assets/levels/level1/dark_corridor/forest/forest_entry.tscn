@@ -1,8 +1,10 @@
 [gd_scene format=4 uid="uid://d2dwll77dmyxg"]
 
 [ext_resource type="Script" uid="uid://dyfcvkwftq7qy" path="res://scripts/game/level.gd" id="1_qnh1u"]
-[ext_resource type="AudioStream" uid="uid://ceerdlmfigaph" path="res://audio/music/ambience/a_hum.mp3" id="2_6ow1b"]
+[ext_resource type="AudioStream" uid="uid://8j6hqw6c17ai" path="res://audio/music/ambience/imnotsurewhatthisis.mp3" id="2_00a48"]
 [ext_resource type="TileSet" uid="uid://dvgk3f2bp4uc3" path="res://assets/map/tree_ground_tileset.tres" id="3_feqeh"]
+[ext_resource type="AudioStream" uid="uid://bvnrx12wl7hya" path="res://audio/music/ambience/shivering.mp3" id="3_pcbri"]
+[ext_resource type="AudioStream" uid="uid://cdg4rm4xodu22" path="res://audio/music/ambience/awesomechords.mp3" id="4_jvdmn"]
 [ext_resource type="TileSet" uid="uid://bell5ov7q3nwo" path="res://assets/map/tree_walls_tileset.tres" id="4_qr6sa"]
 [ext_resource type="PackedScene" uid="uid://do3ontetdl2fy" path="res://assets/characters/player_character.tscn" id="5_ex3dg"]
 [ext_resource type="PackedScene" uid="uid://cqloo47c3kv83" path="res://assets/objects/tree_large.tscn" id="9_07jca"]
@@ -15,7 +17,8 @@ y_sort_enabled = true
 script = ExtResource("1_qnh1u")
 canvasmodulate = NodePath("CanvasModulate")
 entries = Array[Vector2]([Vector2(0, -753), Vector2(448, -433)])
-songs = Array[AudioStream]([ExtResource("2_6ow1b")])
+songs = Array[AudioStream]([ExtResource("2_00a48"), ExtResource("3_pcbri"), ExtResource("4_jvdmn")])
+volumes = Array[float]([6.0, 2.0, 2.0])
 
 [node name="walking_layer" type="TileMapLayer" parent="." unique_id=1797222288]
 z_index = -5
@@ -68,6 +71,8 @@ position = Vector2(-137, -307)
 
 [node name="Door" parent="." unique_id=1619506207 instance=ExtResource("9_37mwg")]
 position = Vector2(0, -768)
+room = "res://assets/levels/level1/dark_corridor/dark_corridor.tscn"
+spawn_pos = 3
 
 [node name="Door2" parent="." unique_id=1428759651 instance=ExtResource("9_37mwg")]
 position = Vector2(448, -448)
