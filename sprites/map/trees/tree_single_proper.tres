@@ -1,0 +1,8 @@
+[gd_resource type="CanvasTexture" format=3 uid="uid://c6k2kipluo0pi"]
+
+[ext_resource type="Texture2D" uid="uid://cdwcjseo4ktwo" path="res://sprites/map/trees/tree_single.png" id="1_71b7d"]
+[ext_resource type="Texture2D" uid="uid://bf4sl2hrdfj2x" path="res://sprites/map/trees/tree_single_normal.png" id="2_dfy3f"]
+
+[resource]
+diffuse_texture = ExtResource("1_71b7d")
+normal_texture = ExtResource("2_dfy3f")

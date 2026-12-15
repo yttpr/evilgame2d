@@ -1,3 +1,4 @@
+InEditorLightFlipper
 IdentifierToggleButton
 CollisionShape2D
 WeaponIconIdentifier
@@ -12,4 +13,3 @@ Sprite2D
 Identifier_UI
 SuicideButton
 BasicAudio
-ItemHandler

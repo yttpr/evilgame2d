@@ -1,4 +1,4 @@
-res://assets/levels/spawn.tscn
+res://assets/levels/level1/item_draw.tscn
 res://sprites/characters/shaders/walloutline.gdshader
 res://assets/map/basic_ground_tileset.tres
 res://assets/map/basic_walls_tileset.tres
@@ -7,5 +7,13 @@ res://sprites/map/shader/wall_window.gdshader
 res://sprites/enemies/gibs/blood_floor_shader.gdshader
 res://sprites/objects/shader/shadow.gdshader
 res://sprites/characters/shaders/maskshader.gdshader
-res://assets/levels/level1/item_draw.tscn
-res://scripts/objects/single_use_door.gd
+res://sprites/map/trees/tree_normalize.tres
+res://assets/map/tree_ground_tileset.tres
+res://assets/map/tree_walls_tileset.tres
+res://assets/objects/tree_stump.tscn
+res://assets/objects/tree_large.tscn
+res://assets/levels/level1/dark_corridor/forest/forest_entry.tscn
+res://assets/objects/lamp.tscn
+res://scripts/objects/flicker_light.gd
+res://scripts/objects/in_editor_light_flipper.gd
+res://sprites/map/trees/tree_single_proper.tres

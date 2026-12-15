@@ -1,5 +1,8 @@
+class_name FlickerLight
+
 extends Node2D
 
+@export var flip : bool
 @export var lights : Array[PointLight2D]
 @export var flicker : bool
 @export var flicker_chance : float = 0.35
@@ -15,6 +18,8 @@ var ticks : float
 var flick : float
 
 func _ready() -> void:
+	if flip:
+		self.scale.x = -1
 	ticks = randf_range(0, tick_time)
 	_check_near()
 	if flicker:
