@@ -11,7 +11,7 @@
 script = ExtResource("1_sxn4f")
 img = NodePath("Sprite2D")
 outline = NodePath("Sprite2D/Sprite2D2")
-radius = 24.0
+radius = 18.0
 lasts = 0.01
 delay = 1.5
 anim_spd = 0.1
@@ -26,6 +26,7 @@ death_quote = Array[String](["\"The fireline.\"", "\"Bring me my hatchet.\"", "\
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1458183932]
 material = ExtResource("4_05dt3")
+scale = Vector2(0.75, 0.75)
 texture = ExtResource("5_ym0up")
 hframes = 3
 

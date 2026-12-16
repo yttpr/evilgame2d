@@ -139,15 +139,18 @@ func _get_hit(amt : int, type : String, source : String, mov : Vector2, extra : 
 		return false
 	if !_can_hit(amt, type, source):
 		return false
+	if source.contains("@"):
+		amt = 0
 	amt = _modify_hit(amt, type, source)
-	inertia += mov
-	HP -= amt
-	Manager._make_damage_popup(amt, self.global_position, healthtype == "Sin")
-	if hit_sound:
-		_hit_sound(amt)
-	_on_hit(amt, type, source)
-	if !is_player:
-		Manager._get_world()._post_alert("EnemyHit", self, amt)
+	if amt != 0:
+		inertia += mov
+		HP -= amt
+		Manager._make_damage_popup(amt, self.global_position, healthtype == "Sin")
+		if hit_sound:
+			_hit_sound(amt)
+		_on_hit(amt, type, source)
+		if !is_player:
+			Manager._get_world()._post_alert("EnemyHit", self, amt)
 	if HP <= 0:
 		_die()
 	return true
@@ -164,6 +167,7 @@ func _modify_hit(amt : int, type : String, source : String) -> int:
 		Manager._create_weak(self.global_position, healthtype == "Sin")
 	return amt
 
+var i_frame_mod : int = 0
 
 func _check_i_frame(source : String) -> bool:
 	if universal_i_frames > 0:

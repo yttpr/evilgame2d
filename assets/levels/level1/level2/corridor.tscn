@@ -244,7 +244,7 @@ flip = true
 [node name="Tutorial_Sign" parent="." unique_id=285930190 instance=ExtResource("16_uvqdc")]
 position = Vector2(991, -867)
 frame_id = 2
-Identify = Array[String](["To Sewers"])
+Identify = Array[String](["To Sewers", "To Left"])
 
 [node name="HangingLight15" parent="." unique_id=1482206645 instance=ExtResource("13_pug3j")]
 position = Vector2(936, -855)

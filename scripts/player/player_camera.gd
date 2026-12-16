@@ -27,8 +27,8 @@ func _ready() -> void:
 		zoom.y = 1.2
 		Manager.current_zoom = 1.2
 	else:
-		zoom.x = Manager.current_zoom
-		zoom.y = Manager.current_zoom
+		zoom.x = clamp(Manager.current_zoom, 0.7, 1.5)
+		zoom.y = clamp(Manager.current_zoom, 0.7, 1.5)
 	_update_ui()
 	#? Randomize the game seed
 	randomize()

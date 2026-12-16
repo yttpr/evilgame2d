@@ -1,0 +1,138 @@
+[gd_scene format=3 uid="uid://dvlonnjemimvp"]
+
+[ext_resource type="Script" uid="uid://r4tnof8jady5" path="res://scripts/player/base_body.gd" id="1_dn3dw"]
+[ext_resource type="Resource" uid="uid://ceecccgvbwc0n" path="res://assets/enemies/gibs/spectre_gibs.tres" id="2_kat7u"]
+[ext_resource type="AudioStream" uid="uid://upi7fe0udve8" path="res://audio/noise/enemies/butterfly_hit.wav" id="3_wwmcq"]
+[ext_resource type="Texture2D" uid="uid://dimyhphmtnadn" path="res://sprites/enemies/EvilGame2D_vivarium_WIP.png" id="4_xvt6a"]
+[ext_resource type="Script" uid="uid://c8vv5ekfq0ng4" path="res://scripts/player/player_animator.gd" id="5_q3egl"]
+[ext_resource type="AudioStream" uid="uid://8whutceonkld" path="res://audio/noise/enemies/butterfly_flap.wav" id="6_ouhne"]
+[ext_resource type="Script" uid="uid://dbrac607rkeer" path="res://scripts/game/basic_audio.gd" id="7_dopdq"]
+[ext_resource type="Script" uid="uid://uvpai4td262g" path="res://scripts/player/character_hitbox.gd" id="8_muavo"]
+[ext_resource type="Script" uid="uid://ddvt1wi3021wc" path="res://scripts/player/marker_animator.gd" id="9_w5f6y"]
+[ext_resource type="Material" uid="uid://deaiqobly2dbe" path="res://sprites/objects/shader/unshaded_material.tres" id="10_eiqoc"]
+[ext_resource type="Texture2D" uid="uid://c1uf1nupvtyjy" path="res://sprites/ui/marker.png" id="11_7b38u"]
+[ext_resource type="Script" uid="uid://cnvgetguyhbas" path="res://scripts/enemy/homing_pathfinding.gd" id="12_pr8l3"]
+[ext_resource type="Script" uid="uid://dap3uvgj16hat" path="res://scripts/enemy/enemy_weapon.gd" id="13_2xo1p"]
+[ext_resource type="PackedScene" uid="uid://b6vbtsxabl0ej" path="res://assets/projectile/ButterflyShotgunProjectile.tscn" id="14_5o1yq"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_hv2lo"]
+radius = 24.0
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_nubg3"]
+size = Vector2(69, 61.5)
+
+[node name="Vivarium" type="CharacterBody2D" unique_id=1327791293 node_paths=PackedStringArray("sprites", "marker")]
+collision_layer = 0
+collision_mask = 0
+script = ExtResource("1_dn3dw")
+ID = "Vivarium"
+Identify = Array[String](["Vivarium Hypothesis", "\"I saw Samsara in my dreams...\"", "Ambient."])
+sprites = NodePath("image")
+HP = 4
+healthtype = "Sin"
+points = 0
+gibs = ExtResource("2_kat7u")
+hit_sound = ExtResource("3_wwmcq")
+hit_mod = 4.0
+marker = NodePath("marker_holder/marker")
+mov_spd = 150
+inertia_decay = 0.9
+flies = true
+despawn_time = 20.0
+despawn_length = 1200.0
+water_scaling = 0.0
+
+[node name="image" type="Sprite2D" parent="." unique_id=974865009 node_paths=PackedStringArray("body", "hitbox", "audio")]
+light_mask = 0
+position = Vector2(0, -193)
+texture = ExtResource("4_xvt6a")
+offset = Vector2(0, -50)
+hframes = 6
+script = ExtResource("5_q3egl")
+body = NodePath("..")
+hitbox = NodePath("../hitbox")
+walk_time = 0.3
+footstep = ExtResource("6_ouhne")
+audio_mod = 9.0
+audio = NodePath("AudioStreamPlayer2D")
+step_change = 1.5
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="image" unique_id=1110922268]
+script = ExtResource("7_dopdq")
+
+[node name="floor_size" type="CollisionShape2D" parent="." unique_id=43118541]
+shape = SubResource("CircleShape2D_hv2lo")
+
+[node name="hitbox" type="Area2D" parent="." unique_id=340127500 node_paths=PackedStringArray("body")]
+position = Vector2(0, -216)
+collision_layer = 32800
+collision_mask = 4
+script = ExtResource("8_muavo")
+body = NodePath("..")
+hitbox_type = "Single"
+sources = Array[String](["Hitscan"])
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="hitbox" unique_id=72484899]
+position = Vector2(1.5, -30.75)
+shape = SubResource("RectangleShape2D_nubg3")
+
+[node name="marker_holder" type="Node2D" parent="." unique_id=88777579 node_paths=PackedStringArray("marker")]
+visible = false
+position = Vector2(0, -326)
+script = ExtResource("9_w5f6y")
+marker = NodePath("marker")
+max = 6.0
+time = 4.0
+
+[node name="marker" type="Sprite2D" parent="marker_holder" unique_id=1398509414]
+self_modulate = Color(1, 0, 0, 1)
+z_index = 5
+material = ExtResource("10_eiqoc")
+texture = ExtResource("11_7b38u")
+
+[node name="brain" type="Node2D" parent="." unique_id=1073078734 node_paths=PackedStringArray("Movable", "Weapon", "nav_agent")]
+script = ExtResource("12_pr8l3")
+vision_range = 0.0
+limit_range = 0.0
+max_range = 0.0
+can_target_delay = 0.1
+bored_time = 15.0
+bored_chance = 0.2
+wander_time = 5.0
+wander_chance = 0.75
+wander_speed = 30.0
+Movable = NodePath("..")
+Weapon = NodePath("../EnemyWeapon")
+nav_agent = NodePath("NavigationAgent2D")
+is_summon = true
+
+[node name="NavigationAgent2D" type="NavigationAgent2D" parent="brain" unique_id=54911781]
+path_postprocessing = 1
+avoidance_enabled = true
+radius = 16.0
+neighbor_distance = 100.0
+max_neighbors = 3
+debug_path_custom_color = Color(1, 0, 1, 1)
+
+[node name="EnemyWeapon" type="Node2D" parent="." unique_id=1496392314 node_paths=PackedStringArray("weapon", "brain")]
+script = ExtResource("13_2xo1p")
+weapon = NodePath("pointer")
+bullet = ExtResource("14_5o1yq")
+source_name = "Enemy_Projectile"
+knockback = 200.0
+damage_type = "Sin"
+dmg_amt = 1
+charge_time = 0.5
+max_clip = 1
+reload_time = 5.0
+move_during_reload = true
+brain = NodePath("../brain")
+break_aim_if_lost = true
+stop_looking_after_charge = true
+max_aim_width = 1.0
+metadata/_custom_type_script = "uid://dap3uvgj16hat"
+
+[node name="pointer" type="Node2D" parent="EnemyWeapon" unique_id=2028482985]
+position = Vector2(0, -54)
+
+[connection signal="velocity_computed" from="brain/NavigationAgent2D" to="brain" method="_on_navigation_agent_2d_velocity_computed"]

@@ -364,7 +364,7 @@ Identify = Array[String](["Press ALT to toggle showing hitboxes."])
 [node name="Tutorial_Sign2" parent="." unique_id=1322090867 instance=ExtResource("18_nm4c2")]
 position = Vector2(3616, 736)
 frame_id = 4
-Identify = Array[String](["To Sewers"])
+Identify = Array[String](["To Sewers", "Go Down"])
 
 [node name="HangingLight35" parent="." unique_id=1095620184 instance=ExtResource("6_8u4fg")]
 position = Vector2(3541, 812)
