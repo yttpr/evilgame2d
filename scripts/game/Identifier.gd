@@ -93,6 +93,9 @@ func _process(delta: float) -> void:
 				current_priority_object = _get_priority_object()
 				#print(current_priority_object)
 			
+			if "_is_identified" in _get_priority_object():
+				_get_priority_object()._is_identified()
+			
 			text_holder.modulate.a = minf(1.0, text_holder.modulate.a + text_rate * delta)
 			
 			var line1 = "???"

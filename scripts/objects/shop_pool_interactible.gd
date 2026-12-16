@@ -82,7 +82,8 @@ func _run() -> void:
 		Manager.Player.weapon_handler._swap_weapon(weapon, Manager.Player.weapon_handler.gun_index)
 		weapon = current
 		image.texture = weapon.weapon_img
-		Identify = weapon.identify
+		Identify = Array(weapon.identify)
+		_set_identify_axis()
 		if !Identify or Identify.size() <= 0: Identify = [""]
 		health_cost = 0
 		coin_cost = 0

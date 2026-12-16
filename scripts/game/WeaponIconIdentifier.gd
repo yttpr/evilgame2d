@@ -4,6 +4,7 @@ extends Area2D
 
 @export var IdentifyUI : Array[String]
 @export var icon : Node2D
+@export var identified : Node2D
 
 @export var health : bool
 @export var ammo : bool
@@ -52,3 +53,6 @@ func _process(delta: float) -> void:
 		if Manager.Player.ui.Ammo.weapon_type == "None":
 			IdentifyUI[2] = "This is not a weapon."
 	
+func _is_identified() -> void:
+	if identified and "_is_identified" in identified:
+		identified._is_identified()

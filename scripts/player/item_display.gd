@@ -25,6 +25,9 @@ func _ready() -> void:
 	else:
 		self.modulate.a = 0.0
 
+func _is_identified() -> void:
+	self_tick = max(2.0, self_tick)
+
 var self_tick : float
 func _process(delta: float) -> void:
 	if Manager.Player.items._has_items():
@@ -32,20 +35,23 @@ func _process(delta: float) -> void:
 		self.modulate = Color.WHITE
 	elif self_tick > 0.0:
 		self_tick -= delta
+		self.modulate.a = min(1.0, self.modulate.a + pointer_a_rate * delta)
 	elif pointer_tick <= 0.0 and apointer_tick <= 0.0:
 		self.modulate.a = max(0.0, self.modulate.a - pointer_a_rate * delta)
 	
 	if pointer_tick > 0:
 		pointer_tick -= delta
 		pointer.modulate.a = min(1.0, pointer.modulate.a + pointer_a_rate * delta)
-		self.modulate.a = min(1.0, self.modulate.a + pointer_a_rate * delta)
+		if self_tick <= 0.0: 
+			self.modulate.a = min(1.0, self.modulate.a + pointer_a_rate * delta)
 	else:
 		pointer.modulate.a = max(0.0, pointer.modulate.a - pointer_a_rate * delta)
 	
 	if apointer_tick > 0:
 		apointer_tick -= delta
 		on_active.modulate.a = min(1.0, on_active.modulate.a + pointer_a_rate * delta)
-		self.modulate.a = min(1.0, self.modulate.a + pointer_a_rate * delta)
+		if self_tick <= 0.0: 
+			self.modulate.a = min(1.0, self.modulate.a + pointer_a_rate * delta)
 	else:
 		on_active.modulate.a = max(0.0, on_active.modulate.a - pointer_a_rate * delta)
 	

@@ -12,6 +12,7 @@
 [ext_resource type="Texture2D" uid="uid://bk8b0cpiyttpu" path="res://sprites/ui/break_icon.png" id="6_o4md2"]
 [ext_resource type="Texture2D" uid="uid://cuyrd5ruuvwqt" path="res://sprites/ui/ui_danger.png" id="7_rhoag"]
 [ext_resource type="Script" uid="uid://b8xtkyolhdy8h" path="res://scripts/game/WeaponIconIdentifier.gd" id="12_833ew"]
+[ext_resource type="Script" uid="uid://ctyhytkonpq1" path="res://scripts/game/item_pointer_identified.gd" id="13_a6eau"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_a6eau"]
 size = Vector2(80, 82)
@@ -73,13 +74,16 @@ offset_right = 42.0
 grow_horizontal = 2
 color = Color(0.65, 0.65, 0.65, 0.4862745)
 
-[node name="pointer2" type="Sprite2D" parent="active" unique_id=282397565]
+[node name="pointer2" type="Sprite2D" parent="active" unique_id=282397565 node_paths=PackedStringArray("display")]
 material = ExtResource("1_5kyve")
 scale = Vector2(0.5, 0.5)
 texture = ExtResource("6_5kyve")
 offset = Vector2(0, -160)
+script = ExtResource("13_a6eau")
+display = NodePath("../..")
+is_active = true
 
-[node name="WeaponIconIdentifier" type="Area2D" parent="active/pointer2" unique_id=1651495513 node_paths=PackedStringArray("icon")]
+[node name="WeaponIconIdentifier" type="Area2D" parent="active/pointer2" unique_id=1651495513 node_paths=PackedStringArray("icon", "identified")]
 position = Vector2(-12.5, -180.00002)
 scale = Vector2(1.6000031, 1.7)
 collision_layer = 32768
@@ -87,16 +91,18 @@ collision_mask = 0
 script = ExtResource("12_833ew")
 IdentifyUI = Array[String](["When acquiring an Active item, it will go to this slot.", "Generally, Active items must be manually used by utilizing Right Click.", ""])
 icon = NodePath("..")
+identified = NodePath("..")
 metadata/_custom_type_script = "uid://b8xtkyolhdy8h"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="active/pointer2/WeaponIconIdentifier" unique_id=1938701730]
 shape = SubResource("RectangleShape2D_a6eau")
 
-[node name="WeaponIconIdentifier" type="Area2D" parent="active" unique_id=2010749950 node_paths=PackedStringArray("icon")]
+[node name="WeaponIconIdentifier" type="Area2D" parent="active" unique_id=2010749950 node_paths=PackedStringArray("icon", "identified")]
 collision_layer = 32768
 collision_mask = 0
 script = ExtResource("12_833ew")
 icon = NodePath("../..")
+identified = NodePath("../..")
 metadata/_custom_type_script = "uid://b8xtkyolhdy8h"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="active/WeaponIconIdentifier" unique_id=803718981]
@@ -147,13 +153,15 @@ offset_right = 42.0
 grow_horizontal = 2
 color = Color(0.65, 0.65, 0.65, 0.4862745)
 
-[node name="pointer" type="Sprite2D" parent="passive1" unique_id=165880568]
+[node name="pointer" type="Sprite2D" parent="passive1" unique_id=165880568 node_paths=PackedStringArray("display")]
 material = ExtResource("1_5kyve")
 scale = Vector2(0.5, 0.5)
 texture = ExtResource("6_5kyve")
 offset = Vector2(0, -160)
+script = ExtResource("13_a6eau")
+display = NodePath("../..")
 
-[node name="WeaponIconIdentifier" type="Area2D" parent="passive1/pointer" unique_id=1455627986 node_paths=PackedStringArray("icon")]
+[node name="WeaponIconIdentifier" type="Area2D" parent="passive1/pointer" unique_id=1455627986 node_paths=PackedStringArray("icon", "identified")]
 position = Vector2(-12.5, -180.00002)
 scale = Vector2(1.6000031, 1.7)
 collision_layer = 32768
@@ -161,16 +169,18 @@ collision_mask = 0
 script = ExtResource("12_833ew")
 IdentifyUI = Array[String](["When acquiring a Passive item, it will go to this slot.", "Press SHIFT to change Passive item slots.", "Passive items are always in effect."])
 icon = NodePath("..")
+identified = NodePath("..")
 metadata/_custom_type_script = "uid://b8xtkyolhdy8h"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="passive1/pointer/WeaponIconIdentifier" unique_id=480812334]
 shape = SubResource("RectangleShape2D_a6eau")
 
-[node name="WeaponIconIdentifier" type="Area2D" parent="passive1" unique_id=175351075 node_paths=PackedStringArray("icon")]
+[node name="WeaponIconIdentifier" type="Area2D" parent="passive1" unique_id=175351075 node_paths=PackedStringArray("icon", "identified")]
 collision_layer = 32768
 collision_mask = 0
 script = ExtResource("12_833ew")
 icon = NodePath("../..")
+identified = NodePath("../..")
 metadata/_custom_type_script = "uid://b8xtkyolhdy8h"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="passive1/WeaponIconIdentifier" unique_id=47467920]
@@ -221,11 +231,12 @@ offset_right = 42.0
 grow_horizontal = 2
 color = Color(0.65, 0.65, 0.65, 0.4862745)
 
-[node name="WeaponIconIdentifier" type="Area2D" parent="passive2" unique_id=28309739 node_paths=PackedStringArray("icon")]
+[node name="WeaponIconIdentifier" type="Area2D" parent="passive2" unique_id=28309739 node_paths=PackedStringArray("icon", "identified")]
 collision_layer = 32768
 collision_mask = 0
 script = ExtResource("12_833ew")
 icon = NodePath("../..")
+identified = NodePath("../..")
 metadata/_custom_type_script = "uid://b8xtkyolhdy8h"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="passive2/WeaponIconIdentifier" unique_id=391261514]

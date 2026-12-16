@@ -19,6 +19,7 @@ collision_mask = 0
 script = ExtResource("1_a48c2")
 set_frames = true
 Identify = Array[String](["Sign"])
+HP = 20
 image = NodePath("Sprite2D")
 gibs = ExtResource("2_n8hxc")
 

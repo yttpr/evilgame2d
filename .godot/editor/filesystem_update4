@@ -34,3 +34,15 @@ res://assets/enemies/vivarium_clone.tscn
 res://assets/levels/spawn.tscn
 res://assets/levels/level1/playtest_scene.tscn
 res://assets/levels/level1/level2/corridor.tscn
+res://assets/ui/player_ui.tscn
+res://scripts/player/item_display.gd
+res://assets/ui/Identifier_Mouse.tscn
+res://scripts/game/Identifier.gd
+res://assets/ui/item_display.tscn
+res://scripts/game/WeaponIconIdentifier.gd
+res://scripts/game/item_pointer_identified.gd
+res://assets/objects/shops/tutorial_signs.tscn
+res://scripts/game/level.gd
+res://scripts/objects/shop_pool_interactible.gd
+res://scripts/objects/weapon_interactible.gd
+res://assets/levels/level1/level2/level3/level4/shop1.tscn

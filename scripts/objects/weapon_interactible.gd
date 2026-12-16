@@ -8,7 +8,8 @@ extends BaseInteractible
 
 func _ready() -> void:
 	image.texture = weapon.weapon_img
-	Identify = weapon.identify
+	Identify = Array(weapon.identify)
+	_set_identify_axis()
 	if !Identify or Identify.size() <= 0: Identify = [""]
 	label.visible = false
 
@@ -30,7 +31,8 @@ func _run() -> void:
 		Manager.Player.weapon_handler._swap_weapon(weapon, Manager.Player.weapon_handler.gun_index)
 		weapon = current
 		image.texture = weapon.weapon_img
-		Identify = weapon.identify
+		Identify = Array(weapon.identify)
+		_set_identify_axis()
 		if !Identify or Identify.size() <= 0: Identify = [""]
 		health_cost = 0
 		coin_cost = 0
@@ -71,3 +73,18 @@ func _leave_nearest() -> void:
 func _hide_label() -> void:
 	label.visible = false
 	label.modulate = Color.WHITE
+
+func _set_identify_axis() -> void:
+	if !Identify or !weapon:
+		return
+	if weapon.inert and !weapon.melee:
+		return
+	if Identify.size() < 2:
+		return
+	Identify = [Identify[0], Identify[1], ""]
+	if weapon.damage_type == "Sin":
+		Identify[2] = "This weapon is aligned with the Sin axis."
+	elif weapon.damage_type == "Cos":
+		Identify[2] = "This weapon is aligned with the Cos axis."
+	elif weapon.damage_type == "NULL":
+		Identify[2] = "This weapon is aligned with both axes."
