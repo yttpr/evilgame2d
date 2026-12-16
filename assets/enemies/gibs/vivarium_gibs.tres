@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="GibData" format=3 uid="uid://bf5p3cbj5dliw"]
+
+[ext_resource type="Texture2D" uid="uid://cqvk621pex66l" path="res://sprites/enemies/gibs/round_eye.png" id="1_u2r0p"]
+[ext_resource type="Texture2D" uid="uid://nrrucdpupkvg" path="res://sprites/enemies/gibs/brain_matter_med.png" id="2_03np8"]
+[ext_resource type="Texture2D" uid="uid://b3sq8opvxn086" path="res://sprites/enemies/gibs/brain_matter_small.png" id="3_o2adk"]
+[ext_resource type="Texture2D" uid="uid://dm16iwxkcl8hy" path="res://sprites/enemies/gibs/branch.png" id="4_h8jfu"]
+[ext_resource type="Script" uid="uid://cg2xf6ds8o6hj" path="res://scripts/enemy/gib_data.gd" id="5_nxxx7"]
+[ext_resource type="Texture2D" uid="uid://rvjrsqhnnqa2" path="res://sprites/enemies/gibs/small_flesh.png" id="5_tkcmr"]
+
+[resource]
+script = ExtResource("5_nxxx7")
+blood_color_2 = Color(0.51, 0, 0.1275, 1)
+images = Array[Texture2D]([ExtResource("1_u2r0p"), ExtResource("2_03np8"), ExtResource("3_o2adk"), ExtResource("4_h8jfu"), ExtResource("5_tkcmr")])
+img_amts = Array[int]([2, 1, 1, 2, 3])
+weights = Array[float]([1.0, 1.0, 1.0, 1.0, 1.0])
+does_rotate = Array[bool]([true, true, true, true, true])
+gib_offset = -193.0
+metadata/_custom_type_script = "uid://cg2xf6ds8o6hj"

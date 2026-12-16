@@ -14,8 +14,10 @@ func _ready() -> void:
 	gib_base = preload("res://assets/ui/basic_gib.tscn")
 
 var unshaded : bool
+var offset : float = 0.0
 func _make_gibs(loc : Vector2, inertia : Vector2, data : GibData) -> void:
 	unshaded = data.unshaded
+	offset = data.gib_offset
 	
 	for i in Manager.Player.items._check_items("DropCoins", data.coins, data):
 		_make_coin(loc, inertia, data.has_many_coins)
@@ -59,6 +61,7 @@ func _make_gib(loc : Vector2, inertia : Vector2, img : Texture2D, weight = 1.0, 
 	gib._random_flip()
 	gib.longer_time = manygibs
 	gib.floats = ignore_gravity
+	gib.height_mod = offset
 	gib._prep(inertia, true)
 	gib._set_fall_in_pit(true)
 func _make_coin(loc : Vector2, inertia : Vector2, longer_time : bool = false) -> void:

@@ -4,6 +4,7 @@ extends CharacterBody2D
 
 @export var img : Sprite2D
 @export var start_height : float = -15.0
+@export var height_mod : float = 0.0
 
 var start_tick : int = -1
 var tick_time : int = 5
@@ -62,17 +63,20 @@ func _prep(inertia : Vector2, vertical : bool = false) -> void:
 	up.set_ease(Tween.EASE_OUT)
 	up.set_trans(Tween.TRANS_SINE)
 	offset = randf_range(0, height) + i
+	down_time_mod = height_mod / (offset - i)
 	up.tween_property(img, "position", Vector2(0.0, offset), time / 1.8)
 	if !floats:
 		up.tween_callback(_down)
 	else:
 		up.tween_callback(_hover_up)
 
+var down_time_mod : float = 0.0
+
 func _down() -> void:
 	var down = Manager._get_world().get_tree().create_tween()
 	down.set_ease(Tween.EASE_IN)
 	down.set_trans(Tween.TRANS_SINE)
-	down.tween_property(img, "position", Vector2.ZERO, time / 1.8)
+	down.tween_property(img, "position", Vector2.ZERO, time / 1.8 + (time / 1.8) * down_time_mod)
 	if fall_in_pit:
 		down.tween_callback(_check_pit)
 

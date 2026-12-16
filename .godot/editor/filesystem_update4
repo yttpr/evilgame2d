@@ -46,3 +46,7 @@ res://scripts/game/level.gd
 res://scripts/objects/shop_pool_interactible.gd
 res://scripts/objects/weapon_interactible.gd
 res://assets/levels/level1/level2/level3/level4/shop1.tscn
+res://assets/enemies/gibs/vivarium_gibs.tres
+res://scripts/game/gib_handler.gd
+res://scripts/enemy/gib_data.gd
+res://scripts/enemy/gib_body.gd

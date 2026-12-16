@@ -1,8 +1,8 @@
 [gd_scene format=3 uid="uid://dvlonnjemimvp"]
 
 [ext_resource type="Script" uid="uid://r4tnof8jady5" path="res://scripts/player/base_body.gd" id="1_dn3dw"]
-[ext_resource type="Resource" uid="uid://ceecccgvbwc0n" path="res://assets/enemies/gibs/spectre_gibs.tres" id="2_kat7u"]
-[ext_resource type="AudioStream" uid="uid://upi7fe0udve8" path="res://audio/noise/enemies/butterfly_hit.wav" id="3_wwmcq"]
+[ext_resource type="Resource" uid="uid://bf5p3cbj5dliw" path="res://assets/enemies/gibs/vivarium_gibs.tres" id="2_dn3dw"]
+[ext_resource type="AudioStream" uid="uid://wuo1ulb40rmg" path="res://audio/noise/enemies/vivarium_hit.wav" id="3_dn3dw"]
 [ext_resource type="Texture2D" uid="uid://dimyhphmtnadn" path="res://sprites/enemies/EvilGame2D_vivarium_WIP.png" id="4_xvt6a"]
 [ext_resource type="Script" uid="uid://c8vv5ekfq0ng4" path="res://scripts/player/player_animator.gd" id="5_q3egl"]
 [ext_resource type="AudioStream" uid="uid://8whutceonkld" path="res://audio/noise/enemies/butterfly_flap.wav" id="6_ouhne"]
@@ -30,10 +30,10 @@ Identify = Array[String](["Vivarium Hypothesis", "\"I saw Samsara in my dreams..
 sprites = NodePath("image")
 HP = 4
 healthtype = "Sin"
-points = 0
-gibs = ExtResource("2_kat7u")
-hit_sound = ExtResource("3_wwmcq")
-hit_mod = 4.0
+gibs = ExtResource("2_dn3dw")
+hit_sound = ExtResource("3_dn3dw")
+hit_mod = 8.0
+hit_pitch = 1.0
 marker = NodePath("marker_holder/marker")
 mov_spd = 150
 inertia_decay = 0.9
@@ -109,7 +109,7 @@ is_summon = true
 [node name="NavigationAgent2D" type="NavigationAgent2D" parent="brain" unique_id=54911781]
 path_postprocessing = 1
 avoidance_enabled = true
-radius = 16.0
+radius = 0.01
 neighbor_distance = 100.0
 max_neighbors = 3
 debug_path_custom_color = Color(1, 0, 1, 1)
