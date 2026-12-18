@@ -748,6 +748,7 @@ position = Vector2(-2224.4534, -2809.7988)
 script = ExtResource("8_7lda2")
 spawn_cap = 15
 data = ExtResource("12_gmx2j")
+spawn_time = 60.0
 metadata/_custom_type_script = "uid://c4l3txmv6gpvl"
 
 [node name="EnemySpawner2" type="Node2D" parent="." unique_id=638888491]
@@ -755,6 +756,7 @@ position = Vector2(-32, -1248)
 script = ExtResource("8_7lda2")
 spawn_cap = 15
 data = ExtResource("12_gmx2j")
+spawn_time = 60.0
 metadata/_custom_type_script = "uid://c4l3txmv6gpvl"
 
 [node name="EnemySpawner3" type="Node2D" parent="." unique_id=290720194]
@@ -762,6 +764,7 @@ position = Vector2(1440, 2688)
 script = ExtResource("8_7lda2")
 spawn_cap = 15
 data = ExtResource("12_gmx2j")
+spawn_time = 60.0
 metadata/_custom_type_script = "uid://c4l3txmv6gpvl"
 
 [node name="EnemySpawner4" type="Node2D" parent="." unique_id=1907267440]
@@ -769,6 +772,7 @@ position = Vector2(3072, 448)
 script = ExtResource("8_7lda2")
 spawn_cap = 15
 data = ExtResource("12_gmx2j")
+spawn_time = 60.0
 metadata/_custom_type_script = "uid://c4l3txmv6gpvl"
 
 [node name="EnemySpawner5" type="Node2D" parent="." unique_id=886235790]
@@ -776,6 +780,7 @@ position = Vector2(-3808, 128)
 script = ExtResource("8_7lda2")
 spawn_cap = 15
 data = ExtResource("12_gmx2j")
+spawn_time = 60.0
 metadata/_custom_type_script = "uid://c4l3txmv6gpvl"
 
 [node name="EnemySpawner6" type="Node2D" parent="." unique_id=529452100]
@@ -783,6 +788,7 @@ position = Vector2(2720, -1664)
 script = ExtResource("8_7lda2")
 spawn_cap = 15
 data = ExtResource("12_gmx2j")
+spawn_time = 60.0
 metadata/_custom_type_script = "uid://c4l3txmv6gpvl"
 
 [node name="EnemySpawner7" type="Node2D" parent="." unique_id=1040111220]
@@ -790,6 +796,7 @@ position = Vector2(3840, 4320)
 script = ExtResource("8_7lda2")
 spawn_cap = 15
 data = ExtResource("12_gmx2j")
+spawn_time = 60.0
 metadata/_custom_type_script = "uid://c4l3txmv6gpvl"
 
 [node name="FloorLight" parent="." unique_id=1485522281 instance=ExtResource("13_urdl1")]
