@@ -50,7 +50,7 @@ func _set_item(index : int, data : ItemData) -> void:
 					active = null
 					_reset_player()
 			active = null
-		elif index >= 0 and index < 2:
+		elif index >= 0 and index < max_passives:
 			if passives[index]:
 				passives[index].queue_free()
 				if passives[index].data.reset_player:
@@ -199,8 +199,8 @@ func _set_items() -> void:
 
 func _clear_items() -> void:
 	_set_item(-1, null)
-	_set_item(0, null)
-	_set_item(1, null)
+	for i in max_passives:
+		_set_item(i, null)
 
 #item break
 @export var break_sound : AudioStream

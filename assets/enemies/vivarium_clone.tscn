@@ -5,7 +5,6 @@
 [ext_resource type="AudioStream" uid="uid://wuo1ulb40rmg" path="res://audio/noise/enemies/vivarium_hit.wav" id="3_dn3dw"]
 [ext_resource type="Texture2D" uid="uid://dimyhphmtnadn" path="res://sprites/enemies/EvilGame2D_vivarium_WIP.png" id="4_xvt6a"]
 [ext_resource type="Script" uid="uid://c8vv5ekfq0ng4" path="res://scripts/player/player_animator.gd" id="5_q3egl"]
-[ext_resource type="AudioStream" uid="uid://8whutceonkld" path="res://audio/noise/enemies/butterfly_flap.wav" id="6_ouhne"]
 [ext_resource type="Script" uid="uid://dbrac607rkeer" path="res://scripts/game/basic_audio.gd" id="7_dopdq"]
 [ext_resource type="Script" uid="uid://uvpai4td262g" path="res://scripts/player/character_hitbox.gd" id="8_muavo"]
 [ext_resource type="Script" uid="uid://ddvt1wi3021wc" path="res://scripts/player/marker_animator.gd" id="9_w5f6y"]
@@ -52,7 +51,6 @@ script = ExtResource("5_q3egl")
 body = NodePath("..")
 hitbox = NodePath("../hitbox")
 walk_time = 0.3
-footstep = ExtResource("6_ouhne")
 audio_mod = 9.0
 audio = NodePath("AudioStreamPlayer2D")
 step_change = 1.5

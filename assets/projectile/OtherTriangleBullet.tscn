@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://dr1q2i8ihcgjr"]
 
 [ext_resource type="Script" uid="uid://cfqi0oul21vbm" path="res://scripts/weapons/moving_projectile.gd" id="1_4woag"]
-[ext_resource type="AudioStream" uid="uid://dambopc515umc" path="res://audio/noise/weapon/gun_sin_small.wav" id="2_ma5ln"]
+[ext_resource type="AudioStream" uid="uid://cuas681yu3a2o" path="res://audio/noise/weapon/magic_shoot.ogg" id="2_4woag"]
 [ext_resource type="Material" uid="uid://deaiqobly2dbe" path="res://sprites/objects/shader/unshaded_material.tres" id="3_4rqec"]
 [ext_resource type="Texture2D" uid="uid://iapc0doxv4vv" path="res://sprites/weapons/projectiles/triangle_bullet.png" id="4_nnmh5"]
 [ext_resource type="Texture2D" uid="uid://6tkgghqpjhhd" path="res://sprites/weapons/projectiles/outlines/triangle_bullet_outline.png" id="5_ucpbl"]
@@ -17,13 +17,12 @@ img = NodePath("Sprite2D")
 body = NodePath(".")
 spd = 185.0
 radius = 16.0
-rot_spd = 16.0
+rot_spd = 12.0
 by_lifetime = true
 lifetime = 10.0
-shot_sound = ExtResource("2_ma5ln")
-audio_mod = 8.0
+shot_sound = ExtResource("2_4woag")
 make_gibs = true
-death_quote = Array[String](["\"Reborn anew.\"", "\"You're perfect.\"", "\"Your judgement is final.\"", "\"Judgement day... it arrives.\"", "\"IT'S TIME.\""])
+death_quote = Array[String](["\"He was not surprised, for without knowing it, he had been expecting it.\"", "\"...The dead who came from the Valley...\"", "\"I'd go to war because of those ballots.\"", "\"...was a way for the company to finance its fruit ships.\"", "\"...was put in jail because he revealed that the scrip system was a way...\"", "\"The waves of lucidity that were so scarce during the rains became more frequent during August...\"", "\"The spirit of her invincible heart guided her through the shadows.\"", "\"...as if he had come out of her womb, not knowing herself that she was his great-grandmother.\"", "\"...dirty sea where almost a century before his illusions had met defeat.\"", "\"Arsenic...\"", "\"The locked room, about which the spiritual life of the house revolved in former times...\"", "\"was known from that time on as the 'chamberpot room.'\"", "\"Every time they passed the run-down house she would tell her about an unpleasant incident...\"", "\"'One day you will be a queen.' She believed it...\"", "\"'Get your things together,' he told her. 'You have to take a long trip.'\"", "\"He lived through a dose of strychnine in his coffee that was enough to kill a horse.\"", "\"He survived fourteen attempts on his life, seventy-three ambushes, and a firing squad.\""])
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1458183932]
 material = ExtResource("3_4rqec")

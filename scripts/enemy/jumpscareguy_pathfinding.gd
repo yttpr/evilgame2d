@@ -44,7 +44,7 @@ func _process(delta : float) -> void:
 			_teleport()
 			scare_tick = scare_time * randf_range(0.8, 1.2)
 	else:
-		_set_moving(true)
+		#_set_moving(true)
 		#print("movin")
 		stop = false
 		scare_tick = scare_time
@@ -68,8 +68,16 @@ func _teleport() -> void:
 			locs.append(loc)
 	if locs.size() > 0:
 		Movable.global_position = locs[randi_range(0, locs.size() - 1)]
-	else:
-		Movable.global_position = Manager._get_world().entries[randi_range(0, Manager._get_world().entries.size() - 1)]
+		return
+	
+	for spawner in Manager._get_world().EnemySpawnLocs:
+		if spawner and spawner.global_position.distance_to(Manager.Player.global_position) > teleport_length:
+			locs.append(spawner.global_position)
+	if locs.size() > 0:
+		Movable.global_position = locs[randi_range(0, locs.size() - 1)]
+		return
+	
+	Movable.global_position = Manager._get_world().entries[randi_range(0, Manager._get_world().entries.size() - 1)]
 
 func _get_speed() -> float:
 	return speed

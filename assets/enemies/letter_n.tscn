@@ -27,7 +27,7 @@ collision_layer = 33312
 collision_mask = 8
 script = ExtResource("1_agn0w")
 ID = "Letter_N"
-Identify = Array[String](["N", "\"The Reckoner.\"", "Only attacks when not at full health"])
+Identify = Array[String](["N", "\"The HELP.\"", "Only attacks when not at full health"])
 sprites = NodePath("image")
 HP = 13
 healthtype = "Cos"
@@ -123,6 +123,7 @@ visible_aim = true
 stop_looking_while_aiming = true
 max_aim_width = 3.0
 does_bounce = true
+line_pierce_player = true
 line_length = 3000.0
 metadata/_custom_type_script = "uid://dap3uvgj16hat"
 

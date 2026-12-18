@@ -31,7 +31,7 @@ Identify = Array[String](["Obelisk", "\"The perfect shape.\""])
 sprites = NodePath("image")
 HP = 30
 healthtype = "Cos"
-points = 4
+points = 5
 gibs = ExtResource("2_xh2h4")
 hit_sound = ExtResource("3_xh2h4")
 hit_mod = 6.0
@@ -113,7 +113,7 @@ debug_path_custom_color = Color(1, 0, 1, 1)
 [node name="EnemyWeapon" type="Node2D" parent="." unique_id=1496392314 node_paths=PackedStringArray("body", "movable", "weapon", "brain")]
 script = ExtResource("13_m4yfk")
 body = NodePath("..")
-timer = 1.2
+timer = 1.35
 movable = NodePath("..")
 only_cardinals = true
 weapon = NodePath("pointer")

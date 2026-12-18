@@ -13,7 +13,6 @@
 [ext_resource type="PackedScene" uid="uid://cusnt3ucc80j" path="res://assets/enemies/inthedark.tscn" id="9_afd34"]
 [ext_resource type="Script" uid="uid://b2btdaoomgwol" path="res://scripts/enemy/onetime_enemy_spawner.gd" id="9_pas64"]
 [ext_resource type="PackedScene" uid="uid://cyt7ns085e1uw" path="res://assets/objects/crate.tscn" id="10_mef31"]
-[ext_resource type="PackedScene" uid="uid://wal36xx6tlk3" path="res://assets/objects/yield.tscn" id="12_pas64"]
 [ext_resource type="PackedScene" uid="uid://b1or3c8djgnuk" path="res://assets/objects/metal_tower.tscn" id="14_e61cs"]
 [ext_resource type="PackedScene" uid="uid://bpbt17mons5ov" path="res://assets/objects/explosive_sin.tscn" id="16_8ttja"]
 
@@ -21,7 +20,7 @@
 y_sort_enabled = true
 script = ExtResource("1_fnith")
 canvasmodulate = NodePath("CanvasModulate")
-entries = Array[Vector2]([Vector2(0, 783)])
+entries = Array[Vector2]([Vector2(0, 783), Vector2(0, -561)])
 songs = Array[AudioStream]([ExtResource("2_v85x3"), ExtResource("3_fpq2b"), ExtResource("4_cn5n1")])
 volumes = Array[float]([-7.0, 0.0, -10.0, 0.0])
 water_pits = true
@@ -167,9 +166,6 @@ position = Vector2(1198, 957)
 [node name="HangingLight16" parent="." unique_id=1988057895 instance=ExtResource("9_24e6u")]
 position = Vector2(196, 1406)
 
-[node name="WIP" parent="." unique_id=179885057 instance=ExtResource("12_pas64")]
-position = Vector2(0, -544)
-
 [node name="Metal" parent="." unique_id=1124405078 instance=ExtResource("14_e61cs")]
 position = Vector2(-160, 928)
 flip = true
@@ -293,3 +289,7 @@ position = Vector2(-107, 397)
 
 [node name="HangingLight18" parent="." unique_id=159087329 instance=ExtResource("9_24e6u")]
 position = Vector2(-815, -132)
+
+[node name="Door2" parent="." unique_id=836907700 instance=ExtResource("8_ppql8")]
+position = Vector2(0, -576)
+room = "res://assets/levels/level1/level2/level3/sewer/passages/shiproom/drownedroom/sewerbossroom/gooby/gooby_entrance.tscn"

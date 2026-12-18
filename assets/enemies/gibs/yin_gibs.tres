@@ -9,7 +9,7 @@
 
 [resource]
 script = ExtResource("6_kra7t")
-coins = 2
+coins = 3
 blood_amt = 2
 blood_color_1 = Color(0.2784314, 0.22745098, 0.28627452, 1)
 floor_blood_amt = 1

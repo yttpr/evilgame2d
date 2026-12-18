@@ -115,9 +115,13 @@ func _clean() -> void:
 	if gibs and !skip_gibs:
 		Manager._make_gibs(self.global_position, inertia / 10, gibs)
 
+@export var ignore_nav_region : bool = false
+
 func enable_collision(enable : bool):
 	$CollisionShape2D.set_deferred("disabled", !enable)
 	
+	if ignore_nav_region:
+		return
 	$NavigationRegion2D.enabled = true
 	$NavigationRegion2D.set_navigation_layer_value(1, true)
 	$NavigationRegion2D.set_navigation_layer_value(2, !enable)

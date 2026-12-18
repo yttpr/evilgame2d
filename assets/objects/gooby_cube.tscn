@@ -33,12 +33,14 @@ show_behind_parent = true
 texture = ExtResource("3_1abs3")
 offset = Vector2(0, -64)
 script = ExtResource("4_eaoi2")
+saturation = 0.4
 metadata/_custom_type_script = "uid://c77bltrjrfmer"
 
 [node name="ColorRandomizeSprite" type="Sprite2D" parent="Sprite2D" unique_id=1512823734]
 show_behind_parent = true
 texture = ExtResource("3_1abs3")
 script = ExtResource("4_eaoi2")
+saturation = 0.4
 metadata/_custom_type_script = "uid://c77bltrjrfmer"
 
 [node name="Sprite2D2" type="Sprite2D" parent="Sprite2D" unique_id=346681509]

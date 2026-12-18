@@ -16,6 +16,7 @@ script = ExtResource("1_nn1ww")
 image = NodePath("Sprite2D")
 unlockedicon = ExtResource("2_00b28")
 lockedicon = ExtResource("3_00b28")
+locked_id = Array[String](["It's locked."])
 Identify = Array[String](["Door", "", "Interact with to enter."])
 HP = 0
 points = 0

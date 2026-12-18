@@ -23,6 +23,7 @@ Identify = Array[String](["Gooby", "\"It's Gooby!\""])
 HP = 3
 image = NodePath("Sprite2D")
 gibs = ExtResource("2_e51au")
+ignore_nav_region = true
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1337640463]
 shape = SubResource("RectangleShape2D_hv2lo")

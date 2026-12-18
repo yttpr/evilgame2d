@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="GibData" format=3 uid="uid://cv6wy2m867yk2"]
+
+[ext_resource type="Texture2D" uid="uid://dm16iwxkcl8hy" path="res://sprites/enemies/gibs/branch.png" id="1_utgk2"]
+[ext_resource type="Texture2D" uid="uid://cmyqo8heppumx" path="res://sprites/enemies/gibs/wood_shard_1.png" id="2_0plfh"]
+[ext_resource type="Script" uid="uid://cg2xf6ds8o6hj" path="res://scripts/enemy/gib_data.gd" id="3_65d7o"]
+[ext_resource type="Texture2D" uid="uid://bivme2oue8osx" path="res://sprites/enemies/gibs/wood_shard_2.png" id="3_b87vt"]
+[ext_resource type="Texture2D" uid="uid://cbakcocrfhmpa" path="res://sprites/enemies/gibs/reckoner_left.png" id="4_fd3lf"]
+[ext_resource type="Texture2D" uid="uid://bi6epq2gnt5cp" path="res://sprites/enemies/gibs/reckoner_right.png" id="5_ils77"]
+
+[resource]
+script = ExtResource("3_65d7o")
+coins = 1
+blood_amt = 3
+blood_color_1 = Color(0.49, 0, 0, 1)
+blood_color_2 = Color(0, 0, 0.08627451, 1)
+floor_blood_amt = 2
+images = Array[Texture2D]([ExtResource("1_utgk2"), ExtResource("2_0plfh"), ExtResource("3_b87vt"), ExtResource("4_fd3lf"), ExtResource("5_ils77")])
+img_amts = Array[int]([6, 2, 2, 1, 1])
+weights = Array[float]([1.0, 1.0, 1.0, 1.5, 1.5])
+does_rotate = Array[bool]([true, true, true, true, true])
+metadata/_custom_type_script = "uid://cg2xf6ds8o6hj"
