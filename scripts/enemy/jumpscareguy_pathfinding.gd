@@ -52,7 +52,7 @@ func _process(delta : float) -> void:
 	if stop:
 		Weapon.is_agro = false
 		afterimage_tick = 0
-	else:
+	elif afterimage_time > 0:
 		afterimage_tick -= delta
 		if afterimage_tick <= 0:
 			afterimage_tick = afterimage_time

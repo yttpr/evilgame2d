@@ -21,13 +21,14 @@ collision_mask = 0
 script = ExtResource("1_d65ls")
 enemydata = ExtResource("2_sfgip")
 on_self = false
+only_damage_on_screen = true
 spawn_amt = 1
 show_dialogue_on_spawn = true
 talker = NodePath("dialogue")
 dialogue = "A horrible presence arrives..."
 talk_time = 3.0
 Identify = Array[String](["Nobody's Grave", "\"Is anyone even to blame?\"", "You feel a horrible presence nearby."])
-HP = 7
+HP = 3
 image = NodePath("Sprite2D")
 gibs = ExtResource("3_sfgip")
 
@@ -61,3 +62,10 @@ theme_override_font_sizes/font_size = 12
 text = "A horrible presence arrives..."
 horizontal_alignment = 1
 vertical_alignment = 1
+
+[node name="VisibleOnScreenNotifier2D" type="VisibleOnScreenNotifier2D" parent="." unique_id=171971858]
+position = Vector2(-23, -113)
+rect = Rect2(-10, -10, 64, 128)
+
+[connection signal="screen_entered" from="VisibleOnScreenNotifier2D" to="." method="_enter_screen"]
+[connection signal="screen_exited" from="VisibleOnScreenNotifier2D" to="." method="_exit_screen"]

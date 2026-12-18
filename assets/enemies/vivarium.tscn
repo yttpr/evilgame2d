@@ -63,7 +63,7 @@ shape = SubResource("CircleShape2D_hv2lo")
 
 [node name="hitbox" type="Area2D" parent="." unique_id=340127500 node_paths=PackedStringArray("body")]
 position = Vector2(0, -216)
-collision_layer = 32800
+collision_layer = 32768
 collision_mask = 4
 script = ExtResource("10_5udtc")
 body = NodePath("..")

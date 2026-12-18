@@ -4,6 +4,10 @@ extends BaseDestructible
 
 @export var enemydata : PackedScene
 @export var on_self : bool = true
+
+@export var only_damage_on_screen : bool
+
+
 func _spawn() -> void:
 	if !enemydata:
 		return
@@ -62,3 +66,15 @@ func _show_dialogue() -> void:
 	talk_tween.set_trans(Tween.TRANS_SINE)
 	talk_tween.tween_property(talker, "modulate", Color(1, 1, 1, 0), talk_time)
 	talk_tween.tween_callback(_hide_dialogue)
+
+
+var on_screen : bool
+func _enter_screen() -> void:
+	on_screen = true
+func _exit_screen() -> void:
+	on_screen = false
+
+func _can_damage() -> bool:
+	if only_damage_on_screen and !on_screen:
+		return false
+	return true

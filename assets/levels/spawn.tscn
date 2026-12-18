@@ -205,7 +205,7 @@ position = Vector2(-416, -1952)
 
 [node name="Tutorial_Sign8" parent="." unique_id=628346658 instance=ExtResource("21_acd7y")]
 position = Vector2(-544, -928)
-Identify = Array[String](["You can identify most UI elements."])
+Identify = Array[String](["You can use the Identifier on most UI elements."])
 
 [node name="HangingLight6" parent="." unique_id=1064675779 instance=ExtResource("11_57oe7")]
 position = Vector2(-92, -734)

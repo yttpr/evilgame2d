@@ -189,7 +189,7 @@ func _set_items() -> void:
 	else:
 		Manager.current_active = null
 	Manager.current_passives = []
-	Manager.current_passives.resize(2)
+	Manager.current_passives.resize(max_passives)
 	for i in passives.size():
 		if passives[i]:
 			Manager.current_passives[i] = passives[i].data

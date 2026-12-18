@@ -90,3 +90,12 @@ res://assets/map/sewer_flood_tileset.tres
 res://assets/map/tree_water_tileset.tres
 res://assets/enemies/tank.tscn
 res://assets/levels/level1/dark_corridor/forest/forest_main/forest_shops/forest_coinshop.tscn
+res://assets/enemies/reckoner.tscn
+res://scripts/enemy/jumpscareguy_pathfinding.gd
+res://assets/levels/spawn.tscn
+res://assets/enemies/vivarium.tscn
+res://assets/ui/item_display.tscn
+res://assets/characters/player_character.tscn
+res://scripts/player/item_handler.gd
+res://assets/projectile/TriangleBullet.tscn
+res://assets/projectile/OtherTriangleBullet.tscn

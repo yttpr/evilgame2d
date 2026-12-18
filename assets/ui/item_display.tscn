@@ -21,7 +21,7 @@ size = Vector2(80, 82)
 material = ExtResource("1_5kyve")
 script = ExtResource("2_5kyve")
 active = NodePath("active")
-passives = [NodePath("passive1"), NodePath("passive2")]
+passives = [NodePath("passive1"), NodePath("passive2"), NodePath("passive3")]
 pointer = NodePath("passive1/pointer")
 on_active = NodePath("active/pointer2")
 active_c = Color(1, 1, 1, 1)
@@ -240,4 +240,60 @@ identified = NodePath("../..")
 metadata/_custom_type_script = "uid://b8xtkyolhdy8h"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="passive2/WeaponIconIdentifier" unique_id=391261514]
+shape = SubResource("RectangleShape2D_a6eau")
+
+[node name="passive3" type="Node2D" parent="." unique_id=803195566 node_paths=PackedStringArray("frame", "weapon", "cooldown", "type", "identifier")]
+material = ExtResource("1_5kyve")
+position = Vector2(230, 0)
+scale = Vector2(0.8, 0.8)
+script = ExtResource("4_o4md2")
+frame = NodePath("frame")
+weapon = NodePath("item")
+cooldown = NodePath("cooldown")
+type = NodePath("cost")
+identifier = NodePath("WeaponIconIdentifier")
+
+[node name="frame" type="Sprite2D" parent="passive3" unique_id=1204224372]
+self_modulate = Color(0.6509804, 0.6509804, 0.6509804, 1)
+material = ExtResource("1_5kyve")
+scale = Vector2(0.666, 0.666)
+texture = ExtResource("5_rhoag")
+
+[node name="item" type="Sprite2D" parent="passive3" unique_id=498955321]
+z_index = 1
+material = ExtResource("1_5kyve")
+scale = Vector2(0.999, 0.999)
+texture = ExtResource("6_8g0u7")
+
+[node name="cost" type="Sprite2D" parent="passive3" unique_id=1911757777]
+z_index = 2
+material = ExtResource("1_5kyve")
+position = Vector2(-26, 26.999998)
+scale = Vector2(0.99999994, 0.99999994)
+texture = ExtResource("3_g2e8s")
+
+[node name="cooldown" type="Node2D" parent="passive3" unique_id=490188174]
+position = Vector2(0, 42)
+
+[node name="ColorRect" type="ColorRect" parent="passive3/cooldown" unique_id=1925282266]
+z_index = -1
+material = ExtResource("1_5kyve")
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -42.0
+offset_top = -84.0
+offset_right = 42.0
+grow_horizontal = 2
+color = Color(0.65, 0.65, 0.65, 0.4862745)
+
+[node name="WeaponIconIdentifier" type="Area2D" parent="passive3" unique_id=561645542 node_paths=PackedStringArray("icon", "identified")]
+collision_layer = 32768
+collision_mask = 0
+script = ExtResource("12_833ew")
+icon = NodePath("../..")
+identified = NodePath("../..")
+metadata/_custom_type_script = "uid://b8xtkyolhdy8h"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="passive3/WeaponIconIdentifier" unique_id=1355870118]
 shape = SubResource("RectangleShape2D_a6eau")

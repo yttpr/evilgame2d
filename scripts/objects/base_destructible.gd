@@ -37,6 +37,8 @@ var inertia : Vector2
 func _get_hit(amt : int, type : String, source : String, mov : Vector2, extra : bool = false) -> bool:
 		if HP >= 999:
 			return false
+		if !_can_damage():
+			return false
 		if player_only and !source.contains("Player"):
 			return false
 		if source.contains("%"):
@@ -58,6 +60,8 @@ func _get_hit(amt : int, type : String, source : String, mov : Vector2, extra : 
 		_destroy()
 		return true
 
+func _can_damage() -> bool:
+	return true
 
 var audio : BasicAudio
 func _hit_sound(amt : int) -> void:
