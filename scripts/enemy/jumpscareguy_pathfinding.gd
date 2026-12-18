@@ -3,6 +3,7 @@ class_name JumpscareGuyPathfinding
 extends HomingPathfinding
 
 @export var look_degrees : float
+@export var near_multiplier : float = 1.0
 
 func _shortest_rotation(ang : float) -> float:
 	var new_ang = fmod(ang, 360)
@@ -16,7 +17,12 @@ func _shortest_rotation(ang : float) -> float:
 func _check_look_at() -> bool:
 	var mouse_rot = rad_to_deg(Manager.Player.global_position.direction_to(to_global(get_local_mouse_position())).angle())
 	var self_rot = rad_to_deg(Manager.Player.global_position.direction_to(self.global_position).angle())
-	return abs(_shortest_rotation(mouse_rot - self_rot)) < look_degrees
+	
+	var target_deg = float(look_degrees)
+	if Manager.Player.global_position.distance_to(Movable.global_position) < 300:
+		target_deg *= near_multiplier
+	
+	return abs(_shortest_rotation(mouse_rot - self_rot)) < target_deg
 
 var on_screen : bool
 

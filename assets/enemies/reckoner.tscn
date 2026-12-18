@@ -88,6 +88,7 @@ texture = ExtResource("11_y2rva")
 [node name="brain" type="Node2D" parent="." unique_id=1073078734 node_paths=PackedStringArray("sprite", "Movable", "Weapon", "nav_agent")]
 script = ExtResource("12_yvv55")
 look_degrees = 10.0
+near_multiplier = 4.5
 scare_time = 1.5
 sprite = NodePath("../image")
 teleport_length = 1000.0

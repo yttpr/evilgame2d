@@ -123,3 +123,7 @@ res://assets/projectile/AnotherGenericProjectile.tscn
 res://assets/enemies/foxtrot.tscn
 res://assets/enemies/gibs/convoi_gibs.tres
 res://assets/objects/single_use_door.tscn
+res://assets/map/evilgooby_ground_tileset.tres
+res://assets/map/evilgooby_flood_tileset.tres
+res://assets/enemies/papereater.tscn
+res://scripts/enemy/mouse_pathfinding.gd
