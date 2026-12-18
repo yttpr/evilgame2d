@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://c80j155sx68an"]
+
+[ext_resource type="Texture2D" uid="uid://cbn4ftgu1um5a" path="res://sprites/items/faster_reload.png" id="1_mfsvk"]
+[ext_resource type="Script" uid="uid://bf8kqotwbe2dx" path="res://scripts/items/uniques/faster_reloader.gd" id="2_ufwke"]
+[ext_resource type="Script" uid="uid://dpfdpn0uv0xmi" path="res://scripts/items/item_data.gd" id="3_vvxa4"]
+
+[resource]
+script = ExtResource("3_vvxa4")
+id = "Alarm"
+identify = Array[String](["6 AM Alarm Clock", "\"...Wake up!\"", "Held weapon reloads twice as fast."])
+image = ExtResource("1_mfsvk")
+logic = ExtResource("2_ufwke")
+description = "Held weapon reloads twice as fast."
+metadata/_custom_type_script = "uid://dpfdpn0uv0xmi"

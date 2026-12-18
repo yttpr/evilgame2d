@@ -127,3 +127,8 @@ res://assets/map/evilgooby_ground_tileset.tres
 res://assets/map/evilgooby_flood_tileset.tres
 res://assets/enemies/papereater.tscn
 res://scripts/enemy/mouse_pathfinding.gd
+res://assets/enemies/convoi.tscn
+res://assets/levels/level1/level2/level3/sewer/passages/shiproom/drownedroom/sewerbossroom/gooby/gooby_branches/gooby_south/gooby_dungeon/gooby_weaponshop.tscn
+res://scripts/items/uniques/faster_reloader.gd
+res://assets/items/alarm.tres
+res://assets/items/pools/spawn_item_pool.tres
