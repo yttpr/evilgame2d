@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="GibData" format=3 uid="uid://clvc5oo003di8"]
+
+[ext_resource type="Texture2D" uid="uid://lpbn5v5jh713" path="res://sprites/enemies/gibs/blue_petal.png" id="1_v6sps"]
+[ext_resource type="Script" uid="uid://cg2xf6ds8o6hj" path="res://scripts/enemy/gib_data.gd" id="2_bqlp2"]
+[ext_resource type="Texture2D" uid="uid://vu4pc4x0pkdh" path="res://sprites/enemies/gibs/vine_piece.png" id="2_bvh14"]
+[ext_resource type="Texture2D" uid="uid://bi0o6op306072" path="res://sprites/enemies/gibs/vine_tip.png" id="3_eow4u"]
+
+[resource]
+script = ExtResource("2_bqlp2")
+coins = 2
+blood_amt = 5
+blood_color_1 = Color(0.5411765, 0.92941177, 1, 0.5294118)
+blood_color_2 = Color(0, 0.20392157, 0.23921569, 1)
+floor_blood_amt = 2
+images = Array[Texture2D]([ExtResource("1_v6sps"), ExtResource("2_bvh14"), ExtResource("3_eow4u")])
+img_amts = Array[int]([4, 3, 5])
+weights = Array[float]([0.5, 1.0, 0.5])
+does_rotate = Array[bool]([true, true, true])
+metadata/_custom_type_script = "uid://cg2xf6ds8o6hj"

@@ -26,15 +26,27 @@ func _process(delta: float) -> void:
 		image.offset = Vector2.ZERO
 	_process_i_frames(delta)
 
+@export var hit_sound : AudioStream
+@export var hit_mod : float
+@export var hit_pitch : float = 1.5
+
+
+@export var player_only : bool
+
 var inertia : Vector2
 func _get_hit(amt : int, type : String, source : String, mov : Vector2, extra : bool = false) -> bool:
 		if HP >= 999:
+			return false
+		if player_only and !source.contains("Player"):
+			return false
+		if source.contains("%"):
 			return false
 		if source.contains("Power"):
 			amt *= 10
 		if !_check_i_frame(source):
 			return false
 		Manager._make_damage_popup(amt, self.global_position, type == "Sin")
+		_hit_sound(amt)
 		if destroyed:
 			return false
 		HP -= amt
@@ -45,6 +57,18 @@ func _get_hit(amt : int, type : String, source : String, mov : Vector2, extra : 
 		inertia = mov
 		_destroy()
 		return true
+
+
+var audio : BasicAudio
+func _hit_sound(amt : int) -> void:
+	if !hit_sound:
+		return
+	if !audio:
+		audio = BasicAudio.new()
+		Manager._get_world().add_child(audio)
+	audio.global_position = self.global_position
+	audio._play_sound(hit_sound, hit_mod, hit_pitch - (amt / 10.0))
+
 
 @export var i_frame_time : float = 0.05
 var i_frames : Dictionary

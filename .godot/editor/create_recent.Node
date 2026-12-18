@@ -1,3 +1,4 @@
+EnemySpawner
 InEditorLightFlipper
 IdentifierToggleButton
 CollisionShape2D
@@ -12,4 +13,3 @@ Label
 Sprite2D
 Identifier_UI
 SuicideButton
-BasicAudio

@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="GibData" format=3 uid="uid://fwoxvlxq5p8s"]
+
+[ext_resource type="Texture2D" uid="uid://x4nc3x87m3co" path="res://sprites/enemies/gibs/sphere.png" id="1_erbtv"]
+[ext_resource type="Texture2D" uid="uid://cky4o4bc8s47e" path="res://sprites/enemies/gibs/cross.png" id="2_h6p4l"]
+[ext_resource type="Texture2D" uid="uid://dd82qn86omqo2" path="res://sprites/enemies/gibs/toy_ball.png" id="4_gge3r"]
+[ext_resource type="Texture2D" uid="uid://ddqbq7q7va5oc" path="res://sprites/enemies/gibs/feather.png" id="5_erbtv"]
+[ext_resource type="Texture2D" uid="uid://vhkkboaejpd5" path="res://sprites/enemies/gibs/toy_cross.png" id="5_jvwod"]
+[ext_resource type="Script" uid="uid://cg2xf6ds8o6hj" path="res://scripts/enemy/gib_data.gd" id="6_m7ya1"]
+
+[resource]
+script = ExtResource("6_m7ya1")
+coins = 2
+blood_amt = 2
+blood_color_1 = Color(1, 1, 1, 1)
+blood_color_2 = Color(0.41, 0.41, 0.41, 1)
+floor_blood_amt = 1
+images = Array[Texture2D]([ExtResource("1_erbtv"), ExtResource("2_h6p4l"), ExtResource("4_gge3r"), ExtResource("5_jvwod"), ExtResource("5_erbtv")])
+img_amts = Array[int]([3, 3, 2, 2, 5])
+weights = Array[float]([0.7, 0.7, 0.7, 0.7, 0.4])
+does_rotate = Array[bool]([true, true, true, true, true])
+metadata/_custom_type_script = "uid://cg2xf6ds8o6hj"

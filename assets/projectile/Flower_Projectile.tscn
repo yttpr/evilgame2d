@@ -1,0 +1,42 @@
+[gd_scene format=3 uid="uid://symb7c8t0s88"]
+
+[ext_resource type="Script" uid="uid://c1wwu5xtxvr2k" path="res://scripts/weapons/accelerating_projectile.gd" id="1_xitem"]
+[ext_resource type="AudioStream" uid="uid://2q05lsevsve0" path="res://audio/noise/weapon/magic_slow.ogg" id="2_xitem"]
+[ext_resource type="Material" uid="uid://deaiqobly2dbe" path="res://sprites/objects/shader/unshaded_material.tres" id="3_1mgxe"]
+[ext_resource type="Texture2D" uid="uid://dd6qu18cnyswk" path="res://sprites/weapons/projectiles/flower_bullet.png" id="4_xitem"]
+[ext_resource type="Texture2D" uid="uid://nr6p3612wfir" path="res://sprites/weapons/projectiles/outlines/flower_bullet_outline.png" id="5_0ffte"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_hv2lo"]
+radius = 1.0
+
+[node name="ProjectileBullet" type="CharacterBody2D" unique_id=178175801 node_paths=PackedStringArray("img", "body")]
+collision_layer = 0
+collision_mask = 8
+script = ExtResource("1_xitem")
+accelration_rate = 3.0
+img = NodePath("Sprite2D")
+body = NodePath(".")
+spd = 5.0
+radius = 16.0
+rot_spd = 8.0
+by_lifetime = true
+lifetime = 5.0
+tracer_width = 12.0
+shot_sound = ExtResource("2_xitem")
+audio_mod = 16.0
+make_gibs = true
+death_quote = Array[String](["\"Won't it be beautiful?\"", "\"At the end of the world...\"", "\"We'll build it anew.\"", "\"It'll be so beautiful...\"", "\"Look how pretty it is!\"", "\"There will be no more tomorrows.\"", "\"Look at it all...\"", "\"We'll make it amazing.\"", "\"Through the apocalypse...\"", "\"...Comes new life.\"", "\"A field of flowers...\"", "\"A slight blue glow...\"", "\"Glowing forever at the end of time.\""])
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1458183932]
+material = ExtResource("3_1mgxe")
+scale = Vector2(1.5, 1.5)
+texture = ExtResource("4_xitem")
+
+[node name="Sprite2D2" type="Sprite2D" parent="Sprite2D" unique_id=1728816116]
+z_index = 2
+material = ExtResource("3_1mgxe")
+scale = Vector2(1.0000001, 1.0000001)
+texture = ExtResource("5_0ffte")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1551581519]
+shape = SubResource("CircleShape2D_hv2lo")

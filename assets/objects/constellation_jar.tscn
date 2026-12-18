@@ -1,0 +1,63 @@
+[gd_scene format=3 uid="uid://nq364y6gndhh"]
+
+[ext_resource type="Script" uid="uid://djqho52o78df5" path="res://scripts/objects/no_respawn_destructible.gd" id="1_m2rsp"]
+[ext_resource type="Resource" uid="uid://xgjkqsaef783" path="res://assets/objects/jar_gibs.tres" id="2_m2rsp"]
+[ext_resource type="AudioStream" uid="uid://csm155h7ds5wg" path="res://audio/noise/objects/glass_shatter.wav" id="3_4bptv"]
+[ext_resource type="Texture2D" uid="uid://dx6xmftx0blc7" path="res://sprites/objects/jar_bottom.png" id="3_g6vhc"]
+[ext_resource type="PackedScene" uid="uid://bkubwbjyo8t" path="res://assets/ui/identifier_hitbox.tscn" id="4_1pm4g"]
+[ext_resource type="Texture2D" uid="uid://u42e4xwh0k5" path="res://sprites/objects/jar_top.png" id="4_btyov"]
+[ext_resource type="Script" uid="uid://ddvt1wi3021wc" path="res://scripts/player/marker_animator.gd" id="4_hkg2r"]
+[ext_resource type="Material" uid="uid://deaiqobly2dbe" path="res://sprites/objects/shader/unshaded_material.tres" id="5_m2rsp"]
+[ext_resource type="Texture2D" uid="uid://brsow2c7vl7eo" path="res://sprites/objects/constellation_spritesheet.png" id="6_m2rsp"]
+[ext_resource type="Script" uid="uid://tb0vy8pwixm6" path="res://scripts/objects/sprite_randomizer.gd" id="7_m2rsp"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_hv2lo"]
+size = Vector2(64, 64)
+
+[sub_resource type="NavigationPolygon" id="NavigationPolygon_hv2lo"]
+vertices = PackedVector2Array(32, 32, -32, 32, -32, -32, 32, -32)
+polygons = Array[PackedInt32Array]([PackedInt32Array(0, 1, 2, 3)])
+outlines = Array[PackedVector2Array]([PackedVector2Array(42, -42, 42, 42, -42, 42, -42, -42)])
+
+[node name="Jar" type="StaticBody2D" unique_id=653630647 node_paths=PackedStringArray("image")]
+collision_layer = 33032
+collision_mask = 0
+script = ExtResource("1_m2rsp")
+Identify = Array[String](["Constellation Jar", "\"An eternal piece of the sky.\"", "Can be destroyed. Will drop coins."])
+HP = 3
+image = NodePath("Sprite2D")
+gibs = ExtResource("2_m2rsp")
+hit_sound = ExtResource("3_4bptv")
+hit_mod = 6.0
+player_only = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1337640463]
+shape = SubResource("RectangleShape2D_hv2lo")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1562283018]
+texture = ExtResource("3_g6vhc")
+
+[node name="marker_holder" type="Node2D" parent="Sprite2D" unique_id=1760529398 node_paths=PackedStringArray("marker")]
+position = Vector2(0, -1)
+script = ExtResource("4_hkg2r")
+marker = NodePath("marker")
+max = -35.0
+time = 4.0
+run_first_offset = true
+
+[node name="marker" type="Sprite2D" parent="Sprite2D/marker_holder" unique_id=1620330323]
+material = ExtResource("5_m2rsp")
+texture = ExtResource("6_m2rsp")
+hframes = 4
+script = ExtResource("7_m2rsp")
+
+[node name="Sprite2D" type="Sprite2D" parent="Sprite2D" unique_id=1972495408]
+texture = ExtResource("4_btyov")
+
+[node name="NavigationRegion2D" type="NavigationRegion2D" parent="." unique_id=1958771761]
+navigation_polygon = SubResource("NavigationPolygon_hv2lo")
+navigation_layers = 6
+
+[node name="identifier_hitbox" parent="." unique_id=1065231699 node_paths=PackedStringArray("destruct") instance=ExtResource("4_1pm4g")]
+position = Vector2(3, -18)
+destruct = NodePath("..")

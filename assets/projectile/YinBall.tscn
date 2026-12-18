@@ -1,0 +1,40 @@
+[gd_scene format=3 uid="uid://c7gr77yw36udl"]
+
+[ext_resource type="Script" uid="uid://cfqi0oul21vbm" path="res://scripts/weapons/moving_projectile.gd" id="1_vmv4e"]
+[ext_resource type="AudioStream" uid="uid://pged00w656s0" path="res://audio/noise/weapon/magic_launch.wav" id="2_vmv4e"]
+[ext_resource type="Material" uid="uid://deaiqobly2dbe" path="res://sprites/objects/shader/unshaded_material.tres" id="3_ecudl"]
+[ext_resource type="Texture2D" uid="uid://b6ej3jko1lws6" path="res://sprites/weapons/projectiles/x_bullet.png" id="4_vmv4e"]
+[ext_resource type="Texture2D" uid="uid://sqkj8u0v8vjm" path="res://sprites/weapons/projectiles/outlines/x_bullet_outline.png" id="5_tor6r"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_hv2lo"]
+radius = 1.0
+
+[node name="ProjectileBullet" type="CharacterBody2D" unique_id=178175801 node_paths=PackedStringArray("img", "body")]
+collision_layer = 0
+collision_mask = 8
+script = ExtResource("1_vmv4e")
+img = NodePath("Sprite2D")
+body = NodePath(".")
+spd = 150.0
+radius = 16.0
+rot_spd = 12.0
+bounces = true
+by_lifetime = true
+lifetime = 5.0
+shot_sound = ExtResource("2_vmv4e")
+audio_mod = 5.0
+pitch_mod = 0.85
+make_gibs = true
+death_quote = Array[String](["\"The most obscure of all the forms of darkness in the world.\"", "\"Merely looking at it makes one feel as if darkness is creeping into their heart.\"", "\"...However, it is now separated from its other half.\"", "\"The Devil's Pendant\"", "\"Some say just looking at it will fill up your mind with negativity.\"", "\"We wish it was only the white one.\"", "\"Why do I exist?\"", "\"Those things only happened because of the aura it exudes.\"", "\"How can such an impure being disappear from this world?\"", "\"Now the day has come.\"", "\"It is time for us to reunite.\"", "\"Everything it passed turned to ruin.\"", "\"Destruction was but an instinct.\"", "\"I am, and thus you are.\"", "\"You are, and thus I am.\""])
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1458183932]
+material = ExtResource("3_ecudl")
+texture = ExtResource("4_vmv4e")
+
+[node name="Sprite2D2" type="Sprite2D" parent="Sprite2D" unique_id=1117997308]
+z_index = 2
+material = ExtResource("3_ecudl")
+texture = ExtResource("5_tor6r")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1551581519]
+shape = SubResource("CircleShape2D_hv2lo")

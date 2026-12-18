@@ -1,3 +1,5 @@
+class_name ExplodingDestructible
+
 extends BaseDestructible
 
 @export var bullet : PackedScene

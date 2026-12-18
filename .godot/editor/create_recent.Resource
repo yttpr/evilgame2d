@@ -1,9 +1,9 @@
+EnemySpawnList
 EnemyData
 ItemPoolData
 ItemData
 ShopPoolData
 Shader
-EnemySpawnList
 CharacterData
 GibData
 WeaponData

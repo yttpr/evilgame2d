@@ -1,0 +1,198 @@
+[gd_scene format=3 uid="uid://4uaswqjhppv"]
+
+[ext_resource type="Script" uid="uid://r4tnof8jady5" path="res://scripts/player/base_body.gd" id="1_0fmat"]
+[ext_resource type="Resource" uid="uid://clvc5oo003di8" path="res://assets/enemies/gibs/flower_gibs.tres" id="2_8ohsw"]
+[ext_resource type="AudioStream" uid="uid://g4l4258oojx4" path="res://audio/noise/enemies/plastic_hit.wav" id="3_22pca"]
+[ext_resource type="Texture2D" uid="uid://c1si5bio7iv1k" path="res://sprites/enemies/EvilGame2D_flower_WIP.png" id="4_0fmat"]
+[ext_resource type="Script" uid="uid://c8vv5ekfq0ng4" path="res://scripts/player/player_animator.gd" id="5_w4qtd"]
+[ext_resource type="Script" uid="uid://dbrac607rkeer" path="res://scripts/game/basic_audio.gd" id="6_5vwwe"]
+[ext_resource type="AudioStream" uid="uid://vc430uo7v28u" path="res://audio/noise/player/soft_footstep.wav" id="6_8ohsw"]
+[ext_resource type="Script" uid="uid://uvpai4td262g" path="res://scripts/player/character_hitbox.gd" id="7_cyhl1"]
+[ext_resource type="Script" uid="uid://ddvt1wi3021wc" path="res://scripts/player/marker_animator.gd" id="8_q7aim"]
+[ext_resource type="Material" uid="uid://deaiqobly2dbe" path="res://sprites/objects/shader/unshaded_material.tres" id="9_sndcq"]
+[ext_resource type="Texture2D" uid="uid://c1uf1nupvtyjy" path="res://sprites/ui/marker.png" id="10_8pum1"]
+[ext_resource type="Script" uid="uid://e5jajlehler3" path="res://scripts/enemy/screen_monitoring_pathfinding.gd" id="11_4thq8"]
+[ext_resource type="Script" uid="uid://dap3uvgj16hat" path="res://scripts/enemy/enemy_weapon.gd" id="12_3r2iy"]
+[ext_resource type="PackedScene" uid="uid://symb7c8t0s88" path="res://assets/projectile/Flower_Projectile.tscn" id="14_8ohsw"]
+[ext_resource type="PackedScene" uid="uid://cslq5nolrttiq" path="res://assets/ui/enemy_hitbox.tscn" id="14_rv6dh"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_hv2lo"]
+radius = 28.0
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_nubg3"]
+size = Vector2(68, 79)
+
+[sub_resource type="Gradient" id="Gradient_gxmte"]
+offsets = PackedFloat32Array(0, 0.8918269, 1)
+colors = PackedColorArray(1, 1, 1, 1, 1, 1, 1, 0.03137255, 1, 1, 1, 0)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_8ohsw"]
+gradient = SubResource("Gradient_gxmte")
+fill = 1
+fill_from = Vector2(0.5086806, 0.5190972)
+fill_to = Vector2(0.8350694, 0.8315972)
+
+[sub_resource type="Gradient" id="Gradient_d0a76"]
+offsets = PackedFloat32Array(0, 0.8918269, 1)
+colors = PackedColorArray(1, 1, 1, 1, 1, 1, 1, 0.03137255, 1, 1, 1, 0)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_22pca"]
+gradient = SubResource("Gradient_d0a76")
+fill = 1
+fill_from = Vector2(0.5086806, 0.5190972)
+fill_to = Vector2(0.8350694, 0.8315972)
+
+[node name="Flower" type="CharacterBody2D" unique_id=1327791293 node_paths=PackedStringArray("sprites", "marker")]
+collision_layer = 33312
+collision_mask = 8
+script = ExtResource("1_0fmat")
+ID = "Flower"
+Identify = Array[String](["Glowing Flower", "\"Won't it be beautiful?\""])
+sprites = NodePath("image")
+HP = 15
+healthtype = "Cos"
+points = 2
+gibs = ExtResource("2_8ohsw")
+hit_sound = ExtResource("3_22pca")
+hit_mod = 5.0
+marker = NodePath("marker_holder/marker")
+mov_spd = 275
+
+[node name="image" type="Sprite2D" parent="." unique_id=974865009 node_paths=PackedStringArray("body", "hitbox", "audio")]
+light_mask = 10
+texture = ExtResource("4_0fmat")
+offset = Vector2(0, -50)
+hframes = 6
+script = ExtResource("5_w4qtd")
+body = NodePath("..")
+hitbox = NodePath("../hitbox")
+walk_time = 0.1
+footstep = ExtResource("6_8ohsw")
+audio = NodePath("AudioStreamPlayer2D")
+step_change = 1.2
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="image" unique_id=1110922268]
+script = ExtResource("6_5vwwe")
+
+[node name="floor_size" type="CollisionShape2D" parent="." unique_id=43118541]
+shape = SubResource("CircleShape2D_hv2lo")
+
+[node name="hitbox" type="Area2D" parent="." unique_id=340127500 node_paths=PackedStringArray("body")]
+collision_layer = 32800
+collision_mask = 4
+script = ExtResource("7_cyhl1")
+body = NodePath("..")
+hitbox_type = "Single"
+sources = Array[String](["Hitscan"])
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="hitbox" unique_id=72484899]
+position = Vector2(-2, -8.5)
+shape = SubResource("RectangleShape2D_nubg3")
+
+[node name="marker_holder" type="Node2D" parent="." unique_id=88777579 node_paths=PackedStringArray("marker")]
+position = Vector2(0, -112)
+script = ExtResource("8_q7aim")
+marker = NodePath("marker")
+max = 6.0
+time = 4.0
+
+[node name="marker" type="Sprite2D" parent="marker_holder" unique_id=1398509414]
+self_modulate = Color(1, 0, 1, 1)
+z_index = 5
+material = ExtResource("9_sndcq")
+texture = ExtResource("10_8pum1")
+
+[node name="brain" type="Node2D" parent="." unique_id=1073078734 node_paths=PackedStringArray("Movable", "Weapon", "nav_agent")]
+script = ExtResource("11_4thq8")
+lock_on_range = 400.0
+screen_min_dist = 600.0
+vision_range = 1000.0
+max_range = 300.0
+can_target_delay = 0.2
+bored_time = 8.0
+wander_time = 4.0
+wander_chance = 0.4
+wander_speed = 125.0
+Movable = NodePath("..")
+Weapon = NodePath("../EnemyWeapon")
+nav_agent = NodePath("NavigationAgent2D")
+
+[node name="NavigationAgent2D" type="NavigationAgent2D" parent="brain" unique_id=54911781]
+navigation_layers = 4
+path_postprocessing = 1
+avoidance_enabled = true
+radius = 16.0
+neighbor_distance = 100.0
+max_neighbors = 3
+debug_path_custom_color = Color(1, 0, 1, 1)
+
+[node name="EnemyWeapon" type="Node2D" parent="." unique_id=1496392314 node_paths=PackedStringArray("weapon", "brain")]
+script = ExtResource("12_3r2iy")
+weapon = NodePath("pointer")
+bullet = ExtResource("14_8ohsw")
+source_name = "Enemy_Projectile"
+knockback = 300.0
+damage_type = "Cos"
+dmg_amt = 1
+max_clip = 3
+shot_delay = 0.5
+reload_time = 1.0
+brain = NodePath("../brain")
+max_aim_width = 1.0
+metadata/_custom_type_script = "uid://dap3uvgj16hat"
+
+[node name="pointer" type="Node2D" parent="EnemyWeapon" unique_id=2028482985]
+position = Vector2(0, -48)
+
+[node name="ImageHitbox" parent="." unique_id=1922032395 instance=ExtResource("14_rv6dh")]
+scale = Vector2(0.86, 0.86)
+
+[node name="light_holder" type="Node2D" parent="." unique_id=1531054027]
+scale = Vector2(0.5, 0.25)
+
+[node name="floor_light" type="PointLight2D" parent="light_holder" unique_id=1843701510]
+z_index = -1
+color = Color(0.18431373, 0.8392157, 0.79607844, 1)
+energy = 0.46
+shadow_enabled = true
+texture = SubResource("GradientTexture2D_8ohsw")
+texture_scale = 4.5
+
+[node name="wall_light" type="PointLight2D" parent="light_holder" unique_id=623166521]
+z_index = -1
+color = Color(0.18431373, 0.8392157, 0.79607844, 1)
+energy = 0.46
+range_item_cull_mask = 4
+shadow_enabled = true
+shadow_item_cull_mask = 4
+texture = SubResource("GradientTexture2D_8ohsw")
+texture_scale = 4.5
+
+[node name="light_light" type="PointLight2D" parent="light_holder" unique_id=1266158459]
+z_index = -1
+position = Vector2(0, -192)
+energy = 0.46
+range_item_cull_mask = 2
+shadow_item_cull_mask = 4
+texture = SubResource("GradientTexture2D_8ohsw")
+texture_scale = 4.5
+
+[node name="chara_light" type="PointLight2D" parent="light_holder" unique_id=1390052213]
+z_index = -1
+color = Color(0.18431373, 0.8392157, 0.79607844, 1)
+energy = 0.46
+range_item_cull_mask = 8
+texture = SubResource("GradientTexture2D_8ohsw")
+texture_scale = 4.5
+
+[node name="light_light2" type="PointLight2D" parent="light_holder" unique_id=1214910530]
+z_index = -1
+position = Vector2(0, -184)
+scale = Vector2(1, 2)
+color = Color(0.67058825, 0.8392157, 0.827451, 1)
+range_item_cull_mask = 2
+shadow_item_cull_mask = 4
+texture = SubResource("GradientTexture2D_22pca")
+texture_scale = 4.5
+
+[connection signal="velocity_computed" from="brain/NavigationAgent2D" to="brain" method="_on_navigation_agent_2d_velocity_computed"]

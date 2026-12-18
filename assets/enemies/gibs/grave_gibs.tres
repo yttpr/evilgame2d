@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="GibData" format=3 uid="uid://baf3fwxoy1yt0"]
+
+[ext_resource type="Texture2D" uid="uid://djuq4cy5020gr" path="res://sprites/objects/gibs/grave_corner.png" id="1_iecpw"]
+[ext_resource type="Texture2D" uid="uid://baehoht2o2vw8" path="res://sprites/objects/gibs/grave_piece.png" id="2_cqf20"]
+[ext_resource type="Texture2D" uid="uid://ynbaaph36oit" path="res://sprites/objects/gibs/grave_cross.png" id="3_qo7w8"]
+[ext_resource type="Script" uid="uid://cg2xf6ds8o6hj" path="res://scripts/enemy/gib_data.gd" id="4_sx5tr"]
+
+[resource]
+script = ExtResource("4_sx5tr")
+coins = 1
+blood_amt = 2
+blood_color_1 = Color(0.56, 0, 0, 1)
+floor_blood_amt = 1
+images = Array[Texture2D]([ExtResource("1_iecpw"), ExtResource("2_cqf20"), ExtResource("3_qo7w8")])
+img_amts = Array[int]([3, 4, 1])
+weights = Array[float]([0.2, 0.2, 0.1])
+does_rotate = Array[bool]([true, true, true])
+metadata/_custom_type_script = "uid://cg2xf6ds8o6hj"

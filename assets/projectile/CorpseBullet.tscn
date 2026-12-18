@@ -1,0 +1,57 @@
+[gd_scene format=3 uid="uid://kgx3r853u26w"]
+
+[ext_resource type="Script" uid="uid://clao3q81tdtw7" path="res://scripts/weapons/homing_projectile.gd" id="1_etws2"]
+[ext_resource type="AudioStream" uid="uid://by0jeqlyb1dw5" path="res://audio/noise/weapon/magic_med.wav" id="2_85j3t"]
+[ext_resource type="Material" uid="uid://deaiqobly2dbe" path="res://sprites/objects/shader/unshaded_material.tres" id="3_aet0c"]
+[ext_resource type="Texture2D" uid="uid://cu68a1iu5ayl3" path="res://sprites/weapons/projectiles/skull_bullet.png" id="4_q110p"]
+[ext_resource type="Texture2D" uid="uid://dqwidfos6jy46" path="res://sprites/weapons/projectiles/outlines/skull_bullet_outline.png" id="5_85j3t"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_hv2lo"]
+radius = 1.0
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_4xa2y"]
+radius = 256.0
+
+[node name="ProjectileBullet" type="CharacterBody2D" unique_id=178175801 node_paths=PackedStringArray("detection", "img", "body")]
+collision_layer = 0
+collision_mask = 0
+script = ExtResource("1_etws2")
+detection = NodePath("Area2D")
+turn_spd = 1.0
+img_rotate_spd = 12.0
+img = NodePath("Sprite2D")
+body = NodePath(".")
+spd = 150.0
+radius = 16.0
+highlighted_tracer = true
+highlight_tracer_w = 12.0
+by_lifetime = true
+lifetime = 10.0
+tracer_time = 0.8
+shot_sound = ExtResource("2_85j3t")
+audio_mod = 10.0
+make_gibs = true
+death_quote = Array[String](["\"This is Corpse~Chan. Say Hi!\"", "\"Lovely lovely darling...\"", "\"Baby... Baby... Baby... Baby...\"", "\"1. H\"", "\"2. M\"", "\"3. N\"", "\"4. K\"", "\"5. ER\"", "\"Lovely, lovely, lovely...\"", "\"Sweetie, how was your day?\"", "\"I have to tell you something very important: I love you.\"", "\"I'll be home by dinner, okay?\"", "\"Have a nice day at school!\"", "\"Have a nice day at work!\"", "\"Come back home safely, okay?\"", "\"I'll be here for you.\""])
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1458183932]
+z_index = 2
+material = ExtResource("3_aet0c")
+texture = ExtResource("4_q110p")
+
+[node name="Sprite2D2" type="Sprite2D" parent="Sprite2D" unique_id=822061992]
+z_index = 2
+material = ExtResource("3_aet0c")
+texture = ExtResource("5_85j3t")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1551581519]
+shape = SubResource("CircleShape2D_hv2lo")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=449690862]
+collision_layer = 0
+collision_mask = 1024
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1952246366]
+shape = SubResource("CircleShape2D_4xa2y")
+
+[connection signal="body_entered" from="Area2D" to="." method="_body_entered"]
+[connection signal="body_exited" from="Area2D" to="." method="_body_exited"]

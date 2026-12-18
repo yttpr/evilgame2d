@@ -229,7 +229,7 @@ position = Vector2(-2749, 58)
 position = Vector2(-2727, -190)
 
 [node name="Tank8" parent="." unique_id=122215664 instance=ExtResource("24_qvcny")]
-position = Vector2(-2861, -195)
+position = Vector2(-2876, -167)
 
 [node name="Tank9" parent="." unique_id=481488076 instance=ExtResource("24_qvcny")]
 position = Vector2(-2859, -39)

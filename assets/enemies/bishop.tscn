@@ -1,0 +1,175 @@
+[gd_scene format=3 uid="uid://bh0x1j3s7jewc"]
+
+[ext_resource type="Script" uid="uid://bpt2plxuddolh" path="res://scripts/enemy/flip_stats_body.gd" id="1_cqad8"]
+[ext_resource type="Texture2D" uid="uid://bveug38iv13ue" path="res://sprites/enemies/EvilGame2D_yin_WIP.png" id="2_orjuu"]
+[ext_resource type="AudioStream" uid="uid://ds8ko1f6ndl3a" path="res://audio/noise/enemies/yin_walk.wav" id="3_onmv8"]
+[ext_resource type="Resource" uid="uid://degm8iufnlops" path="res://assets/enemies/gibs/yin_gibs.tres" id="4_xjcky"]
+[ext_resource type="Script" uid="uid://c8vv5ekfq0ng4" path="res://scripts/player/player_animator.gd" id="5_onmv8"]
+[ext_resource type="Texture2D" uid="uid://cilqns35qq8n2" path="res://sprites/enemies/EvilGame2D_yang_WIP.png" id="5_orjuu"]
+[ext_resource type="Resource" uid="uid://fwoxvlxq5p8s" path="res://assets/enemies/gibs/yang_gibs.tres" id="5_xjcky"]
+[ext_resource type="AudioStream" uid="uid://cmbvj1wtmev8j" path="res://audio/noise/enemies/bishop_hit.ogg" id="6_7p108"]
+[ext_resource type="Script" uid="uid://dbrac607rkeer" path="res://scripts/game/basic_audio.gd" id="6_xjcky"]
+[ext_resource type="Script" uid="uid://uvpai4td262g" path="res://scripts/player/character_hitbox.gd" id="7_7p108"]
+[ext_resource type="Script" uid="uid://ddvt1wi3021wc" path="res://scripts/player/marker_animator.gd" id="8_udcwe"]
+[ext_resource type="Material" uid="uid://deaiqobly2dbe" path="res://sprites/objects/shader/unshaded_material.tres" id="9_4msqu"]
+[ext_resource type="Texture2D" uid="uid://c1uf1nupvtyjy" path="res://sprites/ui/marker.png" id="10_ekee2"]
+[ext_resource type="Script" uid="uid://e5jajlehler3" path="res://scripts/enemy/screen_monitoring_pathfinding.gd" id="11_t5u3c"]
+[ext_resource type="Script" uid="uid://dap3uvgj16hat" path="res://scripts/enemy/enemy_weapon.gd" id="12_ulduc"]
+[ext_resource type="PackedScene" uid="uid://cslq5nolrttiq" path="res://assets/ui/enemy_hitbox.tscn" id="14_0abc2"]
+[ext_resource type="Script" uid="uid://cd4ikkrnvwwag" path="res://scripts/enemy/auto_enemy_weapon.gd" id="14_x3uqb"]
+[ext_resource type="PackedScene" uid="uid://bcht5gnsp4kkt" path="res://assets/projectile/YinBomb.tscn" id="16_xjcky"]
+[ext_resource type="PackedScene" uid="uid://daco538lo0tnc" path="res://assets/projectile/YangAuto.tscn" id="18_xjcky"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_hv2lo"]
+radius = 24.0
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_nubg3"]
+size = Vector2(61, 114.5)
+
+[node name="Bishop" type="CharacterBody2D" unique_id=1327791293 node_paths=PackedStringArray("animator", "advanced_brain", "brain", "alt_weapon", "sprites", "marker")]
+collision_layer = 33312
+collision_mask = 8
+script = ExtResource("1_cqad8")
+cooldown_time = 0.4
+animator = NodePath("image")
+advanced_brain = NodePath("brain")
+brain = NodePath("brain")
+alt_id = "Yin"
+alt_identify = Array[String](["Yin", "\"...However, the world is more than simply warmth and light.\"", "Turns into Yang on being damaged."])
+alt_health = "Cos"
+alt_images = ExtResource("2_orjuu")
+alt_footstep = ExtResource("3_onmv8")
+alt_gibs = ExtResource("4_xjcky")
+alt_weapon = NodePath("EnemyWeapon")
+alt_screen = 50.0
+alt_vision = 600.0
+alt_min_vis = 50.0
+alt_max_vis = 115.0
+ID = "Yang"
+Identify = Array[String](["Yang", "\"Now you become the sky, while I become the land.\"", "Turns into Yin on being damaged."])
+sprites = NodePath("image")
+HP = 20
+healthtype = "Sin"
+points = 3
+gibs = ExtResource("5_xjcky")
+hit_sound = ExtResource("6_7p108")
+hit_mod = 9.0
+hit_pitch = 2.0
+marker = NodePath("marker_holder/marker")
+mov_spd = 300
+darkening_range = 300.0
+
+[node name="image" type="Sprite2D" parent="." unique_id=974865009 node_paths=PackedStringArray("body", "hitbox", "audio")]
+light_mask = 8
+position = Vector2(0, -12)
+texture = ExtResource("5_orjuu")
+offset = Vector2(0, -50)
+hframes = 6
+script = ExtResource("5_onmv8")
+body = NodePath("..")
+hitbox = NodePath("../hitbox")
+walk_time = 0.245
+audio_mod = 10.0
+audio = NodePath("AudioStreamPlayer2D")
+step_change = 1.0
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="image" unique_id=1110922268]
+script = ExtResource("6_xjcky")
+
+[node name="floor_size" type="CollisionShape2D" parent="." unique_id=43118541]
+shape = SubResource("CircleShape2D_hv2lo")
+
+[node name="hitbox" type="Area2D" parent="." unique_id=340127500 node_paths=PackedStringArray("body")]
+collision_layer = 32800
+collision_mask = 4
+script = ExtResource("7_7p108")
+body = NodePath("..")
+hitbox_type = "Single"
+sources = Array[String](["Hitscan"])
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="hitbox" unique_id=72484899]
+position = Vector2(-1, -17.75)
+shape = SubResource("RectangleShape2D_nubg3")
+
+[node name="marker_holder" type="Node2D" parent="." unique_id=88777579 node_paths=PackedStringArray("marker")]
+position = Vector2(0, -153)
+script = ExtResource("8_udcwe")
+marker = NodePath("marker")
+max = 6.0
+time = 4.0
+
+[node name="marker" type="Sprite2D" parent="marker_holder" unique_id=1398509414]
+self_modulate = Color(1, 0, 0, 1)
+z_index = 5
+material = ExtResource("9_4msqu")
+texture = ExtResource("10_ekee2")
+
+[node name="brain" type="Node2D" parent="." unique_id=1073078734 node_paths=PackedStringArray("Movable", "Weapon", "nav_agent")]
+script = ExtResource("11_t5u3c")
+screen_min_dist = 1200.0
+vision_range = 700.0
+limit_range = 350.0
+max_range = 850.0
+can_target_delay = 0.2
+bored_time = 5.0
+wander_chance = 0.4
+wander_speed = 200.0
+Movable = NodePath("..")
+Weapon = NodePath("../AutoWeapon")
+nav_agent = NodePath("NavigationAgent2D")
+
+[node name="NavigationAgent2D" type="NavigationAgent2D" parent="brain" unique_id=54911781]
+navigation_layers = 4
+path_postprocessing = 1
+avoidance_enabled = true
+radius = 16.0
+neighbor_distance = 100.0
+max_neighbors = 3
+debug_path_custom_color = Color(1, 0, 1, 1)
+
+[node name="EnemyWeapon" type="Node2D" parent="." unique_id=1496392314 node_paths=PackedStringArray("weapon", "brain")]
+script = ExtResource("12_ulduc")
+weapon = NodePath("pointer")
+bullet = ExtResource("16_xjcky")
+source_name = "Enemy_Projectile"
+knockback = 500.0
+damage_type = "Cos"
+dmg_amt = 1
+max_clip = 1
+reload_time = 5.0
+move_during_reload = true
+brain = NodePath("../brain")
+max_aim_width = 1.0
+metadata/_custom_type_script = "uid://dap3uvgj16hat"
+
+[node name="pointer" type="Node2D" parent="EnemyWeapon" unique_id=2028482985]
+position = Vector2(0, -64)
+
+[node name="AutoWeapon" type="Node2D" parent="." unique_id=1918109541 node_paths=PackedStringArray("weapon", "brain")]
+script = ExtResource("14_x3uqb")
+timer = 2.5
+ignore_brain_moving = true
+weapon = NodePath("pointer")
+bullet = ExtResource("18_xjcky")
+source_name = "Enemy_Projectile"
+knockback = 350.0
+damage_type = "Sin"
+dmg_amt = 1
+charge_time = 1.2
+max_clip = 6
+shot_delay = 0.08
+reload_time = 2.0
+brain = NodePath("../brain")
+break_aim_if_lost = true
+visible_aim = true
+stop_looking_after_charge = true
+max_aim_width = 1.0
+metadata/_custom_type_script = "uid://dap3uvgj16hat"
+
+[node name="pointer" type="Node2D" parent="AutoWeapon" unique_id=996795533]
+position = Vector2(0, -64)
+
+[node name="ImageHitbox" parent="." unique_id=1922032395 instance=ExtResource("14_0abc2")]
+scale = Vector2(0.75, 0.75)
+
+[connection signal="velocity_computed" from="brain/NavigationAgent2D" to="brain" method="_on_navigation_agent_2d_velocity_computed"]

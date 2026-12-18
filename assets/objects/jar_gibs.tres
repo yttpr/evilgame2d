@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="GibData" format=3 uid="uid://xgjkqsaef783"]
+
+[ext_resource type="Texture2D" uid="uid://bi1h28qacx4rb" path="res://sprites/objects/gibs/metal_shard.png" id="1_1p7g4"]
+[ext_resource type="Texture2D" uid="uid://d3mhk1ce1po23" path="res://sprites/objects/gibs/metal_shrapnel_1.png" id="2_cx0jd"]
+[ext_resource type="Texture2D" uid="uid://7gdk4mmqhvno" path="res://sprites/objects/gibs/glass_shard_rect.png" id="3_7qh0s"]
+[ext_resource type="Script" uid="uid://cg2xf6ds8o6hj" path="res://scripts/enemy/gib_data.gd" id="3_lnen0"]
+[ext_resource type="Texture2D" uid="uid://nxk6lg61jjsq" path="res://sprites/objects/gibs/glass_shard_triangle.png" id="4_k5yl0"]
+
+[resource]
+script = ExtResource("3_lnen0")
+coins = 3
+has_many_coins = true
+blood_amt = 3
+blood_color_1 = Color(0.83, 1, 1, 1)
+blood_color_2 = Color(0.7019608, 0.9843137, 1, 0.09019608)
+floor_blood_amt = 2
+images = Array[Texture2D]([ExtResource("1_1p7g4"), ExtResource("2_cx0jd"), ExtResource("3_7qh0s"), ExtResource("4_k5yl0")])
+img_amts = Array[int]([5, 2, 3, 3])
+weights = Array[float]([0.2, 0.3, 0.2, 0.2])
+does_rotate = Array[bool]([true, true, true, true])
+metadata/_custom_type_script = "uid://cg2xf6ds8o6hj"

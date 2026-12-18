@@ -1,0 +1,8 @@
+[gd_resource type="CanvasTexture" format=3 uid="uid://bpyr6ahbmuf58"]
+
+[ext_resource type="Texture2D" uid="uid://dxqqdxq2s0xst" path="res://sprites/enemies/EvilGame2D_corpsechan_WIP.png" id="1_12605"]
+[ext_resource type="Texture2D" uid="uid://dmgde1bbw5fry" path="res://sprites/enemies/EvilGame2D_corpsechan_normals.png" id="2_eds0q"]
+
+[resource]
+diffuse_texture = ExtResource("1_12605")
+normal_texture = ExtResource("2_eds0q")

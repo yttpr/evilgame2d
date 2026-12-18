@@ -13,6 +13,7 @@ extends Sprite2D
 @export var step_change : float
 
 @export var always_animate : bool = false
+@export var dont_flip : bool = false
 
 func _ready() -> void:
 	down = true
@@ -100,3 +101,6 @@ func _process(delta: float) -> void:
 			elif walk == 0 and reg != 4:
 				self.frame = 4
 				reg = 4
+	
+	if dont_flip:
+		self.flip_h = false

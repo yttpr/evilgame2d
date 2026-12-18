@@ -1,6 +1,5 @@
 [gd_resource type="TileSet" format=3 uid="uid://bell5ov7q3nwo"]
 
-[ext_resource type="Texture2D" uid="uid://b4rs15qhnlb1a" path="res://sprites/map/trees/tree_walls.png" id="1_6wby3"]
 [ext_resource type="Texture2D" uid="uid://b7hlig1rcutvu" path="res://sprites/map/trees/tree_normalize.tres" id="2_d05nt"]
 
 [sub_resource type="OccluderPolygon2D" id="OccluderPolygon2D_8vmkg"]
@@ -22,7 +21,7 @@ polygon = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
 polygon = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_7qwur"]
-texture = ExtResource("1_6wby3")
+texture = ExtResource("2_d05nt")
 texture_region_size = Vector2i(64, 64)
 0:0/0 = 0
 0:0/0/y_sort_origin = 160

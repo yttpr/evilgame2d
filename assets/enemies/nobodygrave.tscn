@@ -1,0 +1,63 @@
+[gd_scene format=3 uid="uid://den7pxhiscopw"]
+
+[ext_resource type="Script" uid="uid://tvytudhucjjk" path="res://scripts/objects/spawn_decay_destructible.gd" id="1_d65ls"]
+[ext_resource type="PackedScene" uid="uid://cuwmp0vyhpgua" path="res://assets/enemies/tank.tscn" id="2_sfgip"]
+[ext_resource type="Resource" uid="uid://baf3fwxoy1yt0" path="res://assets/enemies/gibs/grave_gibs.tres" id="3_sfgip"]
+[ext_resource type="PackedScene" uid="uid://bkubwbjyo8t" path="res://assets/ui/identifier_hitbox.tscn" id="4_hqws6"]
+[ext_resource type="Texture2D" uid="uid://vvt88awutvi2" path="res://sprites/objects/NobodyGrave.png" id="4_sfgip"]
+[ext_resource type="Material" uid="uid://deaiqobly2dbe" path="res://sprites/objects/shader/unshaded_material.tres" id="6_75r1e"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_hv2lo"]
+size = Vector2(64, 64)
+
+[sub_resource type="NavigationPolygon" id="NavigationPolygon_hv2lo"]
+vertices = PackedVector2Array(32, 32, -32, 32, -32, -32, 32, -32)
+polygons = Array[PackedInt32Array]([PackedInt32Array(0, 1, 2, 3)])
+outlines = Array[PackedVector2Array]([PackedVector2Array(42, -42, 42, 42, -42, 42, -42, -42)])
+
+[node name="Grave" type="StaticBody2D" unique_id=653630647 node_paths=PackedStringArray("talker", "image")]
+collision_layer = 33032
+collision_mask = 0
+script = ExtResource("1_d65ls")
+enemydata = ExtResource("2_sfgip")
+on_self = false
+spawn_amt = 1
+show_dialogue_on_spawn = true
+talker = NodePath("dialogue")
+dialogue = "A horrible presence arrives..."
+talk_time = 3.0
+Identify = Array[String](["Nobody's Grave", "\"Is anyone even to blame?\"", "You feel a horrible presence nearby."])
+HP = 7
+image = NodePath("Sprite2D")
+gibs = ExtResource("3_sfgip")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1337640463]
+shape = SubResource("RectangleShape2D_hv2lo")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1562283018]
+position = Vector2(0, -11)
+texture = ExtResource("4_sfgip")
+
+[node name="NavigationRegion2D" type="NavigationRegion2D" parent="." unique_id=1958771761]
+navigation_polygon = SubResource("NavigationPolygon_hv2lo")
+navigation_layers = 6
+
+[node name="identifier_hitbox" parent="." unique_id=1065231699 node_paths=PackedStringArray("destruct") instance=ExtResource("4_hqws6")]
+position = Vector2(2, -54)
+scale = Vector2(1, 1.2400006)
+destruct = NodePath("..")
+
+[node name="dialogue" type="Label" parent="." unique_id=1633214526]
+z_index = 6
+material = ExtResource("6_75r1e")
+offset_left = -423.0
+offset_top = -142.0
+offset_right = 137.66669
+offset_bottom = -119.0
+scale = Vector2(1.5, 1.5)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.44313726)
+theme_override_constants/outline_size = 2
+theme_override_font_sizes/font_size = 12
+text = "A horrible presence arrives..."
+horizontal_alignment = 1
+vertical_alignment = 1
