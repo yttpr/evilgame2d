@@ -121,7 +121,8 @@ func _at_target() -> bool:
 
 func _physics_process(delta: float) -> void:
 	if Movable.is_dead:
-		Weapon.is_agro = false
+		if Weapon:
+			Weapon.is_agro = false
 		Movable.velocity = Vector2.ZERO
 		return
 	
