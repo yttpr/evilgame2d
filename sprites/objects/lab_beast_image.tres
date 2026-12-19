@@ -1,0 +1,8 @@
+[gd_resource type="CanvasTexture" format=3 uid="uid://da7amhlx6ust"]
+
+[ext_resource type="Texture2D" uid="uid://cgtle5c4gahx5" path="res://sprites/objects/lab_beast.png" id="1_ef1tq"]
+[ext_resource type="Texture2D" uid="uid://bibskc43xkpus" path="res://sprites/objects/lab_beast_normals.png" id="2_qopma"]
+
+[resource]
+diffuse_texture = ExtResource("1_ef1tq")
+normal_texture = ExtResource("2_qopma")

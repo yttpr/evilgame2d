@@ -158,3 +158,9 @@ res://scripts/game/moving_canvas_modulate.gd
 res://assets/levels/level1/level2/level3/sewer/passages/shiproom/drownedroom/sewerbossroom/gooby/gooby_branches/gooby_north/gooby_n_sub_room.tscn
 res://assets/items/martyr.tres
 res://assets/levels/level1/level2/level3/sewer/passages/shiproom/drownedroom/sewerbossroom/gooby/gooby_branches/gooby_north/gooby_prison/gooby_prison.tscn
+res://assets/levels/level1/untitled/iloveyou/smileworld/smileworld2/smileworld3/bigroom/bigsmileworld.tscn
+res://assets/levels/level1/untitled/iloveyou/smileworld/smileworld2/smileworld3/bigroom/lab_shop.tscn
+res://sprites/objects/lab_beast_image.tres
+res://scripts/objects/lab_beast_destructible.gd
+res://assets/objects/H-H_chimera.tscn
+res://assets/ui/menu.tscn
