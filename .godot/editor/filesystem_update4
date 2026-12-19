@@ -155,3 +155,6 @@ res://assets/objects/joy_talk.tscn
 res://assets/levels/level1/level2/level3/sewer/passages/shiproom/drownedroom/sewerbossroom/gooby/gooby_branches/gooby_north/gooby_north.tscn
 res://assets/levels/level1/dark_corridor/forest/forest_main/forest_mini_hell.tscn
 res://scripts/game/moving_canvas_modulate.gd
+res://assets/levels/level1/level2/level3/sewer/passages/shiproom/drownedroom/sewerbossroom/gooby/gooby_branches/gooby_north/gooby_n_sub_room.tscn
+res://assets/items/martyr.tres
+res://assets/levels/level1/level2/level3/sewer/passages/shiproom/drownedroom/sewerbossroom/gooby/gooby_branches/gooby_north/gooby_prison/gooby_prison.tscn

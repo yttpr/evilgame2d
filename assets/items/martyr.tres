@@ -6,10 +6,10 @@
 [resource]
 script = ExtResource("2_er388")
 id = "Martyr"
-identify = Array[String](["Martyr", "", "Immune to all damage for 1 second after being damaged."])
+identify = Array[String](["Martyr", "", "Immune to all damage for 7 seconds after being damaged."])
 image = ExtResource("1_2gatm")
 addition_mod = Dictionary[String, float]({
-"GlobalIFrames": 1.0
+"GlobalIFrames": 7.0
 })
 description = "Become invincible for a second after taking damage."
 metadata/_custom_type_script = "uid://dpfdpn0uv0xmi"
