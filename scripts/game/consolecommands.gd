@@ -13,6 +13,15 @@ func _on_text_submitted(command : String) -> void:
 	var args : PackedStringArray = use.split(" ")
 	#print(command)
 	
+	if args.size() < 1:
+		print("ummm invalid command epic fail")
+		return
+	if args[0] == "kill":
+		var amt = Manager._get_world().Enemies.size()
+		for i in amt:
+			Manager._get_world().Enemies[amt - (1 + i)]._die()
+		return
+	
 	if args.size() < 2:
 		print("ummm invalid command epic fail")
 		return
@@ -47,6 +56,7 @@ func _on_text_submitted(command : String) -> void:
 		Manager.current_hp = ceili(Manager.Player.items._check_items("MaxHP", Manager.current_chara.HP, Manager.current_chara, Manager.Player))
 		Manager.Player.HP = ceili(Manager.Player.items._check_items("MaxHP", Manager.current_chara.HP, Manager.current_chara, Manager.Player))
 		Manager.Player.ui.Health._set_current_health(Manager.current_hp)
+
 
 
 func _in_focus() -> void:

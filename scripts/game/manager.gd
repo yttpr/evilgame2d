@@ -20,6 +20,8 @@ var achievements : AchievementHandler
 var origin_scene : String = "res://assets/levels/spawn.tscn"
 var spawn_loc : int
 
+var current_scene : String = ""
+
 var current_hp : int
 var current_gun_index : int = -1
 var current_chara : CharacterData

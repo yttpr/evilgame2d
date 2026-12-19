@@ -1,0 +1,40 @@
+[gd_scene format=3 uid="uid://bcaaohqrdnb6b"]
+
+[ext_resource type="Script" uid="uid://bowc26pxa260k" path="res://scripts/weapons/pointed_projectile.gd" id="1_8o33y"]
+[ext_resource type="Material" uid="uid://deaiqobly2dbe" path="res://sprites/objects/shader/unshaded_material.tres" id="2_krfwr"]
+[ext_resource type="Texture2D" uid="uid://b6bpcqxmwgp40" path="res://sprites/weapons/projectiles/harpoon_bullet.png" id="3_8o33y"]
+[ext_resource type="Texture2D" uid="uid://bl5hhsfeukla0" path="res://sprites/weapons/projectiles/outlines/harpoon_bullet_bullet.png" id="4_krfwr"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_hv2lo"]
+radius = 1.0
+
+[node name="ProjectileBullet" type="CharacterBody2D" unique_id=178175801 node_paths=PackedStringArray("img", "body")]
+collision_layer = 0
+collision_mask = 8
+script = ExtResource("1_8o33y")
+img = NodePath("Sprite2D")
+body = NodePath(".")
+spd = 110.0
+radius = 8.0
+by_lifetime = true
+lifetime = 8.0
+tracer_width = 12.0
+audio_mod = 2.0
+pitch_mod = 1.3
+make_gibs = true
+death_quote = Array[String](["\"He was not surprised, for without knowing it, he had been expecting it.\"", "\"...The dead who came from the Valley...\"", "\"I'd go to war because of those ballots.\"", "\"...was a way for the company to finance its fruit ships.\"", "\"...was put in jail because he revealed that the scrip system was a way...\"", "\"The waves of lucidity that were so scarce during the rains became more frequent during August...\"", "\"The spirit of her invincible heart guided her through the shadows.\"", "\"...as if he had come out of her womb, not knowing herself that she was his great-grandmother.\"", "\"...dirty sea where almost a century before his illusions had met defeat.\"", "\"Arsenic...\"", "\"The locked room, about which the spiritual life of the house revolved in former times...\"", "\"was known from that time on as the 'chamberpot room.'\"", "\"Every time they passed the run-down house she would tell her about an unpleasant incident...\"", "\"'One day you will be a queen.' She believed it...\"", "\"'Get your things together,' he told her. 'You have to take a long trip.'\"", "\"He lived through a dose of strychnine in his coffee that was enough to kill a horse.\"", "\"He survived fourteen attempts on his life, seventy-three ambushes, and a firing squad.\""])
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1458183932]
+material = ExtResource("2_krfwr")
+scale = Vector2(0.8, 0.8)
+texture = ExtResource("3_8o33y")
+
+[node name="Sprite2D2" type="Sprite2D" parent="Sprite2D" unique_id=1863554642]
+z_index = 2
+material = ExtResource("2_krfwr")
+scale = Vector2(0.99999994, 0.99999994)
+texture = ExtResource("4_krfwr")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1551581519]
+z_index = 2
+shape = SubResource("CircleShape2D_hv2lo")

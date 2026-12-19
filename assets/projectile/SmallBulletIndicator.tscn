@@ -1,0 +1,42 @@
+[gd_scene format=3 uid="uid://dq2jy0g478riq"]
+
+[ext_resource type="Script" uid="uid://cfqi0oul21vbm" path="res://scripts/weapons/moving_projectile.gd" id="1_g1c0l"]
+[ext_resource type="Material" uid="uid://deaiqobly2dbe" path="res://sprites/objects/shader/unshaded_material.tres" id="2_5ou2f"]
+[ext_resource type="Texture2D" uid="uid://cmus8eiud5cec" path="res://sprites/weapons/projectiles/star_bullet.png" id="3_vw46q"]
+[ext_resource type="Texture2D" uid="uid://b6lsrccgvi3tw" path="res://sprites/weapons/projectiles/outlines/star_bullet_outline.png" id="4_2ttyv"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_hv2lo"]
+radius = 1.0
+
+[node name="ProjectileBullet" type="CharacterBody2D" unique_id=178175801 node_paths=PackedStringArray("img", "body")]
+collision_layer = 0
+collision_mask = 8
+script = ExtResource("1_g1c0l")
+img = NodePath("Sprite2D")
+body = NodePath(".")
+spd = 288.0
+radius = 8.0
+rot_spd = 16.0
+by_lifetime = true
+lifetime = 5.0
+tracer_width = 5.0
+tracer_time = 0.1
+audio_mod = 2.0
+pitch_mod = 1.3
+make_gibs = true
+death_quote = Array[String](["\"AHAHAHAHAHA\"", "\"STIMULATION! YES! YES!\"", "\"I AM FEELING!!!\"", "\"I FEEL WONDERFUL!\"", "\"I FEEL PAIN!\"", "\"MORE! MORE! MORE!\"", "\"I NEED THIS.\"", "\"HIT ME! HIT ME AGAIN!\"", "\"NEED NEED NEED!!!\"", "\"SENSORY STIMULATION!\"", "\"ENGAGEMENT!\"", "\"I LOVE ENGAGING!\"", "\"LET ME FEEL!\""])
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1458183932]
+material = ExtResource("2_5ou2f")
+scale = Vector2(0.8, 0.8)
+texture = ExtResource("3_vw46q")
+
+[node name="Sprite2D2" type="Sprite2D" parent="Sprite2D" unique_id=1863554642]
+z_index = 2
+material = ExtResource("2_5ou2f")
+scale = Vector2(0.99999994, 0.99999994)
+texture = ExtResource("4_2ttyv")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1551581519]
+z_index = 2
+shape = SubResource("CircleShape2D_hv2lo")

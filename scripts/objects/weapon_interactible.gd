@@ -6,7 +6,17 @@ extends BaseInteractible
 @export var image : Sprite2D
 @export var max_hotbar_size : int
 
+@export var auto_data : bool = false
+var obj_id : String
+
 func _ready() -> void:
+	if weapon and weapon.id == "Screwdriver":
+		auto_data = true
+		obj_id = Manager.current_scene + self.name
+		var data = Manager._get_run_arg(obj_id, "")
+		if data and data != "":
+			weapon = ResourceLoader.load("res://assets/weapons/" + data + ".tres")
+	
 	image.texture = weapon.weapon_img
 	Identify = Array(weapon.identify)
 	_set_identify_axis()
@@ -30,6 +40,8 @@ func _run() -> void:
 		var current = Manager.Player.weapon_handler.weapons[Manager.Player.weapon_handler.gun_index]
 		Manager.Player.weapon_handler._swap_weapon(weapon, Manager.Player.weapon_handler.gun_index)
 		weapon = current
+		if auto_data:
+			Manager._set_run_arg(obj_id, weapon.id.to_lower())
 		image.texture = weapon.weapon_img
 		Identify = Array(weapon.identify)
 		_set_identify_axis()

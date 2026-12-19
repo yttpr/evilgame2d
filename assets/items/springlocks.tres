@@ -7,7 +7,7 @@
 [resource]
 script = ExtResource("3_08epp")
 id = "Springlocks"
-identify = Array[String](["Springlocks", "Active item, Right Click to use.", "Immediately reloads all weapons, has a cooldown."])
+identify = Array[String](["Springlocks", "Active item, Right Click to use.", "Immediately reloads the held weapon, has a cooldown."])
 image = ExtResource("1_104hc")
 active = true
 logic = ExtResource("2_uxlyf")

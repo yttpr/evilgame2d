@@ -13,6 +13,7 @@
 [ext_resource type="Texture2D" uid="uid://c1uf1nupvtyjy" path="res://sprites/ui/marker.png" id="11_y2rva"]
 [ext_resource type="Script" uid="uid://buhvd0hxsl86j" path="res://scripts/enemy/jumpscareguy_pathfinding.gd" id="12_yvv55"]
 [ext_resource type="Script" uid="uid://dap3uvgj16hat" path="res://scripts/enemy/enemy_weapon.gd" id="13_mk04u"]
+[ext_resource type="PackedScene" uid="uid://bcaaohqrdnb6b" path="res://assets/projectile/SmallBulletReckoner.tscn" id="13_rvvev"]
 [ext_resource type="PackedScene" uid="uid://dr1q2i8ihcgjr" path="res://assets/projectile/OtherTriangleBullet.tscn" id="14_ht7ml"]
 [ext_resource type="PackedScene" uid="uid://cslq5nolrttiq" path="res://assets/ui/enemy_hitbox.tscn" id="15_63bpk"]
 
@@ -27,7 +28,7 @@ collision_layer = 33312
 collision_mask = 8
 script = ExtResource("1_ht7ml")
 ID = "Reckoner"
-Identify = Array[String](["RECKONER", "\"Reborn again.\"", "If looked at for too long, will rematerialize elsewhere."])
+Identify = Array[String](["RECKONER", "\"Reborn again.\"", "If looked at for too long, will rematerialize elsewhere in a burst."])
 sprites = NodePath("image")
 HP = 12
 healthtype = "Cos"
@@ -85,13 +86,21 @@ z_index = 5
 material = ExtResource("10_d8bkf")
 texture = ExtResource("11_y2rva")
 
-[node name="brain" type="Node2D" parent="." unique_id=1073078734 node_paths=PackedStringArray("sprite", "Movable", "Weapon", "nav_agent")]
+[node name="brain" type="Node2D" parent="." unique_id=1073078734 node_paths=PackedStringArray("sprite", "shoot_from", "Movable", "Weapon", "nav_agent")]
 script = ExtResource("12_yvv55")
 look_degrees = 10.0
 near_multiplier = 4.5
 scare_time = 1.5
 sprite = NodePath("../image")
 teleport_length = 1000.0
+explode_on_teleport = true
+bullet = ExtResource("13_rvvev")
+source_name = "Enemy_Explosion_Projectile_0"
+shoot_from = NodePath("../EnemyWeapon/pointer")
+amount = 6
+dmg_amt = 1
+damage_type = "Cos"
+knockback = 300.0
 vision_range = 550.0
 limit_range = 300.0
 max_range = 450.0

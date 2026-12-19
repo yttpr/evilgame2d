@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="GibData" format=3 uid="uid://ck74nlvycdn4b"]
+
+[ext_resource type="Texture2D" uid="uid://c8sutwi10m5qi" path="res://sprites/enemies/gibs/atom_cl.png" id="1_0lgxk"]
+[ext_resource type="Texture2D" uid="uid://cwap62p7c1af2" path="res://sprites/enemies/gibs/atom_k.png" id="2_26m3h"]
+[ext_resource type="Script" uid="uid://cg2xf6ds8o6hj" path="res://scripts/enemy/gib_data.gd" id="2_h1qd0"]
+[ext_resource type="Texture2D" uid="uid://n6mg785t8njs" path="res://sprites/enemies/gibs/atom_na.png" id="3_6mktl"]
+[ext_resource type="Texture2D" uid="uid://dvw05oeu6p1yi" path="res://sprites/enemies/gibs/atom_p.png" id="4_yeext"]
+[ext_resource type="Texture2D" uid="uid://1a50ubykdvti" path="res://sprites/enemies/gibs/nerve_bit.png" id="5_wb8kc"]
+[ext_resource type="Texture2D" uid="uid://doms1w82urktx" path="res://sprites/enemies/gibs/cell_membrane.png" id="6_cjcxy"]
+
+[resource]
+script = ExtResource("2_h1qd0")
+coins = 2
+blood_amt = 3
+blood_color_1 = Color(0, 0.7791666, 0.85, 1)
+blood_color_2 = Color(0, 0.3019608, 0.34117648, 1)
+floor_blood_amt = 2
+images = Array[Texture2D]([ExtResource("1_0lgxk"), ExtResource("2_26m3h"), ExtResource("3_6mktl"), ExtResource("4_yeext"), ExtResource("5_wb8kc"), ExtResource("6_cjcxy")])
+img_amts = Array[int]([1, 1, 1, 1, 2, 3])
+weights = Array[float]([0.5, 0.5, 0.5, 0.5, 1.0, 1.0])
+does_rotate = Array[bool]([true, true, true, true, true, true])
+metadata/_custom_type_script = "uid://cg2xf6ds8o6hj"

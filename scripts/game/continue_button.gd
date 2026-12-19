@@ -10,6 +10,7 @@ func _botton_pressed() -> void:
 			if Manager.Player.dead_cooldown > 0:
 				return
 			Manager._unpause()
+			Manager.current_scene = Manager.origin_scene
 			get_tree().change_scene_to_file(Manager.origin_scene)
 			Manager._reset_points()
 			Manager._reset_run_data()

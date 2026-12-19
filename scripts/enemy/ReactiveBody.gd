@@ -14,9 +14,11 @@ func _on_hit(amt : int, type : String, source : String) -> void:
 	cooldown_tick = cooldown_time
 	
 	if source.contains("Player"):
-		brain.on_screen = false
-		brain._set_moving(true)
-		brain._set_follow(Manager.Player, !brain.always)
+		
+		if brain:
+			brain.on_screen = false
+			brain._set_moving(true)
+			brain._set_follow(Manager.Player, !brain.always)
 		#brain.follow_seen = Manager.Player.global_position
 		#brain.did_see = true
 		
