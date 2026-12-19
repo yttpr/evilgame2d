@@ -131,7 +131,7 @@ max_aim_width = 1.0
 metadata/_custom_type_script = "uid://dap3uvgj16hat"
 
 [node name="pointer" type="Node2D" parent="EnemyWeapon" unique_id=2028482985]
-position = Vector2(0, -96)
+position = Vector2(0, -41)
 
 [node name="BasicAudio" type="AudioStreamPlayer2D" parent="." unique_id=1115785093]
 script = ExtResource("7_7yeuu")

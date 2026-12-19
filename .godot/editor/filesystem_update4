@@ -147,3 +147,11 @@ res://scripts/objects/weapon_interactible.gd
 res://scripts/game/manager.gd
 res://scripts/objects/door_interactible.gd
 res://scripts/game/continue_button.gd
+res://assets/objects/character_change.tscn
+res://assets/objects/catten_talk.tscn
+res://assets/objects/cora_talk.tscn
+res://assets/objects/prayer_talk.tscn
+res://assets/objects/joy_talk.tscn
+res://assets/levels/level1/level2/level3/sewer/passages/shiproom/drownedroom/sewerbossroom/gooby/gooby_branches/gooby_north/gooby_north.tscn
+res://assets/levels/level1/dark_corridor/forest/forest_main/forest_mini_hell.tscn
+res://scripts/game/moving_canvas_modulate.gd

@@ -19,7 +19,7 @@
 y_sort_enabled = true
 script = ExtResource("1_iij1d")
 canvasmodulate = NodePath("CanvasModulate")
-entries = Array[Vector2]([Vector2(-1536, -113), Vector2(800, -5681), Vector2(-5184, -1521), Vector2(5536, 79), Vector2(-5024, -4593), Vector2(3712, -1521), Vector2(96, -1521)])
+entries = Array[Vector2]([Vector2(-1536, -113), Vector2(800, -5681), Vector2(-5184, -1521), Vector2(5536, 79), Vector2(-5024, -4593), Vector2(3712, -1521), Vector2(96, -1521), Vector2(32, -3697), Vector2(-5696, 207), Vector2(4128, -2801)])
 songs = Array[AudioStream]([ExtResource("2_dgslh"), ExtResource("3_1sd0g"), ExtResource("4_uk5q7")])
 volumes = Array[float]([6.0, 2.0, 2.0])
 EnemySpawnLocs = [NodePath("EnemySpawner"), NodePath("EnemySpawner2"), NodePath("EnemySpawner3"), NodePath("EnemySpawner4"), NodePath("EnemySpawner5"), NodePath("EnemySpawner6"), NodePath("EnemySpawner7"), NodePath("EnemySpawner8"), NodePath("EnemySpawner9")]
@@ -1216,5 +1216,30 @@ position = Vector2(3760, -1499)
 
 [node name="FloorLight68" parent="." unique_id=1778716815 instance=ExtResource("10_t8mlk")]
 position = Vector2(15, -1509)
+scale = Vector2(-1, 1)
+flip = true
+
+[node name="Door8" parent="." unique_id=75490852 instance=ExtResource("11_8p73l")]
+position = Vector2(32, -3712)
+room = "res://assets/levels/level1/dark_corridor/forest/forest_main/forest_mini_hell.tscn"
+
+[node name="Door9" parent="." unique_id=1433719693 instance=ExtResource("11_8p73l")]
+position = Vector2(-5696, 192)
+room = "res://assets/levels/level1/dark_corridor/forest/forest_main/forest_mini_hell.tscn"
+spawn_pos = 1
+
+[node name="Door10" parent="." unique_id=1071555814 instance=ExtResource("11_8p73l")]
+position = Vector2(4128, -2816)
+room = "res://assets/levels/level1/dark_corridor/forest/forest_main/forest_mini_hell.tscn"
+spawn_pos = 2
+
+[node name="FloorLight69" parent="." unique_id=1864871682 instance=ExtResource("10_t8mlk")]
+position = Vector2(103, -3737)
+
+[node name="FloorLight70" parent="." unique_id=784163583 instance=ExtResource("10_t8mlk")]
+position = Vector2(-5629, 203)
+
+[node name="FloorLight71" parent="." unique_id=1555948741 instance=ExtResource("10_t8mlk")]
+position = Vector2(4046, -2810)
 scale = Vector2(-1, 1)
 flip = true

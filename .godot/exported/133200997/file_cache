@@ -57,7 +57,7 @@ res://assets/projectile/FastLineBullet.tscn::36218c56664baec0e5cabc96254484bd::1
 res://assets/weapons/revolver_sin.tres::d4f7f61e1838efb0e69bd21ed6ac7c78::1797071350::res://.godot/exported/133200997/export-62717d7c73e926a46cb1c4896178b107-revolver_sin.res
 res://assets/characters/clerk_character.tres::134ac7ca54a58567c074ecfc972f7dcc::1786080358::res://.godot/exported/133200997/export-628604140befc1210f0e96d59fea9e2a-clerk_character.res
 res://assets/levels/spawn.tscn::aa5e75ca29d8b7ea0d75c252a6b2a561::1797563401::res://.godot/exported/133200997/export-92b23c2e0e10c1f0081d2054a1972a13-spawn.scn
-res://assets/objects/character_change.tscn::2d3bd60d0416ab2a56cd36614e6caf3b::1797059546::res://.godot/exported/133200997/export-c6a08ccaeed69fc6c8fa7e10814ca853-character_change.scn
+res://assets/objects/character_change.tscn::7fb257aa1895fd9dbbaec2b14530462f::1797645493::res://.godot/exported/133200997/export-c6a08ccaeed69fc6c8fa7e10814ca853-character_change.scn
 res://assets/objects/door.tscn::059222717c222b24a1abc5b429293044::1797062087::res://.godot/exported/133200997/export-4e9c35fcf9558d38379e4f64042309e4-door.scn
 res://assets/objects/explosive_sin.tscn::a4f606384354e568e45a3419d12f3487::1797432379::res://.godot/exported/133200997/export-ff9c2a0f1f934df52dd4368fbc664728-explosive_sin.scn
 res://assets/objects/gun_pickup.tscn::3d9aa293d9a09dc174de1026565dac28::1797063478::res://.godot/exported/133200997/export-b956854f0f912bffe3fe04681246482b-gun_pickup.scn
@@ -94,8 +94,8 @@ res://assets/levels/level1/playtest_scene.tscn::e047cdc86d3ca2326d11a20d6c152713
 res://assets/map/iloveyou_tileset.tres::538ab407a556fec1428f4000eece689a::1797480441::res://.godot/exported/133200997/export-93dacf22adf3379cf69c08ca938104f2-iloveyou_tileset.res
 res://assets/objects/shops/cursed_shop.tscn::d2d9c3ebaaaa2212176b2cc3549bbc2d::1797066134::res://.godot/exported/133200997/export-d6386e24dcab522d8885b287a2271ce7-cursed_shop.scn
 res://assets/objects/shops/swap_shop.tscn::3d033b9a7442a96e60856cb1e688d9c6::1797066154::res://.godot/exported/133200997/export-8d8e6c03180960c551ee974f4af110e6-swap_shop.scn
-res://assets/objects/catten_talk.tscn::bc45fe4371a45db39fb3ecef346aade1::1797062007::res://.godot/exported/133200997/export-608c3f067785b7fa28fdcc052c879ebf-catten_talk.scn
-res://assets/objects/cora_talk.tscn::462526edf5ac13b872953ee1976d5697::1797066616::res://.godot/exported/133200997/export-d14c61f48d42645248982ec8ed9a53af-cora_talk.scn
+res://assets/objects/catten_talk.tscn::c2ae17b46f57c5f702febcdcd30f7cac::1797645513::res://.godot/exported/133200997/export-608c3f067785b7fa28fdcc052c879ebf-catten_talk.scn
+res://assets/objects/cora_talk.tscn::82c97df0b454f88a801d4e7c20122413::1797645516::res://.godot/exported/133200997/export-d14c61f48d42645248982ec8ed9a53af-cora_talk.scn
 res://assets/objects/enemy_door.tscn::8a42b2947182e59f8fc806b14e839623::1797062169::res://.godot/exported/133200997/export-69f75a6c54a8c8df227223c585711c5d-enemy_door.scn
 res://assets/objects/locked_door.tscn::44e2bb438ef49b9fc1cbedb626353095::1797062036::res://.godot/exported/133200997/export-59e3a0a3ee86a7d8a02dbdb6d40b0279-locked_door.scn
 res://assets/objects/metal_gibs.tres::94a0f77f559cf45f3a04d4e07865793b::1797479139::res://.godot/exported/133200997/export-31e1b57d200ac7277f09b5ecd2c7bb21-metal_gibs.res
@@ -231,7 +231,7 @@ res://assets/enemies/camera.tscn::58e7247784151d22be5330937235039f::1797069637::
 res://assets/enemies/convoi.tscn::a5f96aa75979f0be53b3ef13bf22e9e2::1797644208::res://.godot/exported/133200997/export-c14a49a3457b8b31bbc0608228692a21-convoi.scn
 res://assets/enemies/foxtrot.tscn::67c41be3218ae6463d2d3dfd84e1b3e8::1797587237::res://.godot/exported/133200997/export-e004bd280c2b3b8cf8b888fdd55c1647-foxtrot.scn
 res://assets/enemies/letter_n.tscn::451e747a7607d49de9ff98ebb8617c30::1797634675::res://.godot/exported/133200997/export-0bcd6947e35440a4ec9a7d33adc85b5e-letter_n.scn
-res://assets/enemies/obelisk.tscn::94a0358daad3fee82b3f894bb61afa3c::1797625530::res://.godot/exported/133200997/export-18be42c31a0347c270aeaec57dcf5c10-obelisk.scn
+res://assets/enemies/obelisk.tscn::633c79a22f82168d31374f1e3ed904e5::1797650277::res://.godot/exported/133200997/export-18be42c31a0347c270aeaec57dcf5c10-obelisk.scn
 res://assets/enemies/papereater.tscn::dc241e27e02f2cd3cf4aabf232b45d62::1797625000::res://.godot/exported/133200997/export-d9daddf07170836b9a8bfa9a5f95ed5f-papereater.scn
 res://assets/map/gooby_ground_tileset.tres::5c7b637f0d9ae8ef7b26feec6da14ffd::1797574728::res://.godot/exported/133200997/export-1ac7d0e1a83da619eb1960ee808be97f-gooby_ground_tileset.res
 res://assets/map/gooby_walls_tileset.tres::2c63e990112ecb8188c8c2966217ff47::1797567621::res://.godot/exported/133200997/export-547561a4721d8e259cb6e8e898941f37-gooby_walls_tileset.res
@@ -298,7 +298,7 @@ res://assets/levels/level1/dark_corridor/swapshop/dark_swap_shop.tscn::0d3318189
 res://assets/levels/level1/level2/level3/sewer/swapshopsewer/sewerswapshop.tscn::a4a8788264a397e3403469f2488782ad::1786810526::res://.godot/exported/133200997/export-1c6ca492ba465ea593eab33f12602cb9-sewerswapshop.scn
 res://assets/objects/carpet.tscn::a27e199f6d372870c01a5c7b2d9473c5::1786677999::res://.godot/exported/133200997/export-a5dfd9a003e5473c2413c53759a7c233-carpet.scn
 res://assets/objects/doorframe.tscn::d2dacf86a0627eabd81b6c87b44ebca6::1797066296::res://.godot/exported/133200997/export-4f49951a2109f9dbe164ff5809acefbc-doorframe.scn
-res://assets/objects/joy_talk.tscn::627f383edde7b800dd76a61bc995731b::1797066631::res://.godot/exported/133200997/export-77733d5beabf943b1f0a75656d2bad43-joy_talk.scn
+res://assets/objects/joy_talk.tscn::21fbebb3aa55a8e2a9dd0c5337582ec2::1797645535::res://.godot/exported/133200997/export-77733d5beabf943b1f0a75656d2bad43-joy_talk.scn
 res://assets/objects/less_wood_gibs.tres::42edcfbed31c92d9ecbe941a14240fee::1786676740::res://.godot/exported/133200997/export-e294d1cde881a5daa58353e64d5a85f6-less_wood_gibs.res
 res://assets/objects/stone_tower.tscn::6ca324392127a76f04d20e607d2e8d14::1787723863::res://.godot/exported/133200997/export-450a5bf4e029a5e081c10e5ac0a74528-stone_tower.scn
 res://assets/characters/gibs/hare_gibs.tres::6bb2dabecb4fc30fbe08837a4ed3c300::1786765229::res://.godot/exported/133200997/export-6e5ea8de5aacf1d838b825d296b3db4c-hare_gibs.res
@@ -373,7 +373,7 @@ res://assets/levels/level1/level2/sigmaaaa_awesome/rustintro/rust_branches/rust_
 res://assets/levels/level1/level2/sigmaaaa_awesome/rustintro/rust_branches/rust_branches.tscn::74f1eb208ba9ca6f2938b745d2910a0f::1787976024::res://.godot/exported/133200997/export-f6b3a9733456fd7343189353263b29f0-rust_branches.scn
 res://assets/objects/shops/coin_shop.tscn::c7ea81f67b1844b06693bfbfc965978c::1797066120::res://.godot/exported/133200997/export-274889ef1b9a4bc6c395d82c24d25dea-coin_shop.scn
 res://assets/objects/shops/free_shop.tscn::6c72a09ec0cae833b161baa06a7e5a45::1797066143::res://.godot/exported/133200997/export-02928bdf6209173b22b0c16ebf17768c-free_shop.scn
-res://assets/objects/prayer_talk.tscn::bc914de7186e54129bc119543c4adba1::1797066655::res://.godot/exported/133200997/export-4318edc13335bb6e1e85fd6aa7bda871-prayer_talk.scn
+res://assets/objects/prayer_talk.tscn::a5327dda321efe22e299845994356996::1797645528::res://.godot/exported/133200997/export-4318edc13335bb6e1e85fd6aa7bda871-prayer_talk.scn
 res://assets/weapons/pools/broken_gun_only.tres::c850f0d25b3d9bcc60a38b10f0cf80ec::1788680249::res://.godot/exported/133200997/export-3f346bbcb2f66391293f97701a8de6bf-broken_gun_only.res
 res://assets/levels/level1/dark_corridor/darkworld/darkswap/darkbridges/exitdarkroom/exitdarkroom.tscn::da748a2573b4ebb9a121590aa2400cde::1797480347::res://.godot/exported/133200997/export-ccfbacd53fd18bba764aa09b647e641a-exitdarkroom.scn
 res://assets/levels/level1/level2/sigmaaaa_awesome/rustintro/tankroom/manytanks.tscn::5d21129c5edf5cf0ff34b6b1f619e99e::1797480186::res://.godot/exported/133200997/export-f4c2de0e3d42981aeba5de4469d38b94-manytanks.scn
@@ -490,7 +490,7 @@ res://assets/enemies/vivarium.tscn::b4dab1b0d236512fafb480dd331ae3a9::1797565387
 res://assets/enemies/vivarium_clone.tscn::e3a5b9d398ac0411d678056897aba881::1797565383::res://.godot/exported/133200997/export-c0a39c9a8ab81385c3d96f0e79aadeb0-vivarium_clone.scn
 res://assets/levels/level1/dark_corridor/forest/forest_main/forest_shops/forest_swap.tscn::da81db5b156bd0183cae078ed44244e9::1797555238::res://.godot/exported/133200997/export-d3ff2a468b6832a629afe688aa266d3c-forest_swap.scn
 res://assets/levels/level1/dark_corridor/forest/forest_main/forest_shops/forest_coinshop.tscn::9889d2baa2a1653de0ec7073791e66d1::1797558189::res://.godot/exported/133200997/export-81b282ad2bdfdd5045c970972acd3f0d-forest_coinshop.scn
-res://assets/levels/level1/dark_corridor/forest/forest_main/forest_main.tscn::84ca394843ac280695fa74006d0a00c7::1797569640::res://.godot/exported/133200997/export-f84da01116182846665bb6dac2489d56-forest_main.scn
+res://assets/levels/level1/dark_corridor/forest/forest_main/forest_main.tscn::d10f1a39d119c49708ba2cc83f4316f1::1797652854::res://.godot/exported/133200997/export-f84da01116182846665bb6dac2489d56-forest_main.scn
 res://assets/levels/level1/dark_corridor/forest/forest_main/forest_submain.tscn::b0d9d9e711b6e247de42c2f6b6292210::1797569655::res://.godot/exported/133200997/export-89c0d6faeb2ffbcbe44599fe80090336-forest_submain.scn
 res://assets/levels/level1/untitled/iloveyou/smileworld/smileworld2/smileworld3/bigroom/smile_field/swapshop/smilecoinstorage.tscn::280d631a1e81354998023782ba1ccbea::1797480797::res://.godot/exported/133200997/export-69564d0f44d175fecef115f1b49e19b8-smilecoinstorage.scn
 res://assets/map/tree_water_tileset.tres::c0d5d62b46e5732923ddf47f576c42b7::1797550724::res://.godot/exported/133200997/export-421a696f4e8ed97528c5458d9c43a235-tree_water_tileset.res
@@ -510,7 +510,7 @@ res://assets/enemies/spawns/spawns_gooby_easy.tres::78fb1ae1e8260dafa735c406c145
 res://assets/enemies/spawns/spawns_gooby_hard.tres::db7d4ffb56dca111c3963745c09f7424::1797642363::res://.godot/exported/133200997/export-85102663dddba2378d3e6e97ca151fd2-spawns_gooby_hard.res
 res://assets/levels/level1/level2/level3/sewer/passages/shiproom/drownedroom/sewerbossroom/gooby/gooby_branches/gooby_south/gooby_dungeon/gooby_dungeon.tscn::12eaf52f50ed98eef0c9c2e99e78554f::1797634287::res://.godot/exported/133200997/export-eb0f9e3d969e888b29f609267d3f5965-gooby_dungeon.scn
 res://assets/levels/level1/level2/level3/sewer/passages/shiproom/drownedroom/sewerbossroom/gooby/gooby_branches/gooby_south/gooby_south.tscn::735edea32bf39e5d24b9569d2b6be010::1797588420::res://.godot/exported/133200997/export-3d421d2a65ddf26e2a396a957a319577-gooby_south.scn
-res://assets/levels/level1/level2/level3/sewer/passages/shiproom/drownedroom/sewerbossroom/gooby/gooby_branches/gooby_branches.tscn::d7b78947fe3044728ec3df5b5aaed3eb::1797643216::res://.godot/exported/133200997/export-d589e169eaa334045b18fc23633568fe-gooby_branches.scn
+res://assets/levels/level1/level2/level3/sewer/passages/shiproom/drownedroom/sewerbossroom/gooby/gooby_branches/gooby_branches.tscn::4e324fba0514f596d6e8e75de061a56b::1797649227::res://.godot/exported/133200997/export-d589e169eaa334045b18fc23633568fe-gooby_branches.scn
 res://assets/levels/level1/level2/level3/sewer/passages/shiproom/drownedroom/sewerbossroom/gooby/gooby_entrance.tscn::5d828d8ce909de76fe7fab0e2fc8af4f::1797587800::res://.godot/exported/133200997/export-7ab765678806401b305db7a151d5c5a1-gooby_entrance.scn
 res://assets/map/gooby_flood_tileset.tres::ea2d730b2e7d45d31cb6f1f612e4587a::1797575247::res://.godot/exported/133200997/export-5ec5f790244d5fc3f17b04f15aec206c-gooby_flood_tileset.res
 res://assets/map/evilgooby_ground_tileset.tres::5905067e3fe197e376733230bed3e2ad::1797619449::res://.godot/exported/133200997/export-bc9de90832b12c77b70feb7379e7fc4c-evilgooby_ground_tileset.res
@@ -524,3 +524,5 @@ res://assets/levels/level1/level2/level3/sewer/passages/shiproom/drownedroom/sew
 res://assets/projectile/SmallBulletIndicator.tscn::f9e562bd9bd6008dfac193e5313892f0::1797642944::res://.godot/exported/133200997/export-41e3707605f5b9ddf4825c72c2cd4fa1-SmallBulletIndicator.scn
 res://assets/projectile/SlowBullet.tscn::0a712e0556ea99b1c466994606344440::1797641741::res://.godot/exported/133200997/export-68e6adb90b8472d8638a03d206258aa1-SlowBullet.scn
 res://assets/projectile/SmallBulletReckoner.tscn::9f2aec4475bdb8a7126fd1f14f81cd30::1797642846::res://.godot/exported/133200997/export-e6d7367d352a89c036046bea1c3e66a3-SmallBulletReckoner.scn
+res://assets/levels/level1/dark_corridor/forest/forest_main/forest_mini_hell.tscn::31257bc98740aa84544463c06ba68445::1797654633::res://.godot/exported/133200997/export-889a8514febfe401dfacc9a6c2adcbaa-forest_mini_hell.scn
+res://assets/levels/level1/level2/level3/sewer/passages/shiproom/drownedroom/sewerbossroom/gooby/gooby_branches/gooby_north/gooby_north.tscn::e4dea3a7bb0801860305cc1b4eb7b5af::1797654681::res://.godot/exported/133200997/export-2b3df2ad7863ec5788d0a232e3dd436f-gooby_north.scn

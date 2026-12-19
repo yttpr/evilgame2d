@@ -19,7 +19,7 @@
 y_sort_enabled = true
 script = ExtResource("1_7qnwy")
 canvasmodulate = NodePath("CanvasModulate")
-entries = Array[Vector2]([Vector2(0, -433), Vector2(6528, 2959)])
+entries = Array[Vector2]([Vector2(0, -433), Vector2(6528, 2959), Vector2(6816, -1585)])
 songs = Array[AudioStream]([ExtResource("2_4x5fe"), ExtResource("3_871t0")])
 EnemySpawnLocs = [NodePath("EnemySpawner"), NodePath("EnemySpawner2"), NodePath("EnemySpawner3"), NodePath("EnemySpawner4"), NodePath("EnemySpawner5")]
 water_pits = true
@@ -646,3 +646,7 @@ position = Vector2(2605, -810)
 
 [node name="Convoi8" parent="." unique_id=978806217 instance=ExtResource("14_l2eun")]
 position = Vector2(1859, -515)
+
+[node name="Door3" parent="." unique_id=717905624 instance=ExtResource("8_cb4m0")]
+position = Vector2(6816, -1600)
+room = "res://assets/levels/level1/level2/level3/sewer/passages/shiproom/drownedroom/sewerbossroom/gooby/gooby_branches/gooby_north/gooby_north.tscn"
