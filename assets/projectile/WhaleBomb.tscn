@@ -1,0 +1,36 @@
+[gd_scene format=3 uid="uid://biy8jfobamq1v"]
+
+[ext_resource type="Script" uid="uid://71j5awutvofc" path="res://scripts/weapons/exploding_projectile.gd" id="1_i70n8"]
+[ext_resource type="PackedScene" uid="uid://bnq2m82sth5qj" path="res://assets/projectile/WhaleSubBomb.tscn" id="2_i70n8"]
+[ext_resource type="Material" uid="uid://deaiqobly2dbe" path="res://sprites/objects/shader/unshaded_material.tres" id="3_mh4v4"]
+[ext_resource type="Texture2D" uid="uid://crhlgvoajx823" path="res://sprites/weapons/projectiles/block_bullet.png" id="4_c2xj5"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_hv2lo"]
+radius = 1.0
+
+[node name="ProjectileBullet" type="CharacterBody2D" unique_id=178175801 node_paths=PackedStringArray("shoot_from", "img", "body")]
+collision_layer = 0
+collision_mask = 8
+script = ExtResource("1_i70n8")
+bullet = ExtResource("2_i70n8")
+source_name = "Enemy_Projectile_0"
+shoot_from = NodePath("Sprite2D")
+amount = 16
+collision_only_player = true
+img = NodePath("Sprite2D")
+body = NodePath(".")
+spd = 15.0
+radius = 16.0
+rot_spd = 14.0
+by_lifetime = true
+lifetime = 0.1
+audio_mod = 10.0
+death_quote = Array[String](["\"A mass of fat and blubber.\"", "\"Rotting, bloating...\"", "\"Floating to the surface...\"", "\"Filled with rotting gas...\"", "\"Decomposing\"", "\"Fats and oils washed ashore...\"", "\"Dead on the coast.\"", "\"Death of a giant.\"", "\"The fall of titans...\"", "\"A wall of bloating flesh...\"", "\"Beached whale, rotten corpse in the making.\""])
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1458183932]
+material = ExtResource("3_mh4v4")
+scale = Vector2(0.7, 0.7)
+texture = ExtResource("4_c2xj5")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1551581519]
+shape = SubResource("CircleShape2D_hv2lo")

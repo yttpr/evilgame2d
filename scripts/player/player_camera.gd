@@ -19,6 +19,7 @@ var current_position : Vector2
 var tick_wait = 0
 
 func _ready() -> void:
+	Manager.lock_zoom_sources = 0
 	get_tree().root.content_scale_aspect = Window.CONTENT_SCALE_ASPECT_EXPAND
 	tick_wait = 10
 	Manager.Camera = self
@@ -35,7 +36,7 @@ func _ready() -> void:
 	current_position = global_position
 
 func _input(event):
-	if Manager.is_paused or Manager.lock_input:
+	if Manager.is_paused or Manager.lock_input or Manager.lock_zoom:
 		return
 	if Manager.Player and Manager.Player.is_dead:
 		return
@@ -48,7 +49,12 @@ func _input(event):
 		if event.keycode == KEY_MINUS or event.keycode == KEY_Q:
 			_zoom(-1)
 
+var queued_reset_zoom : bool
 func _process(delta : float) -> void:
+	if queued_reset_zoom:
+		queued_reset_zoom = false
+		call_deferred("_try_reset_zoom")
+	
 	if tick_wait > 0:
 		tick_wait -= 1
 		return
@@ -103,6 +109,19 @@ func _zoom(mod : float) -> void:
 	zoom.y = clamp(zoom.y + mod, minm, 1.5)
 	Manager.current_zoom = zoom.x
 	
+	_update_ui()
+
+func _adjust_zoom(mod : float) -> void:
+	zoom.x += mod
+	zoom.y += mod
+	_update_ui()
+
+func _try_reset_zoom() -> void:
+	if !Manager.lock_zoom:
+		_reset_zoom()
+func _reset_zoom() -> void:
+	zoom.x = clamp(Manager.current_zoom, 0.7, 1.5)
+	zoom.y = clamp(Manager.current_zoom, 0.7, 1.5)
 	_update_ui()
 
 func _update_ui() -> void:

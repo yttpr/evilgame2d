@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="GibData" format=3 uid="uid://dnjbp6djm1bhn"]
+
+[ext_resource type="Texture2D" uid="uid://cvw3urr27b1rd" path="res://sprites/enemies/gibs/blackstar_gib_1.png" id="1_eomer"]
+[ext_resource type="Texture2D" uid="uid://u1w416bg54yu" path="res://sprites/enemies/gibs/blackstar_gib_2.png" id="2_tce5p"]
+[ext_resource type="Script" uid="uid://cg2xf6ds8o6hj" path="res://scripts/enemy/gib_data.gd" id="2_uqdld"]
+[ext_resource type="Texture2D" uid="uid://bbjsx6qjnhqct" path="res://sprites/enemies/gibs/blackstar_gib_3.png" id="3_x5m0b"]
+[ext_resource type="Texture2D" uid="uid://bxw5bv2oidkvg" path="res://sprites/enemies/gibs/blackstar_gib_4.png" id="4_remda"]
+[ext_resource type="Texture2D" uid="uid://c8vuyff6wwgl2" path="res://sprites/enemies/gibs/blackstar_gib_5.png" id="5_f6mxq"]
+
+[resource]
+script = ExtResource("2_uqdld")
+coins = 1
+blood_amt = 2
+blood_color_1 = Color(0.08330665, 0.009899997, 0.11, 1)
+blood_color_2 = Color(0.39730662, 0.1974, 0.47, 1)
+floor_blood_amt = 2
+images = Array[Texture2D]([ExtResource("1_eomer"), ExtResource("2_tce5p"), ExtResource("3_x5m0b"), ExtResource("4_remda"), ExtResource("5_f6mxq")])
+img_amts = Array[int]([1, 1, 1, 1, 1])
+weights = Array[float]([1.0, 1.0, 1.0, 1.0, 1.0])
+does_rotate = Array[bool]([true, true, true, true, true])
+ignore_gravity = Array[bool]([true, true, true, true, true])
+metadata/_custom_type_script = "uid://cg2xf6ds8o6hj"

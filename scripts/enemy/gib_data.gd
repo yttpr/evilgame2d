@@ -20,5 +20,6 @@ extends Resource
 
 @export var many_gibs : bool
 @export var ignore_gravity : Array[bool]
+@export var height_multi : float = 1.0
 
 @export var unshaded : bool

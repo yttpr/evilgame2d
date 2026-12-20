@@ -13,6 +13,9 @@ extends Sprite2D
 @export var step_change : float
 
 @export var always_animate : bool = false
+@export var loop_anim_sheet : bool = false
+var loop_anim_index : int = 0
+var loop_anim_tick : float = 0
 @export var dont_flip : bool = false
 
 func _ready() -> void:
@@ -101,6 +104,15 @@ func _process(delta: float) -> void:
 			elif walk == 0 and reg != 4:
 				self.frame = 4
 				reg = 4
+	
+	if loop_anim_sheet:
+		loop_anim_tick -= delta
+		if loop_anim_tick <= 0.0:
+			loop_anim_tick = walk_time
+			loop_anim_index += 1
+			if loop_anim_index >= self.hframes:
+				loop_anim_index = 0
+		self.frame = loop_anim_index
 	
 	if dont_flip:
 		self.flip_h = false

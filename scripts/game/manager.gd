@@ -11,6 +11,11 @@ var lock_shooting : bool :
 		return lock_input or (in_identify and !hide_identifier_button)
 var in_identify : bool
 
+var lock_zoom : bool :
+	get:
+		return lock_zoom_sources > 0
+var lock_zoom_sources : int
+
 var run_bools : Dictionary = {}
 ##deprecated
 var save_bools : Dictionary = {}
@@ -21,6 +26,8 @@ var origin_scene : String = "res://assets/levels/spawn.tscn"
 var spawn_loc : int
 
 var current_scene : String = ""
+var use_warp_enter : bool = false
+var did_just_warp : bool = false
 
 var current_hp : int
 var current_gun_index : int = -1
@@ -147,6 +154,7 @@ var purchase_noise : AudioStream
 
 var door_noise : AudioStream
 var door_shake : AudioStream
+var warp_noise : AudioStream
 
 func _get_world() -> LevelManager:
 	if !world:
@@ -338,6 +346,7 @@ func _ready() -> void:
 	
 	door_noise = ResourceLoader.load("res://audio/noise/ui/door_close.ogg")
 	door_shake = ResourceLoader.load("res://audio/noise/ui/door_shake.ogg")
+	warp_noise = ResourceLoader.load("res://audio/noise/ui/ui_teleport.wav")
 	
 	load_cur += 1
 	loading._update_bar(load_cur / load_amt)
@@ -562,6 +571,8 @@ func _make_afterimage(img : Sprite2D, lifetime : float = 0.8) -> AfterImage:
 	node.add_child(a)
 	a._copy_info(img)
 	node.global_position = img.global_position
+	#a.scale = img.scale
+	a.flip_h = img.flip_h
 	a._set_lifetime(lifetime, node)
 	return a
 

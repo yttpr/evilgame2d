@@ -143,7 +143,7 @@ func _get_hit(amt : int, type : String, source : String, mov : Vector2, extra : 
 		amt = 0
 	amt = _modify_hit(amt, type, source)
 	if amt != 0:
-		inertia += mov
+		_add_inertia(mov)
 		HP -= amt
 		Manager._make_damage_popup(amt, self.global_position, healthtype == "Sin")
 		if hit_sound:
@@ -205,12 +205,14 @@ func _process(delta: float) -> void:
 		if i_frames[key] <= 0:
 			i_frames.erase(key)
 
+@export var hit_pitch_mod : float = 10.0
+
 func _hit_sound(amt : int) -> void:
 	if !audio:
 		audio = BasicAudio.new()
 		Manager._get_world().add_child(audio)
 	audio.global_position = self.global_position
-	audio._play_sound(hit_sound, hit_mod, hit_pitch - (amt / 10.0))
+	audio._play_sound(hit_sound, hit_mod, hit_pitch - (amt / hit_pitch_mod))
 
 
 

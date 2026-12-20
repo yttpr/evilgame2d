@@ -70,8 +70,14 @@ func _ready() -> void:
 	ui.Health._set_health_type(healthtype)
 	dead_cooldown = 0
 	
+	var justwarped = false
+	if Manager.use_warp_enter:
+		justwarped = true
+	
 	await get_tree().process_frame
-	if Manager._get_world() and !Manager._get_world().is_spawn:
+	if justwarped:
+		Manager._play_oneshot(self.global_position, Manager.warp_noise, 4)
+	elif Manager._get_world() and !Manager._get_world().is_spawn:
 		Manager._play_oneshot(self.global_position, Manager.door_noise, 15)
 
 var dead_cooldown : float

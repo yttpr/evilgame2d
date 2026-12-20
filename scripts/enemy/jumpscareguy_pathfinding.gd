@@ -74,21 +74,29 @@ func _teleport() -> void:
 	for loc in Manager._get_world().entries:
 		if loc.distance_to(Manager.Player.global_position) > teleport_length:
 			locs.append(loc)
-	if locs.size() > 0:
-		Movable.global_position = locs[randi_range(0, locs.size() - 1)]
-		return
 	
 	for spawner in Manager._get_world().EnemySpawnLocs:
 		if spawner and spawner.global_position.distance_to(Manager.Player.global_position) > teleport_length:
 			locs.append(spawner.global_position)
+	
+	if locs.size() <= 0:
+		for loc in Manager._get_world().entries:
+			locs.append(loc)
+		for spawner in Manager._get_world().EnemySpawnLocs:
+			if spawner:
+				locs.append(spawner.global_position)
+	
 	if locs.size() > 0:
 		Movable.global_position = locs[randi_range(0, locs.size() - 1)]
 		return
 	
 	Movable.global_position = Manager._get_world().entries[randi_range(0, Manager._get_world().entries.size() - 1)]
 
+@export var only_fast : bool = true
 func _get_speed() -> float:
-	return speed
+	if only_fast:
+		return speed
+	return super._get_speed()
 
 # explode !
 @export var explode_on_teleport : bool = false

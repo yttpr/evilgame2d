@@ -7,8 +7,7 @@
 [ext_resource type="PackedScene" uid="uid://do3ontetdl2fy" path="res://assets/characters/player_character.tscn" id="5_iyd5r"]
 [ext_resource type="PackedScene" uid="uid://doixcjk2sjcyo" path="res://assets/objects/door.tscn" id="6_o3emi"]
 [ext_resource type="PackedScene" uid="uid://nq364y6gndhh" path="res://assets/objects/constellation_jar.tscn" id="10_65li2"]
-[ext_resource type="PackedScene" uid="uid://bahf3g8djj65s" path="res://assets/enemies/indicator.tscn" id="11_7640y"]
-[ext_resource type="PackedScene" uid="uid://bfbghypyyqjpn" path="res://assets/enemies/reckoner.tscn" id="12_irhre"]
+[ext_resource type="PackedScene" uid="uid://d1dgd70k548fj" path="res://assets/enemies/whale.tscn" id="11_7640y"]
 [ext_resource type="PackedScene" uid="uid://c2noafr7q7su5" path="res://assets/objects/the_moon.tscn" id="15_ey3nn"]
 [ext_resource type="PackedScene" uid="uid://cnfhgvboy6531" path="res://assets/objects/hanging_light.tscn" id="16_ynq6d"]
 [ext_resource type="PackedScene" uid="uid://6j1ubrcvxxax" path="res://assets/objects/barrel.tscn" id="17_85txy"]
@@ -91,8 +90,8 @@ position = Vector2(160, 288)
 killed_id = "Test_Coins_3"
 hit_mod = 16.0
 
-[node name="Indicator" parent="." unique_id=2125324606 instance=ExtResource("11_7640y")]
-position = Vector2(928, 544)
+[node name="Whale" parent="." unique_id=1495186224 instance=ExtResource("11_7640y")]
+position = Vector2(864, 544)
 
-[node name="Reckoner" parent="." unique_id=353887207 instance=ExtResource("12_irhre")]
-position = Vector2(480, 544)
+[node name="Whale2" parent="." unique_id=1318969600 instance=ExtResource("11_7640y")]
+position = Vector2(192, 416)

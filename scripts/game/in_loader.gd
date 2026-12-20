@@ -58,4 +58,6 @@ func _process(delta: float) -> void:
 		return
 	
 	if !triggered and Manager.world:
-		_anim(Manager._get_world().is_spawn)
+		_anim(Manager._get_world().is_spawn or Manager.use_warp_enter)
+		Manager.did_just_warp = Manager.use_warp_enter
+		Manager.use_warp_enter = false

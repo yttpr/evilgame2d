@@ -1,0 +1,8 @@
+[gd_resource type="CanvasTexture" format=3 uid="uid://cnbwwtgqixp4w"]
+
+[ext_resource type="Texture2D" uid="uid://34vjc4p5uhmv" path="res://sprites/enemies/EvilGame2D_whale_WIP.png" id="1_xgrro"]
+[ext_resource type="Texture2D" uid="uid://dnervhf8b4b5o" path="res://sprites/enemies/EvilGame2D_whale_normals.png" id="2_7sjev"]
+
+[resource]
+diffuse_texture = ExtResource("1_xgrro")
+normal_texture = ExtResource("2_7sjev")

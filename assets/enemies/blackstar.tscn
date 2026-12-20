@@ -1,0 +1,158 @@
+[gd_scene format=3 uid="uid://bqk7ejo5guqps"]
+
+[ext_resource type="Script" uid="uid://cikawduj6p7wp" path="res://scripts/enemy/ReactiveBody.gd" id="1_homtu"]
+[ext_resource type="PackedScene" uid="uid://mavjs7f0mj1g" path="res://assets/projectile/BlackStar_Burst.tscn" id="2_homtu"]
+[ext_resource type="Resource" uid="uid://dnjbp6djm1bhn" path="res://assets/enemies/gibs/blackstar_gibs.tres" id="3_homtu"]
+[ext_resource type="AudioStream" uid="uid://dqt380rlc03rp" path="res://audio/noise/enemies/blackstar_hit.wav" id="4_xrso1"]
+[ext_resource type="Texture2D" uid="uid://d1s3stln3wa35" path="res://sprites/enemies/EvilGame2D_blackstar_WIP.png" id="5_xrso1"]
+[ext_resource type="Script" uid="uid://c8vv5ekfq0ng4" path="res://scripts/player/player_animator.gd" id="6_7ttjn"]
+[ext_resource type="AudioStream" uid="uid://vc430uo7v28u" path="res://audio/noise/player/soft_footstep.wav" id="7_pdb1f"]
+[ext_resource type="Script" uid="uid://dbrac607rkeer" path="res://scripts/game/basic_audio.gd" id="8_wjpv1"]
+[ext_resource type="Script" uid="uid://uvpai4td262g" path="res://scripts/player/character_hitbox.gd" id="9_pf1re"]
+[ext_resource type="Script" uid="uid://ddvt1wi3021wc" path="res://scripts/player/marker_animator.gd" id="10_0s8h1"]
+[ext_resource type="Material" uid="uid://deaiqobly2dbe" path="res://sprites/objects/shader/unshaded_material.tres" id="11_owoda"]
+[ext_resource type="Texture2D" uid="uid://c1uf1nupvtyjy" path="res://sprites/ui/marker.png" id="12_yvrmw"]
+[ext_resource type="Script" uid="uid://cnvgetguyhbas" path="res://scripts/enemy/homing_pathfinding.gd" id="13_bedlx"]
+[ext_resource type="Script" uid="uid://dap3uvgj16hat" path="res://scripts/enemy/enemy_weapon.gd" id="14_02766"]
+[ext_resource type="Script" uid="uid://cwqa50ul7f6m4" path="res://scripts/enemy/player_warper.gd" id="16_homtu"]
+[ext_resource type="PackedScene" uid="uid://cslq5nolrttiq" path="res://assets/ui/enemy_hitbox.tscn" id="16_wdcil"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_hv2lo"]
+radius = 28.0
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_nubg3"]
+size = Vector2(61, 89.5)
+
+[node name="BlackStar" type="CharacterBody2D" unique_id=1327791293 node_paths=PackedStringArray("weapon", "warper", "sprites", "marker")]
+collision_layer = 33312
+collision_mask = 8
+script = ExtResource("1_homtu")
+bullet = ExtResource("2_homtu")
+amount = 6
+weapon = NodePath("EnemyWeapon")
+only_if_alive = true
+dmg_amt = 1
+damage_type = "Cos"
+knockback = 275.0
+source_name = "Enemy_Projectile"
+cooldown_time = 0.7
+warp_on_trigger = true
+warper = NodePath("PlayerWarper")
+ID = "BlackStar"
+Identify = Array[String](["Black Star", "\"The cosmos approaches.\"", "Warps you if you get too close."])
+sprites = NodePath("image")
+HP = 16
+healthtype = "Cos"
+points = 2
+gibs = ExtResource("3_homtu")
+hit_sound = ExtResource("4_xrso1")
+hit_mod = 6.0
+marker = NodePath("marker_holder/marker")
+mov_spd = 20
+inertia_decay = 0.0
+flies = true
+
+[node name="image" type="Sprite2D" parent="." unique_id=974865009 node_paths=PackedStringArray("body", "hitbox", "audio")]
+light_mask = 8
+texture = ExtResource("5_xrso1")
+offset = Vector2(0, -50)
+hframes = 6
+script = ExtResource("6_7ttjn")
+body = NodePath("..")
+hitbox = NodePath("../hitbox")
+walk_time = 0.08
+make_footstep = false
+footstep = ExtResource("7_pdb1f")
+audio = NodePath("AudioStreamPlayer2D")
+step_change = 1.2
+always_animate = true
+loop_anim_sheet = true
+dont_flip = true
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="image" unique_id=1110922268]
+script = ExtResource("8_wjpv1")
+
+[node name="floor_size" type="CollisionShape2D" parent="." unique_id=43118541]
+shape = SubResource("CircleShape2D_hv2lo")
+
+[node name="hitbox" type="Area2D" parent="." unique_id=340127500 node_paths=PackedStringArray("body")]
+collision_layer = 32800
+collision_mask = 4
+script = ExtResource("9_pf1re")
+body = NodePath("..")
+hitbox_type = "Single"
+sources = Array[String](["Hitscan"])
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="hitbox" unique_id=72484899]
+position = Vector2(-1, -5.25)
+shape = SubResource("RectangleShape2D_nubg3")
+
+[node name="marker_holder" type="Node2D" parent="." unique_id=88777579 node_paths=PackedStringArray("marker")]
+position = Vector2(0, -124)
+script = ExtResource("10_0s8h1")
+marker = NodePath("marker")
+max = 6.0
+time = 4.0
+
+[node name="marker" type="Sprite2D" parent="marker_holder" unique_id=1398509414]
+self_modulate = Color(1, 0, 1, 1)
+z_index = 5
+material = ExtResource("11_owoda")
+position = Vector2(0, 19)
+texture = ExtResource("12_yvrmw")
+
+[node name="brain" type="Node2D" parent="." unique_id=1073078734 node_paths=PackedStringArray("Movable", "Weapon", "nav_agent")]
+script = ExtResource("13_bedlx")
+vision_range = 3000.0
+limit_range = 0.0
+max_range = 120.0
+can_target_delay = 0.0
+bored_time = 12.0
+wander_chance = 0.2
+wander_speed = 20.0
+Movable = NodePath("..")
+Weapon = NodePath("../EnemyWeapon")
+nav_agent = NodePath("NavigationAgent2D")
+
+[node name="NavigationAgent2D" type="NavigationAgent2D" parent="brain" unique_id=54911781]
+navigation_layers = 2
+path_postprocessing = 1
+avoidance_enabled = true
+radius = 16.0
+neighbor_distance = 100.0
+max_neighbors = 3
+debug_path_custom_color = Color(1, 0, 1, 1)
+
+[node name="EnemyWeapon" type="Node2D" parent="." unique_id=1496392314 node_paths=PackedStringArray("weapon", "brain")]
+script = ExtResource("14_02766")
+weapon = NodePath("pointer")
+source_name = "Enemy_Projectile"
+knockback = 100.0
+damage_type = "Cos"
+dmg_amt = 1
+reload_time = 10.0
+move_during_charge = true
+move_during_reload = true
+brain = NodePath("../brain")
+break_aim_if_lost = true
+max_aim_width = 5.0
+line_length = 50.0
+metadata/_custom_type_script = "uid://dap3uvgj16hat"
+
+[node name="pointer" type="Node2D" parent="EnemyWeapon" unique_id=2028482985]
+position = Vector2(0, -67)
+
+[node name="ImageHitbox" parent="." unique_id=1922032395 instance=ExtResource("16_wdcil")]
+scale = Vector2(0.875, 0.875)
+
+[node name="PlayerWarper" type="Node2D" parent="." unique_id=1148051017 node_paths=PackedStringArray("movable")]
+script = ExtResource("16_homtu")
+movable = NodePath("..")
+delay = 0.5
+distance = 50.0
+room = "res://assets/levels/level1/dark_corridor/darkworld/dark_shore/static/static_entrance.tscn"
+spawn_locs = Array[int]([0])
+zoom_rate = 60.0
+metadata/_custom_type_script = "uid://cwqa50ul7f6m4"
+
+[connection signal="velocity_computed" from="brain/NavigationAgent2D" to="brain" method="_on_navigation_agent_2d_velocity_computed"]

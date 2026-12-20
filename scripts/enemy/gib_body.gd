@@ -12,6 +12,7 @@ var tick_time : int = 5
 @export var longer_time : bool
 var time : float
 var height : float = -35.0
+@export var height_multi : float = 1.0
 
 var weight : float = 1.0
 
@@ -51,7 +52,7 @@ func _prep(inertia : Vector2, vertical : bool = false) -> void:
 	var cap : float = 0.5
 	if longer_time:
 		cap = 1.2
-	time = randf_range(0.1, cap)
+	time = randf_range(0.1 * height_multi, cap)
 	var moving = Manager._get_world().get_tree().create_tween()
 	moving.tween_property(self, "velocity", Vector2(0, 0), time)
 	
@@ -62,7 +63,7 @@ func _prep(inertia : Vector2, vertical : bool = false) -> void:
 	var up = Manager._get_world().get_tree().create_tween()
 	up.set_ease(Tween.EASE_OUT)
 	up.set_trans(Tween.TRANS_SINE)
-	offset = randf_range(0, height) + i
+	offset = randf_range(0, height) + i * height_multi
 	down_time_mod = height_mod / (offset - i)
 	up.tween_property(img, "position", Vector2(0.0, offset), time / 1.8)
 	if !floats:

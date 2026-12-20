@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="GibData" format=3 uid="uid://dck0j6ocn2xqv"]
+
+[ext_resource type="Texture2D" uid="uid://cml7vwbxt7k0y" path="res://sprites/enemies/gibs/flesh_chunk.png" id="1_jy3q3"]
+[ext_resource type="Texture2D" uid="uid://cy6ra02u76uia" path="res://sprites/enemies/gibs/fat_chunk.png" id="2_3xmta"]
+[ext_resource type="Texture2D" uid="uid://ch40j1o11xs5s" path="res://sprites/enemies/gibs/small_chunk_flesh.png" id="3_eev7r"]
+[ext_resource type="Texture2D" uid="uid://rvjrsqhnnqa2" path="res://sprites/enemies/gibs/small_flesh.png" id="4_k5l36"]
+[ext_resource type="Texture2D" uid="uid://dlxi7x7xgbusx" path="res://sprites/enemies/gibs/whale_tail.png" id="5_e18bx"]
+[ext_resource type="Script" uid="uid://cg2xf6ds8o6hj" path="res://scripts/enemy/gib_data.gd" id="5_k5l36"]
+[ext_resource type="Texture2D" uid="uid://cnwdlyvpag82d" path="res://sprites/enemies/gibs/fat_small_chunk.png" id="6_3xmta"]
+
+[resource]
+script = ExtResource("5_k5l36")
+coins = 2
+blood_amt = 5
+blood_color_1 = Color(0.6117647, 0, 0, 1)
+blood_color_2 = Color(0.050980393, 0, 0.011764706, 1)
+floor_blood_amt = 2
+images = Array[Texture2D]([ExtResource("1_jy3q3"), ExtResource("2_3xmta"), ExtResource("3_eev7r"), ExtResource("4_k5l36"), ExtResource("5_e18bx"), ExtResource("6_3xmta")])
+img_amts = Array[int]([2, 3, 3, 3, 1, 4])
+weights = Array[float]([1.2, 1.2, 1.0, 0.8, 2.8, 0.8])
+does_rotate = Array[bool]([true, true, true, true, true, true])
+many_gibs = true
+height_multi = 4.0
+metadata/_custom_type_script = "uid://cg2xf6ds8o6hj"

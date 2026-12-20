@@ -54,6 +54,7 @@ color = Color(0.56078434, 0.56078434, 0.56078434, 1)
 
 [node name="WIP" parent="." unique_id=653630647 instance=ExtResource("6_ov6os")]
 position = Vector2(32, -96)
+Identify = Array[String](["WIP", "\"Dead [___] ahead.\""])
 
 [node name="HangingLight" parent="." unique_id=1485522281 instance=ExtResource("8_bmmbq")]
 position = Vector2(-45, -73)
