@@ -200,6 +200,7 @@ func _open_menu(value : bool) -> void:
 				menu._exit()
 
 var hide_identifier_button : bool
+var hide_reticle : bool
 
 var show_hitboxes : bool
 func _input(event):
@@ -596,6 +597,7 @@ func _save_config_data() -> void:
 	configuration.set_value("config", "music", AudioServer.get_bus_volume_linear(AudioServer.get_bus_index("Music")))
 	configuration.set_value("config", "noise", AudioServer.get_bus_volume_linear(AudioServer.get_bus_index("Noise")))
 	configuration.set_value("config", "hide_identifier", hide_identifier_button)
+	configuration.set_value("config", "hide_reticle", hide_reticle)
 	configuration.set_value("config", "character", current_chara.id.to_lower())
 	configuration.save(_get_config_path())
 func _get_default_config_data() -> void:
@@ -604,6 +606,7 @@ func _get_default_config_data() -> void:
 	current_item_index = configuration.get_value("config", "item", 0)
 	_get_config_audio_data()
 	hide_identifier_button = configuration.get_value("config", "hide_identifier", false)
+	hide_reticle = configuration.get_value("config", "hide_reticle", false)
 	var charaName = configuration.get_value("config", "character", "saturn")
 	current_chara = ResourceLoader.load("res://assets/characters/" + charaName + "_character.tres")
 	current_weapons.assign(current_chara.base_weapons)

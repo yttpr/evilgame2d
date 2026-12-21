@@ -1,0 +1,88 @@
+[gd_scene format=4 uid="uid://dx3iktfakca8f"]
+
+[ext_resource type="Script" uid="uid://dyfcvkwftq7qy" path="res://scripts/game/level.gd" id="1_fad2c"]
+[ext_resource type="AudioStream" uid="uid://dgslrkh1dywph" path="res://audio/music/ambience/leave..mp3" id="2_hckeo"]
+[ext_resource type="AudioStream" uid="uid://btbfbw1sdgtk3" path="res://audio/music/ambience/thegreatwaveoffkanagawaisnotcopyrighted.mp3" id="3_pnxjg"]
+[ext_resource type="AudioStream" uid="uid://bmo0twv4p3gdd" path="res://audio/music/ambience/what..mp3" id="4_tad3m"]
+[ext_resource type="Material" uid="uid://deaiqobly2dbe" path="res://sprites/objects/shader/unshaded_material.tres" id="5_2u5ol"]
+[ext_resource type="TileSet" uid="uid://dhm4svj5pimlu" path="res://assets/map/static_ground_tilesest.tres" id="6_r7ctv"]
+[ext_resource type="TileSet" uid="uid://dod6brs7b1yhb" path="res://assets/map/static_delta_tilesest.tres" id="7_hn8no"]
+[ext_resource type="TileSet" uid="uid://bwf7kea16rngc" path="res://assets/map/static_walls_tileset.tres" id="8_t52x0"]
+[ext_resource type="PackedScene" uid="uid://do3ontetdl2fy" path="res://assets/characters/player_character.tscn" id="9_srav5"]
+[ext_resource type="PackedScene" uid="uid://doixcjk2sjcyo" path="res://assets/objects/door.tscn" id="10_hy30e"]
+[ext_resource type="PackedScene" uid="uid://wal36xx6tlk3" path="res://assets/objects/yield.tscn" id="11_hckeo"]
+[ext_resource type="PackedScene" uid="uid://nq364y6gndhh" path="res://assets/objects/constellation_jar.tscn" id="12_pnxjg"]
+
+[node name="Level" type="Node2D" unique_id=1232676836 node_paths=PackedStringArray("canvasmodulate")]
+y_sort_enabled = true
+script = ExtResource("1_fad2c")
+canvasmodulate = NodePath("CanvasModulate")
+entries = Array[Vector2]([Vector2(576, -817)])
+songs = Array[AudioStream]([ExtResource("2_hckeo"), ExtResource("3_pnxjg"), ExtResource("4_tad3m")])
+volumes = Array[float]([0.0, -5.0, 0.0])
+water_pits = true
+
+[node name="under_layer1" type="TileMapLayer" parent="." unique_id=133627287]
+z_index = -10
+y_sort_enabled = true
+material = ExtResource("5_2u5ol")
+tile_map_data = PackedByteArray("AAAFAPP/AwAAAAAAAAAFAPT/AwAAAAAAAAAFAPX/AwAAAAAAAAAFAPb/AwAAAAAAAAAFAPf/AwAAAAAAAAAFAPj/AwAAAAAAAAAFAPn/AwAAAAAAAAAGAPP/AwAAAAAAAAAGAPT/AwAAAAAAAAAGAPX/AwAAAAAAAAAGAPb/AwAAAAAAAAAGAPf/AwAAAAAAAAAGAPj/AwAAAAAAAAAGAPn/AwAAAAAAAAAHAPP/AwAAAAAAAAAHAPT/AwAAAAAAAAAHAPX/AwAAAAAAAAAHAPb/AwAAAAAAAAAHAPf/AwAAAAAAAAAHAPj/AwAAAAAAAAAHAPn/AwAAAAAAAAAIAPP/AwAAAAAAAAAIAPT/AwAAAAAAAAAIAPX/AwAAAAAAAAAIAPb/AwAAAAAAAAAIAPf/AwAAAAAAAAAIAPj/AwAAAAAAAAAIAPn/AwAAAAAAAAAJAPP/AwAAAAAAAAAJAPT/AwAAAAAAAAAJAPX/AwAAAAAAAAAJAPb/AwAAAAAAAAAJAPf/AwAAAAAAAAAJAPj/AwAAAAAAAAAJAPn/AwAAAAAAAAAKAPP/AwAAAAAAAAAKAPT/AwAAAAAAAAAKAPX/AwAAAAAAAAAKAPb/AwAAAAAAAAAKAPf/AwAAAAAAAAAKAPj/AwAAAAAAAAAKAPn/AwAAAAAAAAALAPP/AwAAAAAAAAALAPT/AwAAAAAAAAALAPX/AwAAAAAAAAALAPb/AwAAAAAAAAALAPf/AwAAAAAAAAALAPj/AwAAAAAAAAALAPn/AwAAAAAAAAAMAPP/AwAAAAAAAAAMAPT/AwAAAAAAAAAMAPX/AwAAAAAAAAAMAPb/AwAAAAAAAAAMAPf/AwAAAAAAAAAMAPj/AwAAAAAAAAAMAPn/AwAAAAAAAAANAPb/AwAAAAAAAAA=")
+tile_set = ExtResource("6_r7ctv")
+physics_quadrant_size = 64
+
+[node name="under_layer2" type="TileMapLayer" parent="." unique_id=10257468]
+z_index = -8
+y_sort_enabled = true
+tile_set = ExtResource("6_r7ctv")
+physics_quadrant_size = 64
+
+[node name="walking_layer" type="TileMapLayer" parent="." unique_id=1797222288]
+z_index = -5
+y_sort_enabled = true
+tile_map_data = PackedByteArray("AAAFAPP/AQAAAAAAAAAFAPT/AQAAAAAAAAAFAPX/AQAAAAEAAAAFAPb/AQAAAAEAAAAFAPf/AQAAAAAAAAAFAPj/AQAAAAAAAAAFAPn/AQAAAAAAAAAGAPP/AQAAAAAAAAAGAPT/AQAAAAAAAAAGAPX/AQAAAAAAAAAGAPb/AQAAAAAAAAAGAPf/AQAAAAAAAAAGAPj/AQAAAAAAAAAGAPn/AQAAAAAAAAAHAPP/AQAAAAAAAAAHAPT/AQAAAAAAAAAHAPX/AQAAAAAAAAAHAPb/AQAAAAAAAAAHAPf/AQAAAAAAAAAHAPj/AQAAAAAAAAAHAPn/AQAAAAAAAAAIAPP/AQAAAAAAAAAIAPT/AQAAAAAAAAAIAPX/AQAAAAAAAAAIAPb/AQAAAAAAAAAIAPf/AQAAAAAAAAAIAPj/AQAAAAAAAAAIAPn/AQAAAAAAAAAJAPP/AQAAAAAAAAAJAPT/AQAAAAAAAAAJAPX/AQAAAAAAAAAJAPb/AQAAAAAAAAAJAPf/AQAAAAAAAAAJAPj/AQAAAAAAAAAJAPn/AQAAAAAAAAAKAPP/AQAAAAAAAAAKAPT/AQAAAAAAAAAKAPX/AQAAAAAAAAAKAPb/AQAAAAAAAAAKAPf/AQAAAAAAAAAKAPj/AQAAAAAAAAAKAPn/AQAAAAAAAAALAPP/AQAAAAAAAAALAPT/AQAAAAAAAAALAPX/AQAAAAAAAAALAPb/AQAAAAAAAAALAPf/AQAAAAAAAAALAPj/AQAAAAAAAAALAPn/AQAAAAAAAAAMAPP/AQAAAAAAAAAMAPT/AQAAAAAAAAAMAPX/AQAAAAEAAAAMAPb/AQAAAAAAAAAMAPf/AQAAAAAAAAAMAPj/AQAAAAAAAAAMAPn/AQAAAAAAAAAEAPL/AQACAAAAAAAEAPP/AQACAAAAAAAEAPT/AQACAAAAAAAEAPX/AQACAAAAAAAEAPb/AQACAAAAAAAEAPf/AQACAAAAAAAEAPj/AQACAAAAAAAEAPn/AQACAAAAAAAFAPL/AQACAAAAAAAGAPL/AQACAAAAAAAHAPL/AQACAAAAAAAIAPL/AQACAAAAAAAJAPL/AQACAAAAAAAKAPL/AQACAAAAAAALAPL/AQACAAAAAAAMAPL/AQACAAAAAAANAPL/AQACAAAAAAANAPP/AQACAAAAAAANAPT/AQACAAAAAAANAPX/AQACAAAAAAANAPb/AQAAAAAAAAANAPf/AQACAAAAAAANAPj/AQACAAAAAAANAPn/AQACAAAAAAAEAPr/AQACAAAAAAAFAPr/AQACAAAAAAAGAPr/AQACAAAAAAAHAPr/AQACAAAAAAAIAPr/AQACAAAAAAAJAPr/AQACAAAAAAAKAPr/AQACAAAAAAALAPr/AQACAAAAAAAMAPr/AQACAAAAAAANAPr/AQACAAAAAAAOAPb/AQABAAAAAAA=")
+tile_set = ExtResource("6_r7ctv")
+physics_quadrant_size = 64
+
+[node name="decoration_layer" type="TileMapLayer" parent="." unique_id=1232708616]
+y_sort_enabled = true
+material = ExtResource("5_2u5ol")
+tile_map_data = PackedByteArray("AAAEAPr/BAAAAAAAAAAFAPr/BAAAAAAAAAAGAPr/BAAAAAAAAAAHAPr/BAAAAAAAAAAIAPr/BAAAAAAAAAAJAPr/BAAAAAAAAAAKAPr/BAAAAAAAAAALAPr/BAAAAAAAAAAMAPr/BAAAAAAAAAANAPr/BAAAAAAAAAAFAPL/BAAAAAAAAAAGAPL/BAAAAAAAAAAHAPL/BAAAAAAAAAAIAPL/BAAAAAAAAAAJAPL/BAAAAAAAAAAKAPL/BAAAAAAAAAALAPL/BAAAAAAAAAAMAPL/BAAAAAAAAAAFAPH/AwAAAAAAAAAGAPH/AwAAAAAAAAAHAPH/AwAAAAAAAAAIAPH/AwAAAAAAAAAJAPH/AwAAAAAAAAAKAPH/AwAAAAAAAAALAPH/AwAAAAAAAAAMAPH/AwAAAAAAAAAEAPn/AwAAAAAAAAAFAPn/AwAAAAAAAAAGAPn/AwAAAAAAAAAHAPn/AwAAAAAAAAAIAPn/AwAAAAAAAAAJAPn/AwAAAAAAAAAKAPn/AwAAAAAAAAALAPn/AwAAAAAAAAAMAPn/AwAAAAAAAAANAPn/AwAAAAAAAAAEAPj/BAAAAAAAAQAFAPj/BAAAAAAAAQAGAPj/BAAAAAAAAQAHAPj/BAAAAAAAAQAIAPj/BAAAAAAAAQAJAPj/BAAAAAAAAQAKAPj/BAAAAAAAAQALAPj/BAAAAAAAAQAMAPj/BAAAAAAAAQANAPj/BAAAAAAAAQAEAPP/BAAAAAAAAQAEAPT/BAAAAAAAAQAEAPX/BAAAAAAAAQAEAPb/BAAAAAAAAQAEAPf/BAAAAAAAAQANAPL/BAAAAAAAAQANAPP/BAAAAAAAAQANAPT/AwAAAAAAAAANAPX/BAAAAAAAAAANAPb/BAAAAAAAAQANAPf/BAAAAAAAAQANAPD/BAAAAAAAAQANAPH/BAAAAAAAAQAEAPD/BAAAAAAAAQAFAPD/BAAAAAAAAQAGAPD/BAAAAAAAAQAHAPD/BAAAAAAAAQAIAPD/BAAAAAAAAQAJAPD/BAAAAAAAAQAKAPD/BAAAAAAAAQALAPD/BAAAAAAAAQAMAPD/BAAAAAAAAQAEAPH/BAAAAAAAAQAEAPL/BAAAAAAAAQA=")
+tile_set = ExtResource("7_hn8no")
+physics_quadrant_size = 64
+
+[node name="display_layer" type="TileMapLayer" parent="." unique_id=1468246740]
+light_mask = 4
+y_sort_enabled = true
+tile_map_data = PackedByteArray("AAAEAPD/AwADAAAAAAANAPD/AwAPAAAAAAANAPj/AwAIAAIAAAAEAPj/AwAKAAIAAAAFAPj/AwAHAAIAAAAGAPj/AwAHAAIAAAAHAPj/AwAHAAIAAAAIAPj/AwAHAAIAAAAJAPj/AwAHAAIAAAAKAPj/AwAHAAIAAAALAPj/AwAHAAIAAAAMAPj/AwAHAAIAAAAFAPD/AwAHAAIAAAAGAPD/AwAHAAIAAAAHAPD/AwAHAAIAAAAIAPD/AwAHAAIAAAAJAPD/AwAHAAIAAAAKAPD/AwAHAAIAAAALAPD/AwAHAAIAAAAMAPD/AwAHAAIAAAAEAPH/AwADAAEAAAAEAPL/AwADAAEAAAAEAPP/AwADAAEAAAAEAPT/AwADAAEAAAAEAPX/AwADAAEAAAAEAPb/AwADAAEAAAAEAPf/AwADAAEAAAANAPH/AwADAAEAAAANAPL/AwADAAEAAAANAPP/AwADAAIAAAANAPX/AwADAAMAAAANAPb/AwADAAEAAAANAPf/AwADAAEAAAAFAPL/AwAAAAMAAAAMAPL/AwACAAMAAAAGAPL/AwABAAMAAAAHAPL/AwABAAMAAAAIAPL/AwABAAMAAAAJAPL/AwABAAMAAAAKAPL/AwABAAMAAAALAPL/AwABAAMAAAAEAPr/AwAAAAMAAAANAPr/AwACAAMAAAAFAPr/AwABAAMAAAAGAPr/AwABAAMAAAAHAPr/AwABAAMAAAAIAPr/AwABAAMAAAAJAPr/AwABAAMAAAAKAPr/AwABAAMAAAALAPr/AwABAAMAAAAMAPr/AwABAAMAAAA=")
+tile_set = ExtResource("8_t52x0")
+physics_quadrant_size = 64
+
+[node name="display_layer2_fuckup" type="TileMapLayer" parent="." unique_id=2056364257]
+light_mask = 4
+y_sort_enabled = true
+tile_map_data = PackedByteArray("AAANAPX/AwAIAAAAAAA=")
+tile_set = ExtResource("8_t52x0")
+physics_quadrant_size = 64
+
+[node name="PlayerCharacter" parent="." unique_id=1327791293 instance=ExtResource("9_srav5")]
+position = Vector2(-286, -32)
+
+[node name="CanvasModulate" type="CanvasModulate" parent="." unique_id=503539911]
+visible = false
+color = Color(0.4117647, 0.4117647, 0.4117647, 1)
+
+[node name="Door" parent="." unique_id=238143390 instance=ExtResource("10_hy30e")]
+position = Vector2(576, -832)
+room = "res://assets/levels/level1/dark_corridor/darkworld/dark_shore/static/static_main/static_main.tscn"
+spawn_pos = 5
+
+[node name="WIP" parent="." unique_id=653630647 instance=ExtResource("11_hckeo")]
+position = Vector2(800, -672)
+
+[node name="Jar" parent="." unique_id=856439910 instance=ExtResource("12_pnxjg")]
+position = Vector2(352, -672)
+killed_id = "staticsuroomwestcoins1"
+
+[node name="Jar2" parent="." unique_id=443843320 instance=ExtResource("12_pnxjg")]
+position = Vector2(352, -608)
+killed_id = "staticsubroomwestcoisn2"

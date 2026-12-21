@@ -3,10 +3,11 @@
 [ext_resource type="PackedScene" uid="uid://dlhqs4ccw2rma" path="res://assets/enemies/smile.tscn" id="1_5v6gg"]
 [ext_resource type="PackedScene" uid="uid://15t7572ekb3w" path="res://assets/enemies/immortal_figures.tscn" id="2_os4ke"]
 [ext_resource type="PackedScene" uid="uid://d1dgd70k548fj" path="res://assets/enemies/whale.tscn" id="3_r05ng"]
+[ext_resource type="PackedScene" uid="uid://dx4wxw28dgvet" path="res://assets/enemies/blackstar_2.tscn" id="4_os4ke"]
 [ext_resource type="Script" uid="uid://b1js8q00adevy" path="res://scripts/enemy/spawn_list.gd" id="9_21hmn"]
 
 [resource]
 script = ExtResource("9_21hmn")
-Enemies = Array[PackedScene]([ExtResource("1_5v6gg"), ExtResource("2_os4ke"), ExtResource("3_r05ng")])
-Weights = Array[int]([2, 4, 3])
+Enemies = Array[PackedScene]([ExtResource("1_5v6gg"), ExtResource("2_os4ke"), ExtResource("3_r05ng"), ExtResource("4_os4ke")])
+Weights = Array[int]([2, 3, 1, 1])
 metadata/_custom_type_script = "uid://b1js8q00adevy"

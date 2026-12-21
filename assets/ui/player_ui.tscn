@@ -8,6 +8,9 @@
 [ext_resource type="PackedScene" uid="uid://dybvlgu6ut326" path="res://assets/ui/consolecommands.tscn" id="6_ghacf"]
 [ext_resource type="PackedScene" uid="uid://ccjuukg8jjf1s" path="res://assets/ui/item_display.tscn" id="6_u305o"]
 [ext_resource type="PackedScene" uid="uid://ds1qj1eqiwird" path="res://assets/ui/Identifier_Mouse.tscn" id="7_8nyac"]
+[ext_resource type="Material" uid="uid://deaiqobly2dbe" path="res://sprites/objects/shader/unshaded_material.tres" id="9_qcvoj"]
+[ext_resource type="Texture2D" uid="uid://br75if4vlhdg5" path="res://sprites/ui/reticle_icon.png" id="10_qv7ek"]
+[ext_resource type="Script" uid="uid://d3l7uesitbebm" path="res://scripts/player/reticle_script.gd" id="11_hs0qo"]
 
 [node name="PlayerUi" type="Node2D" unique_id=433024491 node_paths=PackedStringArray("Health", "Ammo", "Weapons", "Coins", "Items", "identifier", "topright", "bottomleft")]
 z_index = 8
@@ -55,3 +58,15 @@ position = Vector2(906, 119)
 
 [node name="bottom_left_bound" type="Node2D" parent="BoundsHolder" unique_id=1794074131]
 position = Vector2(249, 634)
+
+[node name="AimReticle" type="Sprite2D" parent="." unique_id=219192198 node_paths=PackedStringArray("identifier")]
+self_modulate = Color(1, 1, 0, 1)
+z_index = 28
+material = ExtResource("9_qcvoj")
+position = Vector2(558, 288)
+scale = Vector2(0.3, 0.3)
+texture = ExtResource("10_qv7ek")
+script = ExtResource("11_hs0qo")
+rotate_rate = 4.0
+identifier = NodePath("../IdentifierMouse")
+metadata/_custom_type_script = "uid://d3l7uesitbebm"

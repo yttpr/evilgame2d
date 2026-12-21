@@ -150,8 +150,8 @@ script = ExtResource("16_homtu")
 movable = NodePath("..")
 delay = 0.5
 distance = 50.0
-room = "res://assets/levels/level1/dark_corridor/darkworld/dark_shore/static/static_entrance.tscn"
-spawn_locs = Array[int]([0])
+room = "res://assets/levels/level1/dark_corridor/darkworld/dark_shore/static/static_main/static_evil.tscn"
+spawn_locs = Array[int]([0, 1, 2, 3])
 zoom_rate = 60.0
 metadata/_custom_type_script = "uid://cwqa50ul7f6m4"
 

@@ -14,7 +14,11 @@ func _shortest_rotation(ang : float) -> float:
 			new_ang += 360
 	return new_ang
 
+@export var require_LOS : bool = false
 func _check_look_at() -> bool:
+	if require_LOS and !_can_target(Manager.Player):
+		return false
+	
 	var mouse_rot = rad_to_deg(Manager.Player.global_position.direction_to(to_global(get_local_mouse_position())).angle())
 	var self_rot = rad_to_deg(Manager.Player.global_position.direction_to(self.global_position).angle())
 	

@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://dlhqs4ccw2rma"]
 
 [ext_resource type="Script" uid="uid://r4tnof8jady5" path="res://scripts/player/base_body.gd" id="1_qepii"]
-[ext_resource type="Resource" uid="uid://cv6wy2m867yk2" path="res://assets/enemies/gibs/reckoner_gibs.tres" id="2_vo3si"]
+[ext_resource type="Resource" uid="uid://cn7lslerwsk4k" path="res://assets/enemies/gibs/smile_gibs.tres" id="2_xa8aq"]
 [ext_resource type="AudioStream" uid="uid://cjlf4se8vlp4n" path="res://audio/noise/enemies/smile_hit.wav" id="3_qepii"]
 [ext_resource type="Texture2D" uid="uid://cjv1v6kdwcs47" path="res://sprites/enemies/EvilGame2D_smile_WIP.png" id="4_qepii"]
 [ext_resource type="Script" uid="uid://c8vv5ekfq0ng4" path="res://scripts/player/player_animator.gd" id="5_0g6tf"]
@@ -32,7 +32,7 @@ sprites = NodePath("image")
 HP = 16
 healthtype = "Cos"
 points = 10
-gibs = ExtResource("2_vo3si")
+gibs = ExtResource("2_xa8aq")
 hit_sound = ExtResource("3_qepii")
 hit_mod = 6.0
 marker = NodePath("marker_holder/marker")
@@ -50,6 +50,7 @@ hframes = 8
 script = ExtResource("5_0g6tf")
 body = NodePath("..")
 hitbox = NodePath("../hitbox")
+make_footstep = false
 footstep = ExtResource("6_vjt3t")
 audio = NodePath("AudioStreamPlayer2D")
 step_change = 1.2
@@ -90,6 +91,7 @@ texture = ExtResource("11_gdas5")
 script = ExtResource("12_jw87t")
 look_degrees = 5.0
 near_multiplier = 3.0
+require_LOS = true
 scare_time = 0.1
 sprite = NodePath("../image")
 afterimage_time = 0.12

@@ -77,6 +77,8 @@ func _get_weapon() -> void:
 		for item in pool.unlocks:
 			if Manager._check_save_bool(item.id):
 				list.append(item)
+		if include_starters:
+			list.append_array(pool.starters)
 	weapon = list[randi_range(0, list.size() - 1)]
 	if !save_only_taken:
 		Manager._set_run_bool(weapon.id, true)

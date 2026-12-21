@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://dugbtyvypu8e0"]
 
 [ext_resource type="Script" uid="uid://clao3q81tdtw7" path="res://scripts/weapons/homing_projectile.gd" id="1_evth3"]
-[ext_resource type="AudioStream" uid="uid://cnqcj6kfy74ie" path="res://audio/noise/weapon/magic_long.ogg" id="2_hwj3w"]
+[ext_resource type="AudioStream" uid="uid://md8lid3lyns1" path="res://audio/noise/weapon/magic_soon.wav" id="2_evth3"]
 [ext_resource type="Material" uid="uid://deaiqobly2dbe" path="res://sprites/objects/shader/unshaded_material.tres" id="3_lhtpp"]
 [ext_resource type="Texture2D" uid="uid://cb84bncyn78jh" path="res://sprites/weapons/projectiles/nail_bullet.png" id="4_evth3"]
 [ext_resource type="Texture2D" uid="uid://blxpea2757o0n" path="res://sprites/weapons/projectiles/outlines/nail_bullet_outline.png" id="5_hwj3w"]
@@ -25,8 +25,8 @@ radius = 12.0
 by_lifetime = true
 lifetime = 5.0
 tracer_width = 12.0
-shot_sound = ExtResource("2_hwj3w")
-audio_mod = 10.0
+shot_sound = ExtResource("2_evth3")
+audio_mod = 7.0
 make_gibs = true
 death_quote = Array[String](["\"Welcome home.\""])
 

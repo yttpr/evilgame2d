@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="ItemPoolData" format=3 uid="uid://dw0jrshskowks"]
+
+[ext_resource type="Script" uid="uid://dpfdpn0uv0xmi" path="res://scripts/items/item_data.gd" id="1_tqtk4"]
+[ext_resource type="Resource" uid="uid://mep56pp1iy2m" path="res://assets/items/healpot.tres" id="2_vbbbf"]
+[ext_resource type="Script" uid="uid://wit6uv4lanen" path="res://scripts/items/itempooldata.gd" id="5_6e7vt"]
+
+[resource]
+script = ExtResource("5_6e7vt")
+base_pool = Array[ExtResource("1_tqtk4")]([ExtResource("2_vbbbf")])
+metadata/_custom_type_script = "uid://wit6uv4lanen"
