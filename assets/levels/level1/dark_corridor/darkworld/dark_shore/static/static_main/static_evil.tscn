@@ -209,159 +209,211 @@ Identify = Array[String](["DON'T LOOK AT THEM"])
 
 [node name="Jar" parent="." unique_id=1908074879 instance=ExtResource("14_0adrt")]
 position = Vector2(-480, -1504)
+killed_id = "staticsecretevilworld@_"
 
 [node name="Jar2" parent="." unique_id=141519466 instance=ExtResource("14_0adrt")]
 position = Vector2(-416, -1504)
+killed_id = "staticsecretevilworld@_"
 
 [node name="Jar3" parent="." unique_id=1228756794 instance=ExtResource("14_0adrt")]
 position = Vector2(-352, -1504)
+killed_id = "staticsecretevilworld@_"
 
 [node name="Jar4" parent="." unique_id=2106086575 instance=ExtResource("14_0adrt")]
 position = Vector2(-288, -1504)
+killed_id = "staticsecretevilworld@_"
 
 [node name="Jar5" parent="." unique_id=1300294087 instance=ExtResource("14_0adrt")]
 position = Vector2(-224, -1504)
+killed_id = "staticsecretevilworld@_"
 
 [node name="Jar6" parent="." unique_id=415047724 instance=ExtResource("14_0adrt")]
 position = Vector2(-160, -1504)
+killed_id = "staticsecretevilworld@_"
 
 [node name="Jar7" parent="." unique_id=979175152 instance=ExtResource("14_0adrt")]
 position = Vector2(-96, -1504)
+killed_id = "staticsecretevilworld@_"
 
 [node name="Jar8" parent="." unique_id=156294544 instance=ExtResource("14_0adrt")]
 position = Vector2(-32, -1504)
+killed_id = "staticsecretevilworld@_"
 
 [node name="Jar9" parent="." unique_id=1189431455 instance=ExtResource("14_0adrt")]
 position = Vector2(32, -1504)
+killed_id = "staticsecretevilworld@_"
 
 [node name="Jar10" parent="." unique_id=803982778 instance=ExtResource("14_0adrt")]
 position = Vector2(96, -1504)
+killed_id = "staticsecretevilworld@_"
 
 [node name="Jar11" parent="." unique_id=1825007289 instance=ExtResource("14_0adrt")]
 position = Vector2(160, -1504)
+killed_id = "staticsecretevilworld@_"
 
 [node name="Jar12" parent="." unique_id=294416051 instance=ExtResource("14_0adrt")]
 position = Vector2(224, -1504)
+killed_id = "staticsecretevilworld@_"
 
 [node name="Jar13" parent="." unique_id=519206372 instance=ExtResource("14_0adrt")]
 position = Vector2(288, -1504)
+killed_id = "staticsecretevilworld@_"
 
 [node name="Jar14" parent="." unique_id=1674447196 instance=ExtResource("14_0adrt")]
 position = Vector2(352, -1504)
+killed_id = "staticsecretevilworld@_"
 
 [node name="Jar15" parent="." unique_id=1025393457 instance=ExtResource("14_0adrt")]
 position = Vector2(1632, -416)
+killed_id = "staticsecretevilworld@_"
 
 [node name="Jar16" parent="." unique_id=1721818892 instance=ExtResource("14_0adrt")]
 position = Vector2(1632, -352)
+killed_id = "staticsecretevilworld@_"
 
 [node name="Jar17" parent="." unique_id=2066580559 instance=ExtResource("14_0adrt")]
 position = Vector2(1632, -288)
+killed_id = "staticsecretevilworld@_"
 
 [node name="Jar18" parent="." unique_id=318206799 instance=ExtResource("14_0adrt")]
 position = Vector2(1632, -224)
+killed_id = "staticsecretevilworld@_"
 
 [node name="Jar19" parent="." unique_id=550159168 instance=ExtResource("14_0adrt")]
 position = Vector2(1632, -160)
+killed_id = "staticsecretevilworld@_"
 
 [node name="Jar20" parent="." unique_id=2120372968 instance=ExtResource("14_0adrt")]
 position = Vector2(1632, -96)
+killed_id = "staticsecretevilworld@_"
 
 [node name="Jar21" parent="." unique_id=540506761 instance=ExtResource("14_0adrt")]
 position = Vector2(1632, -32)
+killed_id = "staticsecretevilworld@_"
 
 [node name="Jar22" parent="." unique_id=755910714 instance=ExtResource("14_0adrt")]
 position = Vector2(1632, 32)
+killed_id = "staticsecretevilworld@_"
 
 [node name="Jar23" parent="." unique_id=1564954698 instance=ExtResource("14_0adrt")]
 position = Vector2(1632, 288)
+killed_id = "staticsecretevilworld@_"
 
 [node name="Jar24" parent="." unique_id=987143422 instance=ExtResource("14_0adrt")]
 position = Vector2(1632, 224)
+killed_id = "staticsecretevilworld@_"
 
 [node name="Jar25" parent="." unique_id=1660975575 instance=ExtResource("14_0adrt")]
 position = Vector2(1632, 96)
+killed_id = "staticsecretevilworld@_"
 
 [node name="Jar26" parent="." unique_id=623560862 instance=ExtResource("14_0adrt")]
 position = Vector2(1632, 160)
+killed_id = "staticsecretevilworld@_"
 
 [node name="Jar27" parent="." unique_id=521724158 instance=ExtResource("14_0adrt")]
 position = Vector2(352, 1632)
+killed_id = "staticsecretevilworld@_"
 
 [node name="Jar28" parent="." unique_id=679784038 instance=ExtResource("14_0adrt")]
 position = Vector2(288, 1632)
+killed_id = "staticsecretevilworld@_"
 
 [node name="Jar29" parent="." unique_id=1083654610 instance=ExtResource("14_0adrt")]
 position = Vector2(224, 1632)
+killed_id = "staticsecretevilworld@_"
 
 [node name="Jar30" parent="." unique_id=1755429068 instance=ExtResource("14_0adrt")]
 position = Vector2(160, 1632)
+killed_id = "staticsecretevilworld@_"
 
 [node name="Jar31" parent="." unique_id=1542337338 instance=ExtResource("14_0adrt")]
 position = Vector2(96, 1632)
+killed_id = "staticsecretevilworld@_"
 
 [node name="Jar32" parent="." unique_id=414848614 instance=ExtResource("14_0adrt")]
 position = Vector2(32, 1632)
+killed_id = "staticsecretevilworld@_"
 
 [node name="Jar33" parent="." unique_id=1010135408 instance=ExtResource("14_0adrt")]
 position = Vector2(-32, 1632)
+killed_id = "staticsecretevilworld@_"
 
 [node name="Jar34" parent="." unique_id=684917555 instance=ExtResource("14_0adrt")]
 position = Vector2(-96, 1632)
+killed_id = "staticsecretevilworld@_"
 
 [node name="Jar35" parent="." unique_id=1218635680 instance=ExtResource("14_0adrt")]
 position = Vector2(-160, 1632)
+killed_id = "staticsecretevilworld@_"
 
 [node name="Jar36" parent="." unique_id=1622213998 instance=ExtResource("14_0adrt")]
 position = Vector2(-224, 1632)
+killed_id = "staticsecretevilworld@_"
 
 [node name="Jar37" parent="." unique_id=241065611 instance=ExtResource("14_0adrt")]
 position = Vector2(-288, 1632)
+killed_id = "staticsecretevilworld@_"
 
 [node name="Jar38" parent="." unique_id=335895968 instance=ExtResource("14_0adrt")]
 position = Vector2(-352, 1632)
+killed_id = "staticsecretevilworld@_"
 
 [node name="Jar39" parent="." unique_id=1035765024 instance=ExtResource("14_0adrt")]
 position = Vector2(-2080, 352)
+killed_id = "staticsecretevilworld@_"
 
 [node name="Jar40" parent="." unique_id=1461694481 instance=ExtResource("14_0adrt")]
 position = Vector2(-2080, -480)
+killed_id = "staticsecretevilworld@_"
 
 [node name="Jar41" parent="." unique_id=423997047 instance=ExtResource("14_0adrt")]
 position = Vector2(-2080, -416)
+killed_id = "staticsecretevilworld@_"
 
 [node name="Jar42" parent="." unique_id=1269249990 instance=ExtResource("14_0adrt")]
 position = Vector2(-2080, -352)
+killed_id = "staticsecretevilworld@_"
 
 [node name="Jar43" parent="." unique_id=2028184838 instance=ExtResource("14_0adrt")]
 position = Vector2(-2080, -288)
+killed_id = "staticsecretevilworld@_"
 
 [node name="Jar44" parent="." unique_id=609136 instance=ExtResource("14_0adrt")]
 position = Vector2(-2080, -224)
+killed_id = "staticsecretevilworld@_"
 
 [node name="Jar45" parent="." unique_id=1636961116 instance=ExtResource("14_0adrt")]
 position = Vector2(-2080, -160)
+killed_id = "staticsecretevilworld@_"
 
 [node name="Jar46" parent="." unique_id=1490570865 instance=ExtResource("14_0adrt")]
 position = Vector2(-2080, -96)
+killed_id = "staticsecretevilworld@_"
 
 [node name="Jar47" parent="." unique_id=1461786166 instance=ExtResource("14_0adrt")]
 position = Vector2(-2080, -32)
+killed_id = "staticsecretevilworld@_"
 
 [node name="Jar48" parent="." unique_id=2104592612 instance=ExtResource("14_0adrt")]
 position = Vector2(-2080, 32)
+killed_id = "staticsecretevilworld@_"
 
 [node name="Jar49" parent="." unique_id=1039407869 instance=ExtResource("14_0adrt")]
 position = Vector2(-2080, 96)
+killed_id = "staticsecretevilworld@_"
 
 [node name="Jar50" parent="." unique_id=828485978 instance=ExtResource("14_0adrt")]
 position = Vector2(-2080, 160)
+killed_id = "staticsecretevilworld@_"
 
 [node name="Jar51" parent="." unique_id=1264931794 instance=ExtResource("14_0adrt")]
 position = Vector2(-2080, 224)
+killed_id = "staticsecretevilworld@_"
 
 [node name="Jar52" parent="." unique_id=1797937593 instance=ExtResource("14_0adrt")]
 position = Vector2(-2080, 288)
+killed_id = "staticsecretevilworld@_"
 
 [node name="HangingLight" parent="." unique_id=1485522281 instance=ExtResource("15_cs4as")]
 position = Vector2(-553, 138)

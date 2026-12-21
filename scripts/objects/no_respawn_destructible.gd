@@ -8,6 +8,8 @@ extends BaseDestructible
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
+	if killed_id.contains("@"):
+		killed_id += self.name + "_ConstellationJarTempName"
 	if killed_id == "":
 		killed_id = Manager.current_scene + self.name + "_ConstellationJarTempName";
 		#print(killed_id)
