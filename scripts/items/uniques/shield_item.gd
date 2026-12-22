@@ -11,7 +11,7 @@ func _pass(parameter : String, input : Variant, args : Variant, caller : Node2D)
 		Manager._play_oneshot(Manager.Player.global_position, ResourceLoader.load("res://audio/noise/ui/ui_block.wav"), 6.0)
 		for i in args.amt:
 			_make_shield()
-		
+		handler._display_passive(slot_index, 0.5)
 		_process_cost()
 		return false
 	

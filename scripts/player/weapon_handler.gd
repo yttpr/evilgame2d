@@ -67,9 +67,13 @@ func _set_melee(enabled : bool, length : float) -> void:
 	melee_line.shape.b.x = length
 	melee_draw.scale.x = (length + 59.0) / 32.0
 	melee_collider.visible = enabled
-	melee_collider.damage_amt = weapons[gun_index].damage_amt
-	melee_collider.damage_type = weapons[gun_index].damage_type
-	melee_collider.inertia = Vector2(weapons[gun_index].knockback, 0)
+	if !enabled:
+		return
+	Player.items._check_items("ResetMelee", null, weapons[gun_index], self)
+	melee_collider.damage_amt = ceili(Player.items._check_items("SetDmgAmt", weapons[gun_index].damage_amt, weapons[gun_index], self))
+	melee_collider.damage_type = Player.items._check_items("SetDmgType", weapons[gun_index].damage_type, weapons[gun_index], self)
+	melee_collider.inertia = Vector2(Player.items._check_items("SetDmgKnockback", weapons[gun_index].knockback, weapons[gun_index], self), 0)
+	melee_collider.damage_source = "Player_Melee" + str(Player.items._check_items("SetSourceMod", "", weapons[gun_index], self))
 
 func _set_data(data : WeaponData) -> void:
 	weapon.texture = data.weapon_img
@@ -223,6 +227,8 @@ func _shoot() -> void:
 	if do_charge and chargeup_sound:
 		charge_audio.stop()
 	
+	Player.items._check_items("BeforeShoot", null, weapons[gun_index], self)
+	
 	var proj : BasicProjectile = bullet.instantiate()
 	Manager._get_world().add_child(proj)
 	var damage = ceili(Player.items._check_items("GetDmgAmt", dmg_amt, weapons[gun_index], self))
@@ -233,7 +239,8 @@ func _shoot() -> void:
 	var dir = pointer.global_position.direction_to(mouse)
 	if weapon.global_position.distance_to(mouse) < weapon.global_position.distance_to(pointer.global_position):
 		dir = weapon.global_position.direction_to(mouse)
-	proj._set_collision(source_name, Manager.collision_walls, Player.Hitbox)
+	var source_modified = source_name + str(Player.items._check_items("GetSourceMod", "", weapons[gun_index], self))
+	proj._set_collision(source_modified, Manager.collision_walls, Player.Hitbox)
 	proj.pierce_amt = pierce_amt
 	proj.y_change = _get_offset()
 	var loc = pointer.global_position
@@ -264,6 +271,8 @@ func _ready() -> void:
 	mouse_down = false
 	if Manager.current_gun_index >= 0:
 		gun_index = Manager.current_gun_index
+	else:
+		Manager.current_gun_index = gun_index
 	if Manager.current_weapons.size() > 0:
 		weapons.assign(Manager.current_weapons)
 	Player.ui.Weapons._set_weapons_data(weapons)
@@ -356,9 +365,11 @@ func _silent_end_reload() -> void:
 	Player.ui.Ammo._set_loaded_amt(current_clip)
 	Player.ui.Weapons._set_reloading(false)
 func _update_color() -> void:
-	if damage_type == "Sin":
+	var type = Player.items._check_items("SetWeaponType", damage_type, weapons[gun_index], Player)
+	
+	if type == "Sin":
 		aim_color = Manager.sin_color
-	elif damage_type == "Cos":
+	elif type == "Cos":
 		aim_color = Manager.cos_color
 	else:
 		aim_color = Color.YELLOW
@@ -401,6 +412,16 @@ func _process(delta: float) -> void:
 		_set_reload(true)
 	
 	var mouse = to_global(get_local_mouse_position())
+	
+	#reset melee
+	if last_mouse_pos.distance_to(mouse) <= 1:
+		if ready_reset:
+			_reset_melee()
+			ready_reset = false
+	else:
+		ready_reset = true
+	last_mouse_pos = mouse
+	
 	#var ori = Vector2.ZERO
 	#if weapon.global_position.distance_to(mouse) < weapon.global_position.distance_to(pointer.global_position):
 		#ori = pointer.global_position - weapon.global_position
@@ -487,3 +508,14 @@ func _sub_mouse_loc(location : Vector2) -> Vector2:
 
 func _set_vector_magnitude(vector : Vector2, origin : Vector2, length : float) -> Vector2:
 	return origin.direction_to(vector) * length
+
+#reset melee
+func _reset_melee() -> void:
+	_set_melee(weapons[gun_index].melee, weapons[gun_index].melee_range)
+	ready_reset = false
+
+var ready_reset : bool
+var last_mouse_pos : Vector2
+
+func _melee_hit_made(amt : int, args : Variant) -> void:
+	Player.items._check_items("MeleeHitMade", amt, args, self)

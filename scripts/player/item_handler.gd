@@ -39,6 +39,8 @@ func _check_items(parameter : String, input : Variant, special = null, caller = 
 		if !item:
 			continue
 		hold = item._pass(parameter, hold, special, caller)
+	if active:
+		hold = active._pass(parameter, hold, special, caller)
 	return hold
 
 func _set_item(index : int, data : ItemData) -> void:
@@ -80,6 +82,7 @@ func _set_item(index : int, data : ItemData) -> void:
 		active.slot_index = -1
 		active.addition_mod = data.addition_mod
 		active.multi_mod = data.multi_mod
+		active.trigger_displays = data.trigger_displays
 		active.inert = data.inert
 		active._initialize()
 	else:
@@ -107,6 +110,7 @@ func _set_item(index : int, data : ItemData) -> void:
 		passives[index].slot_index = index
 		passives[index].addition_mod = data.addition_mod
 		passives[index].multi_mod = data.multi_mod
+		passives[index].trigger_displays = data.trigger_displays
 		passives[index].inert = data.inert
 		passives[index]._initialize()
 	_set_items()
@@ -122,6 +126,7 @@ func _input(event: InputEvent) -> void:
 		
 		if mouse_down and active:
 			active._try_perform_active()
+			_display_active(true)
 	
 	if event is InputEventKey and event.pressed and event.keycode == KEY_SHIFT:
 		_change_selected_passive()
@@ -173,8 +178,13 @@ func _process(delta: float) -> void:
 				_point_active()
 			else:
 				_update_selected_passive()
+	if active and active.data and active.data.continuous:
+		_display_active(mouse_down)
 
-
+func _display_active(enabled : bool = true) -> void:
+	Player.ui.Items._highlight_active(enabled)
+func _display_passive(id : int, amt : float = 2.0, go_max : bool = true) -> void:
+	Player.ui.Items._highlight_passive(id, amt, go_max)
 
 func _get_items() -> void:
 	_set_item(-1, Manager.current_active)

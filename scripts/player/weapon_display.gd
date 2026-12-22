@@ -28,13 +28,17 @@ func _set_weapons_data(datas : Array[WeaponData]) -> void:
 			img.position.x += offset
 			displays.append(img)
 		
-		if datas[i].damage_type == "Sin":
+		var damagetype = datas[i].damage_type
+		if Manager.Player and Manager.Player.items:
+			damagetype = Manager.Player.items._check_items("SetWeaponType", damagetype, datas[i], Manager.Player)
+		
+		if damagetype == "Sin":
 			displays[i].frame.modulate = Manager.sin_color
 			#displays[i].cooldown.modulate = Manager.sin_color
-		elif datas[i].damage_type == "Cos":
+		elif damagetype == "Cos":
 			displays[i].frame.modulate = Manager.cos_color
 			#displays[i].cooldown.modulate = Manager.cos_color
-		elif datas[i].damage_type == "NULL":
+		elif damagetype == "NULL":
 			displays[i].frame.modulate = Color.WHITE
 			#displays[i].cooldown.modulate = Color.WHITE
 		displays[i].weapon.texture = datas[i].weapon_img

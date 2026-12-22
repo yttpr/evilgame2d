@@ -22,6 +22,10 @@ var orig_color : Color
 @export var water_pits : bool
 @export var water_floor : bool
 
+@export var thick_hitboxes : bool
+
+#@export var keep_blood : bool
+
 var ticks : int
 var time : float
 

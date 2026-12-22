@@ -77,7 +77,7 @@ position = Vector2(-642, 240)
 
 [node name="WIP" parent="." unique_id=653630647 instance=ExtResource("9_b3ghp")]
 position = Vector2(576, 32)
-Identify = Array[String](["WIP", "\"The future is variable.\""])
+Identify = Array[String](["???", "\"The future is variable.\""])
 
 [node name="HealthInteractible" parent="." unique_id=2134730539 instance=ExtResource("9_chygy")]
 position = Vector2(32, 32)

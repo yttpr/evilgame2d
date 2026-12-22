@@ -11,13 +11,19 @@
 [ext_resource type="Resource" uid="uid://b6lsy2pgcslek" path="res://assets/items/springlocks.tres" id="9_p2erp"]
 [ext_resource type="Resource" uid="uid://cjrjo5jt7odkf" path="res://assets/items/stalkinglens.tres" id="10_hcuts"]
 [ext_resource type="Resource" uid="uid://qcih3xaued0q" path="res://assets/items/greed.tres" id="11_qnl1n"]
+[ext_resource type="Resource" uid="uid://dmyg0pl6ktnk1" path="res://assets/items/nevermind.tres" id="12_2ab31"]
 [ext_resource type="Resource" uid="uid://klhs8ir7r8to" path="res://assets/items/silverbullet.tres" id="12_6t6b0"]
 [ext_resource type="Resource" uid="uid://c67lm87rmon1b" path="res://assets/items/hexedscope.tres" id="13_6njqv"]
 [ext_resource type="Resource" uid="uid://c80j155sx68an" path="res://assets/items/alarm.tres" id="13_eypuk"]
+[ext_resource type="Resource" uid="uid://cxiu1cat0buui" path="res://assets/items/wrongnoose.tres" id="13_nnxej"]
 [ext_resource type="Resource" uid="uid://dngwh36obasoo" path="res://assets/items/secondstop.tres" id="14_ft5b7"]
+[ext_resource type="Resource" uid="uid://d336blsapflfe" path="res://assets/items/palestar.tres" id="14_l8f5e"]
+[ext_resource type="Resource" uid="uid://cmpyncxbfxn0f" path="res://assets/items/ninekey.tres" id="15_pt6f0"]
+[ext_resource type="Resource" uid="uid://cwam3pdcyiobt" path="res://assets/items/familiarbook.tres" id="16_eypuk"]
+[ext_resource type="Resource" uid="uid://1bsfob7hvrt" path="res://assets/items/hormonegasses.tres" id="16_v065e"]
 
 [resource]
 script = ExtResource("2_ad3v2")
-base_pool = Array[ExtResource("1_u7bvx")]([ExtResource("4_l72ju"), ExtResource("5_bisva"), ExtResource("11_qnl1n"), ExtResource("13_6njqv"), ExtResource("6_ncwbt"), ExtResource("14_ft5b7"), ExtResource("12_6t6b0"), ExtResource("9_p2erp"), ExtResource("10_hcuts"), ExtResource("8_5iqji")])
-starters = Array[ExtResource("1_u7bvx")]([ExtResource("13_eypuk"), ExtResource("3_lshid"), ExtResource("2_lshid")])
+base_pool = Array[ExtResource("1_u7bvx")]([ExtResource("4_l72ju"), ExtResource("5_bisva"), ExtResource("11_qnl1n"), ExtResource("13_6njqv"), ExtResource("6_ncwbt"), ExtResource("14_ft5b7"), ExtResource("12_6t6b0"), ExtResource("9_p2erp"), ExtResource("10_hcuts"), ExtResource("8_5iqji"), ExtResource("12_2ab31"), ExtResource("13_nnxej"), ExtResource("14_l8f5e"), ExtResource("15_pt6f0"), ExtResource("16_v065e")])
+starters = Array[ExtResource("1_u7bvx")]([ExtResource("13_eypuk"), ExtResource("3_lshid"), ExtResource("2_lshid"), ExtResource("16_eypuk")])
 metadata/_custom_type_script = "uid://wit6uv4lanen"

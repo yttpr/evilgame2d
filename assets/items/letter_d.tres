@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://byn28nion7xsw"]
+
+[ext_resource type="Texture2D" uid="uid://c21o73pwh1htw" path="res://sprites/items/letter_d.png" id="1_a1ron"]
+[ext_resource type="Script" uid="uid://bqb0sqx3vjgxi" path="res://scripts/items/uniques/healpoints_item.gd" id="2_albja"]
+[ext_resource type="Script" uid="uid://dpfdpn0uv0xmi" path="res://scripts/items/item_data.gd" id="3_fmoxx"]
+
+[resource]
+script = ExtResource("3_fmoxx")
+id = "Letter_D"
+identify = Array[String](["Pale Letter", "Active item, Right Click to use.", "Heals 1 HP. Four uses."])
+image = ExtResource("1_a1ron")
+active = true
+logic = ExtResource("2_albja")
+cost_type = "Item"
+cost_amt = -2.0
+check_player_health = true
+metadata/_custom_type_script = "uid://dpfdpn0uv0xmi"

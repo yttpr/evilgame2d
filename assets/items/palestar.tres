@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://d336blsapflfe"]
+
+[ext_resource type="Texture2D" uid="uid://bq4yqxd5cnf8w" path="res://sprites/items/palesun.png" id="1_rvoyj"]
+[ext_resource type="Script" uid="uid://sae1yn14bcyt" path="res://scripts/items/uniques/FlameWalkItem.gd" id="2_n1wmf"]
+[ext_resource type="Script" uid="uid://dpfdpn0uv0xmi" path="res://scripts/items/item_data.gd" id="3_ng3m4"]
+
+[resource]
+script = ExtResource("3_ng3m4")
+id = "PaleStar"
+identify = Array[String](["Pale Star", "Can cause self damage.", "When walking, ignites the ground behind you."])
+image = ExtResource("1_rvoyj")
+logic = ExtResource("2_n1wmf")
+cost_type = "Danger"
+description = "Block an instance of damage."
+metadata/_custom_type_script = "uid://dpfdpn0uv0xmi"

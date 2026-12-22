@@ -50,6 +50,8 @@ func _spend_loaded(amt : int) -> void:
 				icons[loaded].modulate = spent
 
 func _set_damage_type(type : String) -> void:
+	if Manager.Player and Manager.Player.items:
+		type = Manager.Player.items._check_items("SetWeaponType", type, Manager.current_weapons[Manager.current_gun_index], Manager.Player)
 	if type == "Sin":
 		self.modulate = Manager.sin_color
 	elif type == "Cos":

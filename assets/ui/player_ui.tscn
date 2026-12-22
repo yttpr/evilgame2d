@@ -60,6 +60,7 @@ position = Vector2(906, 119)
 position = Vector2(249, 634)
 
 [node name="AimReticle" type="Sprite2D" parent="." unique_id=219192198 node_paths=PackedStringArray("identifier")]
+visible = false
 self_modulate = Color(1, 1, 0, 1)
 z_index = 28
 material = ExtResource("9_qcvoj")

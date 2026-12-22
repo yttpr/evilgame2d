@@ -13,6 +13,8 @@ extends Resource
 @export var addition_mod : Dictionary[String, float]
 ##string : float
 @export var multi_mod : Dictionary[String, float]
+##trigger calls to pop up on
+@export var trigger_displays : Array[String]
 
 #costs
 @export var inert : bool
@@ -21,8 +23,13 @@ extends Resource
 @export var cost_amt : float
 @export var check_player_health : bool
 
+@export var continuous : bool = false
+
 # extra
 @export var reset_player : bool
+@export var allow_starter_items : bool
+@export var allow_duplicate_items : bool
+@export var really_no_duplicates : bool
 
 # terminal info
 @export var description : String

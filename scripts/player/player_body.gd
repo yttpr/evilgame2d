@@ -30,7 +30,7 @@ func _set_data(chara : CharacterData) -> void:
 	img.make_footstep = chara.make_footstep
 	HP = ceili(items._check_items("MaxHP", chara.HP, chara, self))
 	HP = Manager.current_hp
-	healthtype = chara.healthtype
+	healthtype = str(items._check_items("SetHealthType", chara.healthtype, chara, self))
 	hit_sound = chara.hurt_sound
 	hit_mod = chara.audio_mod
 	gibs = chara.gibs
@@ -45,6 +45,12 @@ func _set_data(chara : CharacterData) -> void:
 	else:
 		weapon_handler.weapons.assign(Manager.current_weapons)
 	weapon_handler._setup()
+
+func _update_healthtype() -> void:
+	healthtype = str(items._check_items("SetHealthType", data.healthtype, data, self))
+	ui.Health._set_health_type(healthtype)
+	ui.Health._set_max_health(ceili(items._check_items("MaxHP", data.HP, data, self)))
+	ui.Health._set_current_health(HP)
 
 func _ready() -> void:
 	is_player = true
@@ -120,6 +126,10 @@ func _on_hit(amt : int, type : String, source : String) -> void:
 	if source != "Shop" and source != "Item":
 		items._check_items("OnHit", HP, {"amt" : amt, "type" : type, "source" : source}, self)
 
+func _before_hit(amt : int, type : String, source : String) -> void:
+	items._check_items("BeforeHit", HP, {"amt" : amt, "type" : type, "source" : source}, self)
+	super._before_hit(amt, type, source)
+
 func _modify_hit(amt : int, type : String, source : String) -> int:
 	var temp = super._modify_hit(amt, type, source)
 	return items._check_items("ModifyHit", temp, {"amt" : amt, "type" : type, "source" : source}, self)
@@ -134,9 +144,15 @@ func _check_i_frame(source : String) -> bool:
 	if source == "Shop" or source == "Item":
 		return true
 	if global_i_frame <= 0:
-		global_i_frame += items._check_items("GlobalIFrames", global_i_time, source, self)
+		var num = items._check_items("GlobalIFrames", global_i_time, source, self)
+		if num > 0:
+			_play_i_frame_noise()
+		global_i_frame += num
 		return super._check_i_frame(source)
 	return false
+
+func _play_i_frame_noise() -> void:
+	Manager._play_oneshot(self.global_position, ResourceLoader.load("res://audio/noise/ui/ui_globaliframes.wav"), 12, 1.4)
 
 var col_val : float = 1.0
 var dec_col : bool = true

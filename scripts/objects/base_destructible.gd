@@ -47,6 +47,8 @@ func _get_hit(amt : int, type : String, source : String, mov : Vector2, extra : 
 			amt *= 10
 		if !_check_i_frame(source):
 			return false
+		if source.contains("crit"):
+			Manager._create_crit(self.global_position, type == "Sin")
 		Manager._make_damage_popup(amt, self.global_position, type == "Sin")
 		_hit_sound(amt)
 		if destroyed:

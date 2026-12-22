@@ -91,7 +91,7 @@ camera = NodePath("camera")
 ui = NodePath("camera/PlayerUi")
 weapon_handler = NodePath("weapon_manager")
 items = NodePath("ItemHandler")
-Identify = Array[String](["", "The Player Character"])
+Identify = Array[String](["", "", "The Player Character"])
 sprites = NodePath("image")
 HP = 10
 healthtype = "Cos"
@@ -134,7 +134,7 @@ z_index = 5
 material = ExtResource("12_ayaf2")
 texture = ExtResource("7_ahdnu")
 
-[node name="DamageCollider" type="Area2D" parent="image/weapon" unique_id=2139577975 node_paths=PackedStringArray("collider")]
+[node name="DamageCollider" type="Area2D" parent="image/weapon" unique_id=2139577975 node_paths=PackedStringArray("collider", "handler")]
 collision_layer = 0
 collision_mask = 288
 script = ExtResource("11_6q24c")
@@ -148,6 +148,8 @@ pierce = -1.0
 duration = 999.0
 radial_knockback = true
 death_quote = Array[String](["\"When I whip out my claymore...\"", "\"Japanese forged kitchen knife\"", "\"One thousand degrees!\"", "\"Rock, paper, scissors... I win!\""])
+is_melee = true
+handler = NodePath("../../../weapon_manager")
 metadata/_custom_type_script = "uid://bhrha2whv1k5o"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="image/weapon/DamageCollider" unique_id=544764657]

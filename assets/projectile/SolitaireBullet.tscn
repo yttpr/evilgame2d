@@ -1,0 +1,43 @@
+[gd_scene format=3 uid="uid://c7ffp50sflcoj"]
+
+[ext_resource type="Script" uid="uid://4e4dsv25y62o" path="res://scripts/weapons/cascade_projectile.gd" id="1_yxv7s"]
+[ext_resource type="AudioStream" uid="uid://boh6j7hrmue3i" path="res://audio/noise/enemies/solitaire_shoot.wav" id="2_i8ktc"]
+[ext_resource type="Material" uid="uid://deaiqobly2dbe" path="res://sprites/objects/shader/unshaded_material.tres" id="3_d1h5n"]
+[ext_resource type="Texture2D" uid="uid://b0mvxykenllj6" path="res://sprites/weapons/projectiles/square_projectile.png" id="4_yxv7s"]
+[ext_resource type="Texture2D" uid="uid://dxjxvluaxfpt" path="res://sprites/weapons/projectiles/outlines/square_projectile_outline.png" id="5_i8ktc"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_hv2lo"]
+radius = 1.0
+
+[node name="ProjectileBullet" type="CharacterBody2D" unique_id=178175801 node_paths=PackedStringArray("img", "body")]
+collision_layer = 0
+collision_mask = 12
+script = ExtResource("1_yxv7s")
+cascade_amount = 6
+cascade_mod = 0.8
+cascade_time = 1.05
+img = NodePath("Sprite2D")
+body = NodePath(".")
+spd = 100.0
+radius = 6.0
+rot_spd = 2.0
+point_in_dir = true
+by_lifetime = true
+lifetime = 11.1
+shot_sound = ExtResource("2_i8ktc")
+audio_mod = 10.0
+make_gibs = true
+death_quote = Array[String](["\"Do you remember me?\"", "\"A dream within a dream.\"", "\"How have you completely forgotten those precious memories you once had?\"", "\"Think of the past.\"", "\"Yoh have always remembered it.\"", "\"You know it well.\"", "\"Remember the days when you used to play when you were young.\"", "\"Why do you deliberately hide it?\"", "\"Why do you want to escape?\"", "\"I have been waiting for you, why don't you respond to my call?\"", "\"Our today will become yesterday in the blink of an eye...\"", "\"...And our tomorrow will become today in the blink of an eye...\"", "\"'You actually said it was a beautiful dream? Crazy, all of you are crazy...'\"", "\"'How can it be a beautiful dream? I dreamed...'\"", "\"Your old friend is standing in front of you...\"", "\"Why don't you play endlessly with us?\"", "\"I will send my head together...\"", "\"I will share my memories together...\"", "\"I will release my pain together...\"", "\"We are intoxicated with the past...\""])
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1458183932]
+material = ExtResource("3_d1h5n")
+scale = Vector2(0.65, 0.65)
+texture = ExtResource("4_yxv7s")
+
+[node name="Sprite2D2" type="Sprite2D" parent="Sprite2D" unique_id=1435995462]
+z_index = 2
+material = ExtResource("3_d1h5n")
+texture = ExtResource("5_i8ktc")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1551581519]
+shape = SubResource("CircleShape2D_hv2lo")

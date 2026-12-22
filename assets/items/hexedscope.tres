@@ -11,8 +11,11 @@ identify = Array[String](["Hexed Scope", "Increase all damage dealt by 1.", "On 
 image = ExtResource("1_crulv")
 logic = ExtResource("2_crulv")
 addition_mod = Dictionary[String, float]({
-"GetDmgAmt": 1.0
+"GetDmgAmt": 1.0,
+"SetDmgAmt": 1.0
 })
+trigger_displays = Array[String](["GetDmgAmt"])
 cost_type = "Danger"
+reset_player = true
 description = "All shots deal 1 extra damage. Taking damage fully unloads the active weapon."
 metadata/_custom_type_script = "uid://dpfdpn0uv0xmi"

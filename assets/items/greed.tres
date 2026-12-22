@@ -13,6 +13,7 @@ logic = ExtResource("2_o48qf")
 addition_mod = Dictionary[String, float]({
 "DropCoins": 1.0
 })
+trigger_displays = Array[String](["DropCoins"])
 cost_type = "Item"
 description = "Enemies drop an additional coin. Destroyed on taking damage."
 metadata/_custom_type_script = "uid://dpfdpn0uv0xmi"

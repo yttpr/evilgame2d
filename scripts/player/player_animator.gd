@@ -67,14 +67,14 @@ func _process(delta: float) -> void:
 			if walk == 1 and reg != 0:
 				self.frame = 0
 				reg = 0
-			elif walk == 0 and reg != 6:
+			elif walk == 0 and always_animate and reg != 6:
 				self.frame = 6
 				reg = 6
 		elif !down:
 			if walk == 1 and reg != 1:
 				self.frame = 1
 				reg = 1
-			elif walk == 0 and reg != 7:
+			elif walk == 0 and always_animate and reg != 7:
 				self.frame = 7
 				reg = 7
 	else:

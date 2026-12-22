@@ -16,9 +16,16 @@ var active_index : int = 0
 var apointer_tick : float
 var pointer_tick : float
 
+var active_tick : float
+var passive_ticks : Array[float]
+
 func _ready() -> void:
 	pointer.modulate.a = 0.0
 	on_active.modulate.a = 0.0
+	active_tick = 0.0
+	passive_ticks = []
+	for i in passives.size():
+		passive_ticks.append(0.0)
 	await get_tree().process_frame
 	if Manager.Player.items._has_items():
 		self.modulate = Color.WHITE
@@ -55,15 +62,24 @@ func _process(delta: float) -> void:
 	else:
 		on_active.modulate.a = max(0.0, on_active.modulate.a - pointer_a_rate * delta)
 	
+	if active_tick > 0.0:
+		active_tick -= delta
+	if passive_ticks:
+		for i in passive_ticks.size():
+			if passive_ticks[i] > 0.0:
+				passive_ticks[i] -= delta
+	
 	_update_colors()
 	_update_cooldowns()
 
 func _update_colors() -> void:
-	for passive in passives:
-		passive.modulate = inactive_c
-	if pointer_tick > 0 or pointer.modulate.a > 0.5:
+	for i in passives.size():
+		passives[i].modulate = inactive_c
+		if passive_ticks[i] > 0.0:
+			passives[i].modulate = active_c
+	if pointer_tick > 0.0 or pointer.modulate.a > 0.5:
 		passives[active_index].modulate = active_c
-	if apointer_tick > 0 or on_active.modulate.a > 0.5:
+	if apointer_tick > 0.0 or on_active.modulate.a > 0.5 or active_tick > 0.0:
 		active.modulate = active_c
 	else:
 		active.modulate = inactive_c
@@ -96,6 +112,17 @@ func _enable_pointer(active : bool) -> void:
 	else:
 		pointer_tick = 2.0
 
+func _highlight_active(enable : bool = true) -> void:
+	if enable:
+		active_tick = 2.0
+	else:
+		active_tick = 0.0
+func _highlight_passive(index : int, amt : float = 2.0, go_max : bool = true) -> void:
+	if index <= passive_ticks.size():
+		if go_max:
+			passive_ticks[index] = maxf(amt, passive_ticks[index])
+		else:
+			passive_ticks[index] = amt
 
 # cost type icon setting
 @export var health_cost : Texture2D

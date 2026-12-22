@@ -19,6 +19,7 @@ canvasmodulate = NodePath("CanvasModulate")
 entries = Array[Vector2]([Vector2(-544, -177), Vector2(832, -689)])
 songs = Array[AudioStream]([ExtResource("2_c7t4s"), ExtResource("3_h8o27"), ExtResource("4_h8o27")])
 volumes = Array[float]([0.0, -5.0, 0.0])
+thick_hitboxes = true
 
 [node name="under_layer1" type="TileMapLayer" parent="." unique_id=133627287]
 z_index = -10

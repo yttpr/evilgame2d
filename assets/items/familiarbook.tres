@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://cwam3pdcyiobt"]
+
+[ext_resource type="Texture2D" uid="uid://g0px5kss1waw" path="res://sprites/items/allow_starters.png" id="1_u3p7v"]
+[ext_resource type="Script" uid="uid://dpfdpn0uv0xmi" path="res://scripts/items/item_data.gd" id="2_npppk"]
+
+[resource]
+script = ExtResource("2_npppk")
+id = "FamiliarBook"
+identify = Array[String](["Familiar Book", "\"She was made after the time of ribs and mud.\"", "Allows starter and duplicate items and weapons to appear in future shops."])
+image = ExtResource("1_u3p7v")
+addition_mod = Dictionary[String, float]({
+"allow_duplicate_items": 1.0,
+"allow_starter_items": 1.0
+})
+allow_starter_items = true
+allow_duplicate_items = true
+really_no_duplicates = true
+metadata/_custom_type_script = "uid://dpfdpn0uv0xmi"

@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://cmpyncxbfxn0f"]
+
+[ext_resource type="Texture2D" uid="uid://mwsqgp4w27ge" path="res://sprites/items/nine.png" id="1_qhiup"]
+[ext_resource type="Script" uid="uid://b1pfa1yworun6" path="res://scripts/items/uniques/crits_item.gd" id="2_vq6yv"]
+[ext_resource type="Script" uid="uid://dpfdpn0uv0xmi" path="res://scripts/items/item_data.gd" id="3_m3543"]
+
+[resource]
+script = ExtResource("3_m3543")
+id = "NineKey"
+identify = Array[String](["NineKey", "30% chance for every attack to deal double damage.", "Decreases max health by 1."])
+image = ExtResource("1_qhiup")
+logic = ExtResource("2_vq6yv")
+addition_mod = Dictionary[String, float]({
+"MaxHP": -1.0
+})
+cost_type = "Danger"
+reset_player = true
+metadata/_custom_type_script = "uid://dpfdpn0uv0xmi"

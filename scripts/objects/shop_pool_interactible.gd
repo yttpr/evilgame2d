@@ -44,20 +44,22 @@ func _ready() -> void:
 func _get_weapon() -> void:
 	var list = []
 	for item in pool.base_pool:
-		if !Manager._check_run_bool(item.id):
+		if !Manager._check_run_bool(item.id) or Manager.allow_duplicate_items:
 			list.append(item)
 	for item in pool.unlocks:
-		if Manager._check_save_bool(item.id) and !Manager._check_run_bool(item.id):
+		if Manager._check_save_bool(item.id) and (!Manager._check_run_bool(item.id) or Manager.allow_duplicate_items):
 			list.append(item)
-	if Manager.Player.items._check_items("AllowStarters", false):
+	if Manager.allow_starter_items:
 		for item in pool.starters:
-			if !Manager._check_run_bool(item.id):
+			if !Manager._check_run_bool(item.id) or Manager.allow_duplicate_items:
 				list.append(item)
 	if list.size() <= 0:
 		list.assign(pool.base_pool)
 		for item in pool.unlocks:
 			if Manager._check_save_bool(item.id):
 				list.append(item)
+		if Manager.allow_starter_items:
+			list.append_array(pool.starters)
 	weapon = list[randi_range(0, list.size() - 1)]
 	Manager._set_run_bool(weapon.id, true)
 

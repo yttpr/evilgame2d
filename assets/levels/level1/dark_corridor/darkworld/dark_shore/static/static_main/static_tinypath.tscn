@@ -22,7 +22,7 @@ entries = Array[Vector2]([Vector2(544, 208), Vector2(544, -4657)])
 songs = Array[AudioStream]([ExtResource("2_ca835"), ExtResource("3_fw3ld"), ExtResource("4_0m83c")])
 volumes = Array[float]([0.0, -5.0, 0.0])
 EnemySpawnLocs = [NodePath("EnemySpawner"), NodePath("EnemySpawner2"), NodePath("EnemySpawner3"), NodePath("EnemySpawner4")]
-water_pits = true
+thick_hitboxes = true
 
 [node name="under_layer1" type="TileMapLayer" parent="." unique_id=133627287]
 z_index = -10

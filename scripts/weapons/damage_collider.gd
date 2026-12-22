@@ -47,6 +47,8 @@ func _set_circle(radius : float) -> void:
 	var img = FrameCopy.new()
 	img.is_hitbox = true
 	img.texture = ResourceLoader.load("res://sprites/ui/ui_circle.png")
+	if Manager._get_world() and Manager._get_world().thick_hitboxes:
+		img.texture = ResourceLoader.load("res://sprites/ui/ui_thick_circle.png")
 	img.scale = Vector2.ONE * (radius / 32.0)
 	img.modulate = Color.YELLOW
 	if !get_collision_mask_value(3):
@@ -64,6 +66,8 @@ func _set_line(first : Vector2, second : Vector2) -> void:
 	var img = FrameCopy.new()
 	img.is_hitbox = true
 	img.texture = ResourceLoader.load("res://sprites/ui/ui_line.png")
+	if Manager._get_world() and Manager._get_world().thick_hitboxes:
+		img.texture = ResourceLoader.load("res://sprites/ui/ui_thick_line.png")
 	img.rotation = first.direction_to(second).angle()
 	img.global_scale = Vector2(first.distance_to(second) / 32.0, 1.0)
 	img.modulate = Color.YELLOW
@@ -99,6 +103,10 @@ func _ready() -> void:
 	if !body_entered.has_connections():
 		self.body_entered.connect(_on_body_entered)
 		self.area_entered.connect(_on_body_entered)
+
+@export var is_melee : bool
+@export var handler : WeaponManager
+
 func _on_body_entered(body) -> void:
 	if check_line_walls:
 		if !_can_target(body):
@@ -114,6 +122,8 @@ func _on_body_entered(body) -> void:
 			if k.length() <= 0:
 				k = Vector2.from_angle(randf_range(0.0, 2*PI)) * inertia.length()
 		if body._get_hit(damage_amt, damage_type, damage_source, k):
+			if is_melee and handler:
+				handler._melee_hit_made(damage_amt, {"amt" : damage_amt, "type" : damage_type, "source" : damage_source})
 			if projectile:
 				projectile._hit_made(body.global_position)
 			if pierce == 0:

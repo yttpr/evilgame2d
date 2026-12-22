@@ -1,3 +1,4 @@
+Sprite2D
 AimReticle
 PlayerWarper
 EnemySpawner
@@ -12,4 +13,3 @@ Node2D
 IdentifyIconIdentifier
 TextureButton
 Label
-Sprite2D

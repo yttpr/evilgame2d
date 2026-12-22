@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://dmyg0pl6ktnk1"]
+
+[ext_resource type="Texture2D" uid="uid://d3x1vll402j2p" path="res://sprites/items/never_mind.png" id="1_uv68l"]
+[ext_resource type="Script" uid="uid://cv5f8fki8k5mg" path="res://scripts/items/uniques/ondamage_burst_item.gd" id="2_j4jir"]
+[ext_resource type="Script" uid="uid://dpfdpn0uv0xmi" path="res://scripts/items/item_data.gd" id="3_flvur"]
+
+[resource]
+script = ExtResource("3_flvur")
+id = "NeverMind"
+identify = Array[String](["The Never-Mind", "", "On being damaged, produce a burst of projectiles that damage nearby enemies."])
+image = ExtResource("1_uv68l")
+logic = ExtResource("2_j4jir")
+metadata/_custom_type_script = "uid://dpfdpn0uv0xmi"

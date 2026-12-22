@@ -2,14 +2,17 @@
 
 [ext_resource type="Texture2D" uid="uid://c5x0kvvmvgutb" path="res://sprites/items/globaliframes.png" id="1_2gatm"]
 [ext_resource type="Script" uid="uid://dpfdpn0uv0xmi" path="res://scripts/items/item_data.gd" id="2_er388"]
+[ext_resource type="Script" uid="uid://c3wywvnyxuvjb" path="res://scripts/items/uniques/show_while_globalframes_item.gd" id="2_vqlr2"]
 
 [resource]
 script = ExtResource("2_er388")
 id = "Martyr"
 identify = Array[String](["Martyr", "", "Immune to all damage for 7 seconds after being damaged."])
 image = ExtResource("1_2gatm")
+logic = ExtResource("2_vqlr2")
 addition_mod = Dictionary[String, float]({
 "GlobalIFrames": 7.0
 })
+trigger_displays = Array[String](["GlobalIFrames"])
 description = "Become invincible for a second after taking damage."
 metadata/_custom_type_script = "uid://dpfdpn0uv0xmi"

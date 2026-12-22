@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://cxiu1cat0buui"]
+
+[ext_resource type="Texture2D" uid="uid://dnk2t4gibstuo" path="res://sprites/items/wrongnoose.png" id="1_gmr20"]
+[ext_resource type="Script" uid="uid://e3qv674kiy36" path="res://scripts/items/uniques/iframes_active.gd" id="2_grjln"]
+[ext_resource type="Script" uid="uid://dpfdpn0uv0xmi" path="res://scripts/items/item_data.gd" id="3_wspig"]
+
+[resource]
+script = ExtResource("3_wspig")
+id = "WrongNoose"
+identify = Array[String](["Wrong Noose", "Active item, Right Click to use.", "Become invincible for 5 seconds on activation."])
+image = ExtResource("1_gmr20")
+active = true
+logic = ExtResource("2_grjln")
+cost_type = "Cooldown"
+cost_amt = 60.0
+metadata/_custom_type_script = "uid://dpfdpn0uv0xmi"

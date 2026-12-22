@@ -19,6 +19,7 @@ canvasmodulate = NodePath("CanvasModulate")
 entries = Array[Vector2]([Vector2(-96, 0)])
 songs = Array[AudioStream]([ExtResource("2_jnano"), ExtResource("3_mlfjy"), ExtResource("4_bpdsb")])
 volumes = Array[float]([0.0, -5.0, 0.0])
+thick_hitboxes = true
 
 [node name="under_layer1" type="TileMapLayer" parent="." unique_id=133627287]
 z_index = -10
@@ -74,4 +75,4 @@ spawn_pos = 2
 
 [node name="WIP" parent="." unique_id=653630647 instance=ExtResource("11_vop5y")]
 position = Vector2(0, -160)
-Identify = Array[String](["WIP", "\"The future is variable.\""])
+Identify = Array[String](["???", "\"The future is variable.\""])

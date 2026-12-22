@@ -13,11 +13,16 @@ extends Node2D
 ##string : float
 @export var multi_mod : Dictionary[String, float]
 
+##parameters to activate on
+@export var trigger_displays : Array[String]
+
 func _pass(parameter : String, input : Variant, args : Variant, caller : Node2D) -> Variant:
 	if addition_mod.has(parameter):
 		input += addition_mod[parameter]
 	if multi_mod.has(parameter):
 		input *= multi_mod[parameter]
+	if parameter in trigger_displays:
+		handler._display_passive(slot_index, 0.5)
 	return input
 
 func _initialize() -> void:

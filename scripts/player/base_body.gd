@@ -133,6 +133,7 @@ func _on_die() -> void:
 
 var universal_i_frames : float
 func _get_hit(amt : int, type : String, source : String, mov : Vector2, extra : bool = false) -> bool:
+	_before_hit(amt, type, source)
 	if amt <= 0:
 		return false
 	if !_check_i_frame(source):
@@ -155,6 +156,9 @@ func _get_hit(amt : int, type : String, source : String, mov : Vector2, extra : 
 		_die()
 	return true
 
+func _before_hit(amt : int, type : String, source : String) -> void:
+	pass
+
 func _on_hit(amt : int, type : String, source : String) -> void:
 	pass
 func _can_hit(amt : int, type : String, source : String) -> bool:
@@ -165,6 +169,8 @@ func _modify_hit(amt : int, type : String, source : String) -> int:
 	if type != healthtype:
 		amt *= 2
 		Manager._create_weak(self.global_position, healthtype == "Sin")
+	if source.contains("crit"):
+		Manager._create_crit(self.global_position, healthtype == "Sin")
 	return amt
 
 var i_frame_mod : int = 0
@@ -178,9 +184,12 @@ func _check_i_frame(source : String) -> bool:
 		i_frames = {}
 	
 	if !i_frames.has(source):
-		i_frames.set(source, i_frame_time)
 		if source.contains("9"):
 			i_frames.set(source, i_frame_time * 10)
+		elif source.contains("*"):
+			i_frames.set(source, i_frame_time / 10.0)
+		else:
+			i_frames.set(source, i_frame_time)
 	elif i_frames[source] > 0:
 		return false
 	

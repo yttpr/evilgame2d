@@ -46,6 +46,26 @@ var Camera : PlayerCamera
 var coins : int
 var wip_coins : int
 
+var allow_starter_items : bool :
+	get:
+		if Manager.Player:
+			return Manager.Player.items._check_items("allow_starter_items", 0, null, Manager.Player) > 0
+		elif current_passives:
+			for i in current_passives.size():
+				if current_passives[i].allow_starter_items:
+					return true
+		return false
+
+var allow_duplicate_items : bool :
+	get:
+		if Manager.Player:
+			return Manager.Player.items._check_items("allow_duplicate_items", 0, null, Manager.Player) > 0
+		elif current_passives:
+			for i in current_passives.size():
+				if current_passives[i].allow_duplicate_items:
+					return true
+		return false
+
 ##deprecated
 var noise_vol : float = 1.0
 ##deprecated
@@ -55,6 +75,7 @@ var world : LevelManager
 
 var base_damage_icon : PackedScene
 var base_weak_icon : PackedScene
+var base_crit_icon : PackedScene
 
 var base_heal_icon : PackedScene
 
@@ -298,6 +319,7 @@ func _ready() -> void:
 	
 	base_damage_icon = preload("res://assets/ui/damage_icon.tscn")
 	base_weak_icon = preload("res://assets/ui/weak_icon.tscn")
+	base_crit_icon = preload("res://assets/ui/crit_icon.tscn")
 	
 	load_cur += 1
 	loading._update_bar(load_cur / load_amt)
@@ -416,6 +438,13 @@ func _create_damage(loc : Vector2, is_sin : bool, is_tan : bool = false, setzero
 
 func _create_weak(loc : Vector2, is_sin : bool) -> void:
 	var icon : DamageIcon = base_weak_icon.instantiate()
+	_get_world().add_child(icon)
+	icon.global_position = loc
+	icon._begin()
+	icon._set_color(is_sin)
+	icon._animate()
+func _create_crit(loc : Vector2, is_sin : bool) -> void:
+	var icon : DamageIcon = base_crit_icon.instantiate()
 	_get_world().add_child(icon)
 	icon.global_position = loc
 	icon._begin()

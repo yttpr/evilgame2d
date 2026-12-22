@@ -11,5 +11,6 @@ identify = Array[String](["Stargazer", "\"I see no gods.\"", "Active item, conti
 image = ExtResource("1_ev883")
 active = true
 logic = ExtResource("2_d38go")
+continuous = true
 description = "Continually use to slow down time."
 metadata/_custom_type_script = "uid://dpfdpn0uv0xmi"
