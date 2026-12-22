@@ -46,7 +46,7 @@ res://assets/ui/menu.tscn::3605edc37cca11e5ab58eaeff4e44d31::1797827885::res://.
 res://assets/ui/load_in.tscn::82cfb28bd72e46b73bc24fd220e1b4de::1787981960::res://.godot/exported/133200997/export-4b5e7ad5e9f059f182fff51f271b3aaa-load_in.scn
 res://assets/ui/ammo_display.tscn::181a0ea5f199f76e9689b574368932a3::1797065365::res://.godot/exported/133200997/export-e5624db843d22c2bd3a743e945735de6-ammo_display.scn
 res://assets/ui/health_display.tscn::721adb03878a0d0b51293fa9809bac08::1797065353::res://.godot/exported/133200997/export-ea1b5bcd0f7335dc5ad1ec789ad844d8-health_display.scn
-res://assets/ui/player_ui.tscn::6ae36235d1212484c07fafb2105f2427::1797921760::res://.godot/exported/133200997/export-744c9101764fc7f2dc22c57c035d333b-player_ui.scn
+res://assets/ui/player_ui.tscn::8f3dc310fbc31c99e806a354fd82c7b4::1797971825::res://.godot/exported/133200997/export-744c9101764fc7f2dc22c57c035d333b-player_ui.scn
 res://assets/ui/weapon_display.tscn::bab31e2aaea81e49442caed79dffc6ed::1797065626::res://.godot/exported/133200997/export-c93a7bd1160726d8994d5b8fde3e18b8-weapon_display.scn
 res://audio/control/noise_bus.tres::cdaa21b7b76e510c87784d129f321e2e::1785880020::res://.godot/exported/133200997/export-f050d7ed84830c250b24883f6392586c-noise_bus.res
 res://default_bus_layout.tres::0e14fbe42ab44d034bfd6fbac6a643e7::1786301115::res://.godot/exported/133200997/export-19246414aa9fb561ced4b8dce477acec-default_bus_layout.res
@@ -404,7 +404,7 @@ res://assets/projectile/EvileyeBigLaser.tscn::7b6b289116c5b6e5d3eacc62fce128f8::
 res://assets/projectile/EvileyeLaserSubBullet.tscn::f51b26639a7b0c975133ca09e8bfe399::1788844133::res://.godot/exported/133200997/export-b49dc8b40df812bd0e52b545f6d8af0d-EvileyeLaserSubBullet.scn
 res://assets/projectile/EvileyeSpreadBullet.tscn::070693fc23701da015aa497d883b28eb::1788844044::res://.godot/exported/133200997/export-4520b394cfc9af95fd6e287f624cb606-EvileyeSpreadBullet.scn
 res://assets/projectile/EvileyeSpreadSubBullet.tscn::eb5b9f62a626da76d63d7c71c70a8458::1788844051::res://.godot/exported/133200997/export-9e9070515aed8ac56a3da87a9c086db1-EvileyeSpreadSubBullet.scn
-res://assets/items/pools/main_item_pool.tres::09eff37cf4dc5ed7f799700bf0a04061::1797929274::res://.godot/exported/133200997/export-0b260cdddcb7f1f6f5833ac9adcc23fc-main_item_pool.res
+res://assets/items/pools/main_item_pool.tres::e3fc92f8870717dada5de2099645b765::1797977588::res://.godot/exported/133200997/export-0b260cdddcb7f1f6f5833ac9adcc23fc-main_item_pool.res
 res://assets/items/dial.tres::57bb940486ea3db656614bf2476c4b43::1797912088::res://.godot/exported/133200997/export-a90f451ecd7bd61cb5af483194876e4e-dial.res
 res://assets/items/frequencyisolator.tres::9009785ba917fe0c16370975c8b90c68::1797903582::res://.godot/exported/133200997/export-85b6404f54f126d249fe18b5ee32a3e0-frequencyisolator.res
 res://assets/items/glasscompass.tres::b6a62f9593cd14d15fec3893fd4ffc4f::1797063053::res://.godot/exported/133200997/export-53fe23fb2b0894dcf4983776a412a63b-glasscompass.res
@@ -413,7 +413,7 @@ res://assets/items/martyr.tres::df36cd8d60152e01b1f8bd63ea72a0e0::1797904658::re
 res://assets/items/healpot.tres::5cbb6da4c6e35ba29630c8e7146ac2b7::1797900903::res://.godot/exported/133200997/export-bbce70592077a297d5595cef29f78d32-healpot.res
 res://assets/items/greed.tres::bbc1d22083c6540e9307695f663157aa::1797903582::res://.godot/exported/133200997/export-b465e45b5f6a7ea620a71acd0a54761f-greed.res
 res://assets/items/hexedscope.tres::d636d1c5114946b17841d4c0461626ae::1797910522::res://.godot/exported/133200997/export-fe9686d0e68a26213046bdea14d9a44c-hexedscope.res
-res://assets/items/secondstop.tres::5972f4fd3f48aad8ee67c109852c4c0a::1797910541::res://.godot/exported/133200997/export-d9ddde51c2c5fb6055a971615ce5a96d-secondstop.res
+res://assets/items/secondstop.tres::312e14650e3967b7c3e9b0b373d68972::1797969661::res://.godot/exported/133200997/export-d9ddde51c2c5fb6055a971615ce5a96d-secondstop.res
 res://assets/items/silverbullet.tres::3e6ad5afc2a29780a30f7b721c226dbb::1797063252::res://.godot/exported/133200997/export-b69431396214559e75b57891706ea979-silverbullet.res
 res://assets/items/stalkinglens.tres::fa03dd7eb7fa99f32cac123699f8dbb9::1797071969::res://.godot/exported/133200997/export-3becae5e165deed7660bb10415a82c64-stalkinglens.res
 res://assets/items/springlocks.tres::f45646804472f81f38fa1071445c1034::1797930424::res://.godot/exported/133200997/export-4835199c520bccd4cb3cf7ac5b982e7b-springlocks.res
@@ -539,7 +539,7 @@ res://assets/enemies/immortal_figures.tscn::98c04c4e7b3da75a0b9f1278de02d399::17
 res://assets/enemies/blackstar_2.tscn::dc6c5c173d39585e7e8489fa075e3151::1797832314::res://.godot/exported/133200997/export-bc3bcd2b52ed21ea549e80fe4fd8c450-blackstar_2.scn
 res://assets/enemies/smile.tscn::b2ddb331c6f02f02f13164ea4461b6a1::1797809192::res://.godot/exported/133200997/export-005e27e7bb521b3b501a6f24146d3080-smile.scn
 res://assets/enemies/whale.tscn::c6db12095724f50dc3447a040f3fd6f2::1797750646::res://.godot/exported/133200997/export-03791c8e5435eef94329d5ae88621394-whale.scn
-res://assets/items/pools/healing_pool.tres::82a7171ea1abd94ea761a5ec4687503e::1797901544::res://.godot/exported/133200997/export-4f9364337c2de9734175f9ed83535441-healing_pool.res
+res://assets/items/pools/healing_pool.tres::65ebdad24582be023d7755041a21ea51::1797979239::res://.godot/exported/133200997/export-4f9364337c2de9734175f9ed83535441-healing_pool.res
 res://assets/levels/level1/dark_corridor/darkworld/dark_shore/static/static_main/subrooms/alt_subroom_east.tscn::b75ab5c76d906e09518c254fb1fd3403::1797829759::res://.godot/exported/133200997/export-6b932cc3e068bc7a616bfc2d66f855d7-alt_subroom_east.scn
 res://assets/levels/level1/dark_corridor/darkworld/dark_shore/static/static_main/subrooms/alt_subroom_north.tscn::5e9899d94922890c8544812e8bd19e1a::1797830554::res://.godot/exported/133200997/export-54a49c32e6acf4ab1a99de30f2cd4ebd-alt_subroom_north.scn
 res://assets/levels/level1/dark_corridor/darkworld/dark_shore/static/static_main/subrooms/alt_subroom_south.tscn::d0c14a0135a8a15128f411e34662e6c3::1797829709::res://.godot/exported/133200997/export-a86ac15343247d13413a684def420776-alt_subroom_south.scn
@@ -582,7 +582,7 @@ res://assets/items/palestar.tres::9e5c5e0966ef8e76090d39a25dce8b60::1797908897::
 res://assets/items/ninekey.tres::a42b05fa8ffd42bcff62dbeb91934061::1797912366::res://.godot/exported/133200997/export-e796b6850f16606756bf0546801ff674-ninekey.res
 res://assets/items/hormonegasses.tres::6068b8550aa49f1647afc55370d8d5ff::1797917126::res://.godot/exported/133200997/export-3db20b55f5e6831a33b3f10be47985eb-hormonegasses.res
 res://assets/items/wrongnoose.tres::df18253a3210717e23abf6a98d1a7fcc::1797930374::res://.godot/exported/133200997/export-466d0af5534b23cddccaa6f2453455dd-wrongnoose.res
-res://assets/levels/level1/dark_corridor/darkworld/dark_shore/static/static_main/static_war/static_war.tscn::f333494fdc680597072897a738f2b1c4::1797965517::res://.godot/exported/133200997/export-6362be1922db8ce673dfd4ae4213a961-static_war.scn
+res://assets/levels/level1/dark_corridor/darkworld/dark_shore/static/static_main/static_war/static_war.tscn::f333494fdc680597072897a738f2b1c4::1797979239::res://.godot/exported/133200997/export-6362be1922db8ce673dfd4ae4213a961-static_war.scn
 res://assets/projectile/HarmlessFloorFire.tscn::17a3b0e5e311226cc4b4de0716118b5c::1797919829::res://.godot/exported/133200997/export-d8e34912c2513e4ac2493bd2b4f84af3-HarmlessFloorFire.scn
 res://assets/projectile/NevermindBurst.tscn::1705d6780b06a6c31f012d7dbaee026b::1797899870::res://.godot/exported/133200997/export-41fc0de713146418d1f29a141a1df0fe-NevermindBurst.scn
 res://assets/projectile/SolitaireBullet.tscn::f6fa4eba0708e7a67cd270a02aff440e::1797899695::res://.godot/exported/133200997/export-a0d361b86eb9894451c7c3b3a90b71d6-SolitaireBullet.scn
@@ -595,3 +595,7 @@ res://assets/projectile/GrenadeItemBomb.tscn::da2b5f0165d0b9766ce3a574924aaf1f::
 res://assets/projectile/GrenadeSubBullet.tscn::dbe977c98a3d8e9d39deb987f28ca392::1797927525::res://.godot/exported/133200997/export-97aabe50d2ec996bd9eb60e4bc0d5b03-GrenadeSubBullet.scn
 res://assets/projectile/tracks_enemies_area.tscn::7766e7c1b42ea6375d3a500dc512a777::1797919566::res://.godot/exported/133200997/export-a60b320bbfa25f90d90419284858e9b5-tracks_enemies_area.scn
 res://assets/ui/Sprint_Effects.tscn::3cca13d9b081a7c444012b2915a8dbbc::1797927079::res://.godot/exported/133200997/export-727b8925d2c4249d44ac3912043c27ca-Sprint_Effects.scn
+res://assets/items/blooddiamond.tres::949e300a70cdd104e9cb292fae7a2837::1797979076::res://.godot/exported/133200997/export-80aadbb0463dcc2a0b78f69eae71ca29-blooddiamond.res
+res://assets/items/forever.tres::de83c764d4e32be997b1658e59d6a00b::1797971493::res://.godot/exported/133200997/export-5bff82db8ddc702ef91decb2cb9ff521-forever.res
+res://assets/items/sanddial.tres::44a0eae7a9ada73ef93f0bbf642e4a14::1797977315::res://.godot/exported/133200997/export-0a76c2e84f624023c725de92beeb85f0-sanddial.res
+res://assets/items/souldestabilizer.tres::10342994c7ad707fdc718e9f609c18ad::1797971732::res://.godot/exported/133200997/export-c0410e29210ca621d96228ba01b3d77c-souldestabilizer.res
