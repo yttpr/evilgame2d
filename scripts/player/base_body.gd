@@ -116,6 +116,7 @@ func _cleanup() -> void:
 	is_dead = true
 	Manager.Player.items._check_items("EnemyDie", self.global_position, self)
 	Manager._get_world().Enemies.erase(self)
+	Manager._get_world().NonEnemies.erase(self)
 	if is_boss:
 		Manager._get_world().Bosses.erase(self)
 	if constant_noise_maker:

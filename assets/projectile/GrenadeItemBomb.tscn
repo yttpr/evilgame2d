@@ -1,0 +1,39 @@
+[gd_scene format=3 uid="uid://ddaof56e8mect"]
+
+[ext_resource type="Script" uid="uid://71j5awutvofc" path="res://scripts/weapons/exploding_projectile.gd" id="1_vfwnn"]
+[ext_resource type="PackedScene" uid="uid://b3vwbokh7vj0l" path="res://assets/projectile/GrenadeSubBullet.tscn" id="2_iafa7"]
+[ext_resource type="AudioStream" uid="uid://bgoeu5nvfvt5" path="res://audio/noise/weapon/sin_launch.wav" id="3_iafa7"]
+[ext_resource type="Material" uid="uid://deaiqobly2dbe" path="res://sprites/objects/shader/unshaded_material.tres" id="4_dw7fe"]
+[ext_resource type="Texture2D" uid="uid://cjkjdrc8oc2kw" path="res://sprites/weapons/projectiles/grenade_bullet.png" id="5_iafa7"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_hv2lo"]
+radius = 1.0
+
+[node name="ProjectileBullet" type="CharacterBody2D" unique_id=178175801 node_paths=PackedStringArray("shoot_from", "img", "body")]
+collision_layer = 0
+collision_mask = 8
+script = ExtResource("1_vfwnn")
+bullet = ExtResource("2_iafa7")
+source_name = "Player_Projectile_0"
+shoot_from = NodePath("Sprite2D")
+amount = 24
+collision_only_enemy = true
+img = NodePath("Sprite2D")
+body = NodePath(".")
+spd = 427.5
+radius = 16.0
+rot_spd = 11.0
+gravity = -237.334
+grav_accel = 600.0
+by_lifetime = true
+lifetime = 15.0
+shot_sound = ExtResource("3_iafa7")
+death_quote = Array[String](["\"GRENADE!!!\""])
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1458183932]
+material = ExtResource("4_dw7fe")
+scale = Vector2(0.7, 0.7)
+texture = ExtResource("5_iafa7")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1551581519]
+shape = SubResource("CircleShape2D_hv2lo")

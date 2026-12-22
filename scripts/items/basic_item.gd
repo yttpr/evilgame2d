@@ -76,6 +76,8 @@ func _destroy_item() -> void:
 	handler._break_item()
 	handler._set_item(slot_index, null)
 
+func _on_destroy() -> void:
+	pass
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:

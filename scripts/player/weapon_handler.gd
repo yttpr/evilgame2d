@@ -414,7 +414,7 @@ func _process(delta: float) -> void:
 	var mouse = to_global(get_local_mouse_position())
 	
 	#reset melee
-	if last_mouse_pos.distance_to(mouse) <= 1:
+	if last_mouse_pos.distance_to(mouse) <= 10:
 		if ready_reset:
 			_reset_melee()
 			ready_reset = false

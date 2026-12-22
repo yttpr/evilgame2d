@@ -98,15 +98,19 @@ func _cleanup() -> void:
 	Manager.current_weapons.assign(data.base_weapons)
 	Manager._on_dead()
 # movement
+var input_direction : Vector2
 func get_input() -> void:
 	if is_dead or Manager.is_paused or Manager.lock_input:
 		velocity = Vector2.ZERO
 		return
-	var input_direction = Input.get_vector("ui_left", "ui_right", "ui_up", "ui_down")
+	input_direction = Input.get_vector("ui_left", "ui_right", "ui_up", "ui_down")
 	velocity = input_direction * _get_spd()
 func _get_spd() -> float:
 	return items._check_items("GetSpd", mov_spd, null, self)
 
+func _make_movement(delta : float = 0.0) -> void:
+	velocity = items._check_items("AdditionalVelocity", Vector2(velocity), inertia, self)
+	super._make_movement(delta)
 
 func _physics_process(delta: float) -> void:
 	if is_dead:

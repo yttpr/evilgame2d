@@ -7,7 +7,7 @@
 [resource]
 script = ExtResource("3_redy7")
 id = "Letter_B"
-identify = Array[String](["Pale Letter", "Active item, Right Click to use.", "Heals 1 HP. Two uses."])
+identify = Array[String](["2nd Letter", "Active item, Right Click to use.", "Heals 1 HP. Two uses."])
 image = ExtResource("1_yfegx")
 active = true
 logic = ExtResource("2_rik84")

@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://c8g1nvxdpwy6r"]
+
+[ext_resource type="Texture2D" uid="uid://bjcttv5kdq4de" path="res://sprites/items/broom.png" id="1_m7ckd"]
+[ext_resource type="Script" uid="uid://cip5cexhvqo1q" path="res://scripts/items/uniques/sprint_active.gd" id="2_1g7t3"]
+[ext_resource type="Script" uid="uid://dpfdpn0uv0xmi" path="res://scripts/items/item_data.gd" id="3_qeex7"]
+
+[resource]
+script = ExtResource("3_qeex7")
+id = "Broom"
+identify = Array[String](["Broom", "Active item, Right Click to use.", "Dash in the direction you're moving, becoming invincible for half a second."])
+image = ExtResource("1_m7ckd")
+active = true
+logic = ExtResource("2_1g7t3")
+cost_type = "Cooldown"
+cost_amt = 5.0
+metadata/_custom_type_script = "uid://dpfdpn0uv0xmi"

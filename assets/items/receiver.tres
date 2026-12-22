@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://d1ynnw2ve711y"]
+
+[ext_resource type="Texture2D" uid="uid://bc8qfh1jjrnow" path="res://sprites/items/receiver.png" id="1_lo5wk"]
+[ext_resource type="Script" uid="uid://d36wa0k12t8yf" path="res://scripts/items/uniques/active_attack_item.gd" id="2_3no0u"]
+[ext_resource type="Script" uid="uid://dpfdpn0uv0xmi" path="res://scripts/items/item_data.gd" id="3_cbjwl"]
+
+[resource]
+script = ExtResource("3_cbjwl")
+id = "Receiver"
+identify = Array[String](["Receiver", "Active item, Right Click to use.", "Throws an explosive projectile in the direction you're aiming. Does not cause self damage."])
+image = ExtResource("1_lo5wk")
+active = true
+logic = ExtResource("2_3no0u")
+cost_type = "Cooldown"
+cost_amt = 15.0
+metadata/_custom_type_script = "uid://dpfdpn0uv0xmi"

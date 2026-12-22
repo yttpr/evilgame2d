@@ -5,9 +5,7 @@
 [ext_resource type="PackedScene" uid="uid://ba2nv6b0hdpia" path="res://assets/projectile/AAAnotherBouncelessHitscan.tscn" id="2_ixn6c"]
 [ext_resource type="Material" uid="uid://deaiqobly2dbe" path="res://sprites/objects/shader/unshaded_material.tres" id="3_t5vki"]
 [ext_resource type="Texture2D" uid="uid://bwvecayy8io22" path="res://sprites/weapons/projectiles/eye_spawn_bullet.png" id="4_ixn6c"]
-
-[sub_resource type="CircleShape2D" id="CircleShape2D_4y7nh"]
-radius = 650.0
+[ext_resource type="PackedScene" uid="uid://bwbfesojddlr1" path="res://assets/projectile/tracks_enemies_area.tscn" id="6_ixn6c"]
 
 [node name="ProjectileBullet" type="Node2D" unique_id=1660456756 node_paths=PackedStringArray("img", "shoot_from")]
 script = ExtResource("1_anmt1")
@@ -25,12 +23,7 @@ death_quote = Array[String](["\"My little buddy.\"", "\"We will watch you.\"", "
 material = ExtResource("3_t5vki")
 texture = ExtResource("4_ixn6c")
 
-[node name="Area2D" type="Area2D" parent="." unique_id=1737268058]
-collision_layer = 0
-collision_mask = 512
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=934512806]
-shape = SubResource("CircleShape2D_4y7nh")
+[node name="Area2D" parent="." unique_id=168438537 instance=ExtResource("6_ixn6c")]
 
 [connection signal="body_entered" from="Area2D" to="." method="_on_body_entered"]
 [connection signal="body_exited" from="Area2D" to="." method="_on_body_exited"]

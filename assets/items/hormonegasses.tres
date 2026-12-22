@@ -7,7 +7,7 @@
 [resource]
 script = ExtResource("3_j10dt")
 id = "HormoneGasses"
-identify = Array[String](["Hormone Gasses", "Active item, Right Click to swap health axes.", "All weapons are now aligned with your axis."])
+identify = Array[String](["Hormone Gasses", "Active item, Right Click to invert your axis.", "All weapons are now aligned with your axis."])
 image = ExtResource("1_xq2b0")
 active = true
 logic = ExtResource("2_xq2b0")

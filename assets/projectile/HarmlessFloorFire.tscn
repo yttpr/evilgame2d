@@ -27,7 +27,7 @@ lifetime = 5.0
 tracer_width = 12.0
 tracer_time = 0.1
 audio_mod = 6.0
-death_quote = Array[String](["\"You walked into fire, what did you expect?\"", "\"Don't set fire in a wooden house.\"", "\"Beam in bicycle spokes image.\""])
+death_quote = Array[String](["\"You walked into fire, what did you expect?\"", "\"Don't set fire in a wooden house.\"", "\"Beam in bicycle spokes image.\"", "\"The Pale Sun approaches...\"", "\"Encroaching on your reality...\"", "\"You brought it in here.\"", "\"What did you expect?\"", "\"The Pale Star shows no mercy.\"", "\"The Pale Star grants no forgiveness.\"", "\"The Pale Sky destroys all.\"", "\"None survive under the Pale Sky.\""])
 
 [node name="Ground" type="Sprite2D" parent="." unique_id=1103527450]
 z_index = -3

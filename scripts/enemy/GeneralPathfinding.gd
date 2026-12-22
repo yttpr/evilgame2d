@@ -36,6 +36,7 @@ func _set_follow(field : Node2D, need_see := false) -> void:
 		_set_target(Vector2(Follow_Target.global_position))
 
 @export var is_summon : bool
+@export var do_not_add : bool
 func _ready() -> void:
 	speed = Movable.mov_spd * randf_range(0.85, 1.15)
 	can_move = true
@@ -45,6 +46,8 @@ func _ready() -> void:
 		await get_tree().process_frame
 	if !is_summon:
 		Manager._get_world().Enemies.append(Movable)
+	elif !do_not_add:
+		Manager._get_world().NonEnemies.append(Movable)
 	if Movable.is_boss:
 		Manager._get_world().Bosses.append(Movable)
 

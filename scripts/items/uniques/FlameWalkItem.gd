@@ -41,7 +41,7 @@ func _shoot_buddy(dir : Vector2) -> void:
 	if source_index >= source_mod.length():
 		source_index = 0
 	proj.visible = true
-	var sin = str(handler.Player.items._check_items("GetDmgType", "Sin", handler.Player.weapon_handler.weapons[handler.Player.weapon_handler.gun_index], handler.Player.weapon_handler))
+	var sin = str(handler.Player.items._check_items("GetDmgType", "Sin", data, handler))
 	proj._set_basic_data(1, sin, 0.0)
 	proj._set_collision(proj.source, Manager.collision_walls, handler.Player.Hitbox)
 	proj.y_change = 0.0

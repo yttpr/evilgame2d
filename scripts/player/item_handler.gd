@@ -54,6 +54,7 @@ func _set_item(index : int, data : ItemData) -> void:
 			active = null
 		elif index >= 0 and index < max_passives:
 			if passives[index]:
+				passives[index]._on_destroy()
 				passives[index].queue_free()
 				if passives[index].data.reset_player:
 					passives[index] = null
@@ -62,6 +63,7 @@ func _set_item(index : int, data : ItemData) -> void:
 	elif data.active:
 		#remove last
 		if active:
+			active._on_destroy()
 			active.queue_free()
 			if active.data.reset_player:
 				active = null
@@ -90,6 +92,7 @@ func _set_item(index : int, data : ItemData) -> void:
 			return
 		#remove last
 		if passives[index]:
+			passives[index]._on_destroy()
 			passives[index].queue_free()
 			if passives[index].data.reset_player:
 				passives[index] = null

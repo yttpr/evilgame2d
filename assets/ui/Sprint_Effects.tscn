@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://b4sgasxhwxqox"]
+
+[ext_resource type="Script" uid="uid://bojc2kqton6uy" path="res://scripts/weapons/bullet_gib_animator.gd" id="1_gr6ui"]
+[ext_resource type="Texture2D" uid="uid://b02j4ji7tlovs" path="res://sprites/ui/sprint_effects.png" id="3_uvvj8"]
+
+[node name="BulletGib" type="Node2D" unique_id=648902740 node_paths=PackedStringArray("sprite")]
+script = ExtResource("1_gr6ui")
+sprite = NodePath("Sprite2D")
+tick_spd = 0.1
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=571297780]
+scale = Vector2(2, 2)
+texture = ExtResource("3_uvvj8")
+hframes = 8

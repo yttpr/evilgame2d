@@ -16,6 +16,7 @@ var orig_color : Color
 @export var volumes : Array[float]
 
 @export var Enemies : Array[BaseBody] = []
+@export var NonEnemies : Array[BaseBody] = []
 @export var Bosses : Array[BaseBody] = []
 @export var EnemySpawnLocs : Array[EnemySpawner] = []
 
@@ -86,4 +87,6 @@ func _calc_color(delta : float) -> void:
 
 func _post_alert(alert_name : String, sender : Node2D, args : Variant) -> void:
 	for enemy in Enemies:
+		enemy._listen_alert(alert_name, sender, args)
+	for enemy in NonEnemies:
 		enemy._listen_alert(alert_name, sender, args)

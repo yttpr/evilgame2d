@@ -103,6 +103,7 @@ Movable = NodePath("..")
 Weapon = NodePath("../EnemyWeapon")
 nav_agent = NodePath("NavigationAgent2D")
 is_summon = true
+do_not_add = true
 
 [node name="NavigationAgent2D" type="NavigationAgent2D" parent="brain" unique_id=54911781]
 path_postprocessing = 1

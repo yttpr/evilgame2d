@@ -108,6 +108,8 @@ func _ready() -> void:
 @export var handler : WeaponManager
 
 func _on_body_entered(body) -> void:
+	if is_melee and Manager.Player and Manager.Player.is_dead:
+		return
 	if check_line_walls:
 		if !_can_target(body):
 			return
