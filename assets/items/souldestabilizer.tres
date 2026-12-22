@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://dlaxqwln0fwnh"]
+
+[ext_resource type="Texture2D" uid="uid://cjdsrdb53kp16" path="res://sprites/items/clip_condition.png" id="1_f5p74"]
+[ext_resource type="Script" uid="uid://bb2wssj55pywf" path="res://scripts/items/uniques/maxclipcondition_weapon.gd" id="2_6cta8"]
+[ext_resource type="Script" uid="uid://dpfdpn0uv0xmi" path="res://scripts/items/item_data.gd" id="3_fykfn"]
+
+[resource]
+script = ExtResource("3_fykfn")
+id = "SoulDestabilizer"
+identify = Array[String](["Soul Destabilizer", "\"GONE!??\"", "If a weapon's damage is 1 or lower, increase it's clip size by 25%."])
+image = ExtResource("1_f5p74")
+logic = ExtResource("2_6cta8")
+reset_player = true
+description = "Increase maximum clip size on all weapons by 1."
+metadata/_custom_type_script = "uid://dpfdpn0uv0xmi"

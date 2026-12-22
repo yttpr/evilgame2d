@@ -2,17 +2,18 @@
 
 [ext_resource type="Texture2D" uid="uid://bqnfhwboeadvi" path="res://sprites/items/knockback_up.png" id="1_5k353"]
 [ext_resource type="Script" uid="uid://dpfdpn0uv0xmi" path="res://scripts/items/item_data.gd" id="2_h1t37"]
+[ext_resource type="Script" uid="uid://cnacujydv0e0n" path="res://scripts/items/uniques/thresholddamagebuff.gd" id="2_hygsq"]
 
 [resource]
 script = ExtResource("2_h1t37")
 id = "SecondStop"
-identify = Array[String](["Second Stop", "\"Between here and there.\"", "Increases knockback dealt."])
+identify = Array[String](["Second Stop", "Increases knockback dealt.", "Increases damage dealt over 2 by 2."])
 image = ExtResource("1_5k353")
+logic = ExtResource("2_hygsq")
 multi_mod = Dictionary[String, float]({
 "GetDmgKnockback": 3.0,
 "SetDmgKnockback": 3.0
 })
-trigger_displays = Array[String](["GetDmgKnockback"])
 reset_player = true
 description = "Triple knockback dealt."
 metadata/_custom_type_script = "uid://dpfdpn0uv0xmi"

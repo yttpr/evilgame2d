@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://mhyb1ae2fk0g"]
+
+[ext_resource type="Texture2D" uid="uid://dk43vewkia4p8" path="res://sprites/items/guardianangel.png" id="1_mlptr"]
+[ext_resource type="Script" uid="uid://l2s6nkfu7t2v" path="res://scripts/items/uniques/preventdeathitem.gd" id="2_xggef"]
+[ext_resource type="Script" uid="uid://dpfdpn0uv0xmi" path="res://scripts/items/item_data.gd" id="3_c7a8w"]
+
+[resource]
+script = ExtResource("3_c7a8w")
+id = "Forever"
+identify = Array[String](["Forever", "Damage taken above 1 is reduced by 1.", "This item will sacrifice itself automatically to prevent death once."])
+image = ExtResource("1_mlptr")
+logic = ExtResource("2_xggef")
+cost_type = "Item"
+metadata/_custom_type_script = "uid://dpfdpn0uv0xmi"

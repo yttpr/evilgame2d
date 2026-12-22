@@ -54,10 +54,10 @@ offset_bottom = 218.0
 [node name="BoundsHolder" type="Node2D" parent="." unique_id=621260401]
 
 [node name="top_right_bound" type="Node2D" parent="BoundsHolder" unique_id=181739854]
-position = Vector2(859, 119)
+position = Vector2(812, 119)
 
 [node name="bottom_left_bound" type="Node2D" parent="BoundsHolder" unique_id=1794074131]
-position = Vector2(218, 634)
+position = Vector2(328, 634)
 
 [node name="AimReticle" type="Sprite2D" parent="." unique_id=219192198 node_paths=PackedStringArray("identifier")]
 visible = false

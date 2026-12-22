@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://dw0suif6v255h"]
+
+[ext_resource type="Texture2D" uid="uid://bbsa8uhe0v03o" path="res://sprites/items/sanddial.png" id="1_o8qps"]
+[ext_resource type="Script" uid="uid://ihuln2uqhpy" path="res://scripts/items/uniques/manualcrit_item.gd" id="2_jg72r"]
+[ext_resource type="Script" uid="uid://dpfdpn0uv0xmi" path="res://scripts/items/item_data.gd" id="3_jn7nq"]
+
+[resource]
+script = ExtResource("3_jn7nq")
+id = "SandDial"
+identify = Array[String](["Sand Dial", "Active item, Right Click to use.", "The next attack you perform will deal double damage."])
+image = ExtResource("1_o8qps")
+active = true
+logic = ExtResource("2_jg72r")
+cost_type = "Cooldown"
+cost_amt = 8.0
+metadata/_custom_type_script = "uid://dpfdpn0uv0xmi"

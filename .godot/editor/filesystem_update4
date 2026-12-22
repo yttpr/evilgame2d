@@ -312,3 +312,16 @@ res://assets/projectile/PumpkinSubBullet.tscn
 res://assets/projectile/GrenadeSubBullet.tscn
 res://assets/items/receiver.tres
 res://assets/items/gluehundred.tres
+res://scripts/items/uniques/thresholddamagebuff.gd
+res://scripts/items/uniques/maxclipcondition_weapon.gd
+res://assets/items/maxclipcondition.tres
+res://scripts/items/uniques/preventdeathitem.gd
+res://assets/items/guardianangel.tres
+res://assets/items/forever.tres
+res://assets/items/souldestabilizer.tres
+res://scripts/items/uniques/manualcrit_item.gd
+res://assets/items/manualcrits.tres
+res://assets/items/sanddial.tres
+res://scripts/items/uniques/maxhealpot_item.gd
+res://assets/items/maxhealpot.tres
+res://assets/items/blooddiamond.tres

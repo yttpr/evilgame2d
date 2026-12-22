@@ -35,6 +35,8 @@ func _has_items() -> bool:
 
 func _check_items(parameter : String, input : Variant, special = null, caller = Manager.Player) -> Variant:
 	var hold = input
+	if hold is float or hold is int:
+		hold += Manager._get_run_arg("PlayerPermenantStat_" + parameter, 0)
 	for item in passives:
 		if !item:
 			continue

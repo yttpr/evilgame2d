@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://c8aw2edg4be5x"]
+
+[ext_resource type="Texture2D" uid="uid://dp4idx70ib8mn" path="res://sprites/items/blood_diamond.png" id="1_irnvd"]
+[ext_resource type="Script" uid="uid://dcbv0gs51r5b8" path="res://scripts/items/uniques/maxhealpot_item.gd" id="2_6lb11"]
+[ext_resource type="Script" uid="uid://dpfdpn0uv0xmi" path="res://scripts/items/item_data.gd" id="3_is7mp"]
+
+[resource]
+script = ExtResource("3_is7mp")
+id = "BloodDiamond"
+identify = Array[String](["Blood Diamond", "Active item, Right Click to use. Consumed on activation.", "Permenantly increase max health by 3. Heal 3 health."])
+image = ExtResource("1_irnvd")
+active = true
+logic = ExtResource("2_6lb11")
+cost_type = "Item"
+description = "Consume to fully heal."
+metadata/_custom_type_script = "uid://dpfdpn0uv0xmi"
