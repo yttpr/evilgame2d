@@ -408,7 +408,7 @@ res://assets/items/pools/main_item_pool.tres::09eff37cf4dc5ed7f799700bf0a04061::
 res://assets/items/dial.tres::57bb940486ea3db656614bf2476c4b43::1797912088::res://.godot/exported/133200997/export-a90f451ecd7bd61cb5af483194876e4e-dial.res
 res://assets/items/frequencyisolator.tres::9009785ba917fe0c16370975c8b90c68::1797903582::res://.godot/exported/133200997/export-85b6404f54f126d249fe18b5ee32a3e0-frequencyisolator.res
 res://assets/items/glasscompass.tres::b6a62f9593cd14d15fec3893fd4ffc4f::1797063053::res://.godot/exported/133200997/export-53fe23fb2b0894dcf4983776a412a63b-glasscompass.res
-res://assets/items/gluehundred.tres::5f725d0275bae037a674b8e575c8214c::1797071989::res://.godot/exported/133200997/export-66774ca19df3ce19331eef62e5465925-gluehundred.res
+res://assets/items/gluehundred.tres::846b37ae8b740430882461838080c0dd::1797929906::res://.godot/exported/133200997/export-66774ca19df3ce19331eef62e5465925-gluehundred.res
 res://assets/items/martyr.tres::df36cd8d60152e01b1f8bd63ea72a0e0::1797904658::res://.godot/exported/133200997/export-2e4cc7038389ac0a7c93e6447590cb52-martyr.res
 res://assets/items/healpot.tres::5cbb6da4c6e35ba29630c8e7146ac2b7::1797900903::res://.godot/exported/133200997/export-bbce70592077a297d5595cef29f78d32-healpot.res
 res://assets/items/greed.tres::bbc1d22083c6540e9307695f663157aa::1797903582::res://.godot/exported/133200997/export-b465e45b5f6a7ea620a71acd0a54761f-greed.res
@@ -416,7 +416,7 @@ res://assets/items/hexedscope.tres::d636d1c5114946b17841d4c0461626ae::1797910522
 res://assets/items/secondstop.tres::5972f4fd3f48aad8ee67c109852c4c0a::1797910541::res://.godot/exported/133200997/export-d9ddde51c2c5fb6055a971615ce5a96d-secondstop.res
 res://assets/items/silverbullet.tres::3e6ad5afc2a29780a30f7b721c226dbb::1797063252::res://.godot/exported/133200997/export-b69431396214559e75b57891706ea979-silverbullet.res
 res://assets/items/stalkinglens.tres::fa03dd7eb7fa99f32cac123699f8dbb9::1797071969::res://.godot/exported/133200997/export-3becae5e165deed7660bb10415a82c64-stalkinglens.res
-res://assets/items/springlocks.tres::d14f0849c430b5312b4b8788ce506141::1797640932::res://.godot/exported/133200997/export-4835199c520bccd4cb3cf7ac5b982e7b-springlocks.res
+res://assets/items/springlocks.tres::f45646804472f81f38fa1071445c1034::1797930424::res://.godot/exported/133200997/export-4835199c520bccd4cb3cf7ac5b982e7b-springlocks.res
 res://assets/items/stargazer.tres::297dda04fc1c5a4ad138c6249b5bf63d::1797901966::res://.godot/exported/133200997/export-22aabc35045081a84f0ec95e89a03904-stargazer.res
 res://assets/levels/level1/item_draw.tscn::95caba5f5d4dd0a839d99f9291de6d54::1797312493::res://.godot/exported/133200997/export-e6d177d58103eba20e34f0f27d742f93-item_draw.scn
 res://assets/objects/item_pickup.tscn::2a2703c8e9fe748cdc20ce8f9535e170::1797063403::res://.godot/exported/133200997/export-157950dd05d14154f389faa7e9c1ae5e-item_pickup.scn
@@ -581,13 +581,13 @@ res://assets/items/nevermind.tres::659b7558cca7063eabd90f69fccea4c1::1797900118:
 res://assets/items/palestar.tres::9e5c5e0966ef8e76090d39a25dce8b60::1797908897::res://.godot/exported/133200997/export-faf611552b00df51125af76052bde04d-palestar.res
 res://assets/items/ninekey.tres::a42b05fa8ffd42bcff62dbeb91934061::1797912366::res://.godot/exported/133200997/export-e796b6850f16606756bf0546801ff674-ninekey.res
 res://assets/items/hormonegasses.tres::6068b8550aa49f1647afc55370d8d5ff::1797917126::res://.godot/exported/133200997/export-3db20b55f5e6831a33b3f10be47985eb-hormonegasses.res
-res://assets/items/wrongnoose.tres::cde848411a8c44708da15d186bedf05c::1797905536::res://.godot/exported/133200997/export-466d0af5534b23cddccaa6f2453455dd-wrongnoose.res
-res://assets/levels/level1/dark_corridor/darkworld/dark_shore/static/static_main/static_war/static_war.tscn::f333494fdc680597072897a738f2b1c4::1797925291::res://.godot/exported/133200997/export-6362be1922db8ce673dfd4ae4213a961-static_war.scn
+res://assets/items/wrongnoose.tres::df18253a3210717e23abf6a98d1a7fcc::1797930374::res://.godot/exported/133200997/export-466d0af5534b23cddccaa6f2453455dd-wrongnoose.res
+res://assets/levels/level1/dark_corridor/darkworld/dark_shore/static/static_main/static_war/static_war.tscn::f333494fdc680597072897a738f2b1c4::1797965517::res://.godot/exported/133200997/export-6362be1922db8ce673dfd4ae4213a961-static_war.scn
 res://assets/projectile/HarmlessFloorFire.tscn::17a3b0e5e311226cc4b4de0716118b5c::1797919829::res://.godot/exported/133200997/export-d8e34912c2513e4ac2493bd2b4f84af3-HarmlessFloorFire.scn
 res://assets/projectile/NevermindBurst.tscn::1705d6780b06a6c31f012d7dbaee026b::1797899870::res://.godot/exported/133200997/export-41fc0de713146418d1f29a141a1df0fe-NevermindBurst.scn
 res://assets/projectile/SolitaireBullet.tscn::f6fa4eba0708e7a67cd270a02aff440e::1797899695::res://.godot/exported/133200997/export-a0d361b86eb9894451c7c3b3a90b71d6-SolitaireBullet.scn
 res://assets/ui/crit_icon.tscn::6b4da5ef8cb809740239bec7064c946a::1797908995::res://.godot/exported/133200997/export-6ab285fb36efd519cf99fa4dcd3d7be2-crit_icon.scn
-res://assets/items/another_gun.tres::e85071cc01ac3596964a8ab221443b58::1797926970::res://.godot/exported/133200997/export-a42ab067e4da404cc088aff460ca895b-another_gun.res
+res://assets/items/another_gun.tres::3e7e03fa79a6371455729251e83d5396::1797965517::res://.godot/exported/133200997/export-a42ab067e4da404cc088aff460ca895b-another_gun.res
 res://assets/items/broom.tres::6dff116c3d18e77b7de50d65b5f93905::1797926668::res://.godot/exported/133200997/export-4cc569af56c413c14d8055fb1509d0aa-broom.res
 res://assets/items/receiver.tres::6517e573a499f108b8f344138988053d::1797929107::res://.godot/exported/133200997/export-c42b3508113fbc4fcfce7bb4a31a4020-receiver.res
 res://assets/projectile/AutoItemBullet.tscn::620056d1087716e524099b6373babd69::1797923392::res://.godot/exported/133200997/export-080c5afa097a3faa7ea1b9951db7168d-AutoItemBullet.scn

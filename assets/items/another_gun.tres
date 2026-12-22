@@ -1,7 +1,7 @@
 [gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://ddji5tdvkrsym"]
 
 [ext_resource type="Texture2D" uid="uid://bv4qskev426xo" path="res://sprites/items/another_gun.png" id="1_6psx8"]
-[ext_resource type="Script" uid="uid://d36wa0k12t8yf" path="res://scripts/items/uniques/active_attack_item.gd" id="2_6psx8"]
+[ext_resource type="Script" uid="uid://dy5i820dhf5ja" path="res://scripts/items/uniques/auto_attack_item.gd" id="2_6psx8"]
 [ext_resource type="Script" uid="uid://dpfdpn0uv0xmi" path="res://scripts/items/item_data.gd" id="3_dlekg"]
 
 [resource]

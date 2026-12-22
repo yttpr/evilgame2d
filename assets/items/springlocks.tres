@@ -12,6 +12,6 @@ image = ExtResource("1_104hc")
 active = true
 logic = ExtResource("2_uxlyf")
 cost_type = "Cooldown"
-cost_amt = 15.0
+cost_amt = 10.0
 description = "Instantly fully reload the held weapon."
 metadata/_custom_type_script = "uid://dpfdpn0uv0xmi"

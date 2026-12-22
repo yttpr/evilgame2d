@@ -12,5 +12,5 @@ image = ExtResource("1_gmr20")
 active = true
 logic = ExtResource("2_grjln")
 cost_type = "Cooldown"
-cost_amt = 60.0
+cost_amt = 30.0
 metadata/_custom_type_script = "uid://dpfdpn0uv0xmi"
