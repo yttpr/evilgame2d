@@ -7,8 +7,9 @@
 [ext_resource type="Resource" uid="uid://c80j155sx68an" path="res://assets/items/alarm.tres" id="4_qovb2"]
 [ext_resource type="Resource" uid="uid://cwam3pdcyiobt" path="res://assets/items/familiarbook.tres" id="5_nk8tl"]
 [ext_resource type="Resource" uid="uid://c8g1nvxdpwy6r" path="res://assets/items/broom.tres" id="6_6yx3f"]
+[ext_resource type="Resource" uid="uid://b6lsy2pgcslek" path="res://assets/items/springlocks.tres" id="7_g3cbs"]
 
 [resource]
 script = ExtResource("2_5mnyp")
-base_pool = Array[ExtResource("1_5udck")]([ExtResource("2_28kkj"), ExtResource("3_28kkj"), ExtResource("4_qovb2"), ExtResource("5_nk8tl"), ExtResource("6_6yx3f")])
+base_pool = Array[ExtResource("1_5udck")]([ExtResource("2_28kkj"), ExtResource("3_28kkj"), ExtResource("4_qovb2"), ExtResource("5_nk8tl"), ExtResource("6_6yx3f"), ExtResource("7_g3cbs")])
 metadata/_custom_type_script = "uid://wit6uv4lanen"

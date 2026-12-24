@@ -7,6 +7,14 @@
 [ext_resource type="Texture2D" uid="uid://b3sq8opvxn086" path="res://sprites/enemies/gibs/brain_matter_small.png" id="5_fb7yw"]
 [ext_resource type="Script" uid="uid://cg2xf6ds8o6hj" path="res://scripts/enemy/gib_data.gd" id="6_nfxni"]
 [ext_resource type="Texture2D" uid="uid://2ykl16y4fnal" path="res://sprites/enemies/gibs/spine_bit.png" id="6_wurgu"]
+[ext_resource type="Texture2D" uid="uid://ch40j1o11xs5s" path="res://sprites/enemies/gibs/small_chunk_flesh.png" id="7_nfxni"]
+[ext_resource type="Texture2D" uid="uid://rvjrsqhnnqa2" path="res://sprites/enemies/gibs/small_flesh.png" id="8_3g75r"]
+[ext_resource type="Texture2D" uid="uid://cs54vsp37amlj" path="res://sprites/enemies/gibs/spine_bone.png" id="9_11fj1"]
+[ext_resource type="Texture2D" uid="uid://byoinkest3kip" path="res://sprites/enemies/gibs/anatomical_heart.png" id="10_0o71q"]
+[ext_resource type="Texture2D" uid="uid://cnwdlyvpag82d" path="res://sprites/enemies/gibs/fat_small_chunk.png" id="11_3g75r"]
+[ext_resource type="Texture2D" uid="uid://b31568eu1tt5x" path="res://sprites/enemies/gibs/lungs.png" id="12_0o71q"]
+[ext_resource type="Texture2D" uid="uid://cchqd7gvj1w0s" path="res://sprites/enemies/gibs/liver.png" id="13_lm8rf"]
+[ext_resource type="Texture2D" uid="uid://nrrucdpupkvg" path="res://sprites/enemies/gibs/brain_matter_med.png" id="14_lm8rf"]
 
 [resource]
 script = ExtResource("6_nfxni")
@@ -14,8 +22,8 @@ blood_amt = 3
 blood_color_1 = Color(0.89411765, 0, 0, 1)
 blood_color_2 = Color(0.40392157, 0, 0, 1)
 floor_blood_amt = 1
-images = Array[Texture2D]([ExtResource("1_ybcca"), ExtResource("2_g1c6a"), ExtResource("3_bmm0l"), ExtResource("2_fb7yw"), ExtResource("5_fb7yw"), ExtResource("6_wurgu")])
-img_amts = Array[int]([1, 1, 1, 5, 3, 2])
-weights = Array[float]([1.5, 1.0, 1.0, 1.0, 1.0, 1.0])
-does_rotate = Array[bool]([false, true, true, true, true, true])
+images = Array[Texture2D]([ExtResource("1_ybcca"), ExtResource("2_g1c6a"), ExtResource("3_bmm0l"), ExtResource("2_fb7yw"), ExtResource("5_fb7yw"), ExtResource("6_wurgu"), ExtResource("7_nfxni"), ExtResource("8_3g75r"), ExtResource("9_11fj1"), ExtResource("10_0o71q"), ExtResource("11_3g75r"), ExtResource("12_0o71q"), ExtResource("13_lm8rf"), ExtResource("14_lm8rf")])
+img_amts = Array[int]([1, 1, 1, 3, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1])
+weights = Array[float]([1.5, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 0.8, 1.0, 1.0, 1.0, 1.5, 1.0, 1.0])
+does_rotate = Array[bool]([false, true, true, true, true, true, true, true, true, true, true, true, true, true])
 metadata/_custom_type_script = "uid://cg2xf6ds8o6hj"

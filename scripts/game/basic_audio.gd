@@ -32,7 +32,7 @@ func _ready() -> void:
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
 	
-	if oneshot and !self.playing:
+	if oneshot and !self.playing and !Manager.is_paused:
 		self.queue_free()
 	
 	if Manager.is_paused and !is_paused and playing:

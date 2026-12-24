@@ -1,3 +1,4 @@
+LoopingBasicAudio
 Sprite2D
 AimReticle
 PlayerWarper
@@ -12,4 +13,3 @@ ColorRect
 Node2D
 IdentifyIconIdentifier
 TextureButton
-Label

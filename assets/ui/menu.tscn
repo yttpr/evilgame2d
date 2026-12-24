@@ -30,9 +30,14 @@
 [ext_resource type="Texture2D" uid="uid://bail3yf3qe2at" path="res://sprites/ui/reticle_disabled_unpressed.png" id="23_co6hf"]
 [ext_resource type="Texture2D" uid="uid://d02ovbtlahh2n" path="res://sprites/ui/reticle_disabled_pressed.png" id="24_f71df"]
 [ext_resource type="Texture2D" uid="uid://dnlrrm233rm2c" path="res://sprites/ui/identifier_enabled_unpressed.png" id="25_fblmb"]
+[ext_resource type="Texture2D" uid="uid://des450211elnh" path="res://sprites/ui/gibs_enabled_unpressed.png" id="25_qr0kj"]
 [ext_resource type="Texture2D" uid="uid://dh40pprijf5ka" path="res://sprites/ui/identifier_enabled_pressed.png" id="26_4q6pu"]
+[ext_resource type="Texture2D" uid="uid://kgpu17j8csbd" path="res://sprites/ui/gibs_enabled_pressed.png" id="26_ydtlp"]
 [ext_resource type="Script" uid="uid://dhxe6jktcc2cx" path="res://scripts/game/identifier_toggle_button.gd" id="27_1svmb"]
+[ext_resource type="Script" uid="uid://46a47pyi52sk" path="res://scripts/game/gibs_toggle_button.gd" id="27_bewfy"]
+[ext_resource type="Texture2D" uid="uid://ctb3dg3nyp2xl" path="res://sprites/ui/gibs_disabled_unpressed.png" id="28_h685d"]
 [ext_resource type="Texture2D" uid="uid://cm00g7po1q2as" path="res://sprites/ui/identifier_disabled_unpressed.png" id="28_jartt"]
+[ext_resource type="Texture2D" uid="uid://bsbu2j0jrcqai" path="res://sprites/ui/gibs_disabled_pressed.png" id="29_qxn0b"]
 [ext_resource type="Texture2D" uid="uid://m756pr2hq0rx" path="res://sprites/ui/identifier_disabled_pressed.png" id="29_wo1xl"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_yofms"]
@@ -65,7 +70,7 @@ size_flags_horizontal = 4
 script = ExtResource("1_ugq0a")
 border = NodePath("TextureRect")
 buttons = [NodePath("TextureButton"), NodePath("ExitButton"), NodePath("SettingsButton"), NodePath("SuicideButton")]
-audiosliders = [NodePath("Noise"), NodePath("SettingsButton"), NodePath("Music"), NodePath("image_holder_audio"), NodePath("IdentifierToggleButton"), NodePath("ReticleToggleButton")]
+audiosliders = [NodePath("Noise"), NodePath("SettingsButton"), NodePath("Music"), NodePath("image_holder_audio"), NodePath("IdentifierToggleButton"), NodePath("ReticleToggleButton"), NodePath("GibsToggle")]
 death_handler = NodePath("text_holder")
 in_time = 1.0
 anim_spd = 2.0
@@ -175,6 +180,25 @@ normal_enabled = ExtResource("20_0vjfp")
 hover_enabled = ExtResource("21_fdi3b")
 normal_disabled = ExtResource("23_co6hf")
 hover_disabled = ExtResource("24_f71df")
+metadata/_custom_type_script = "uid://dhxe6jktcc2cx"
+
+[node name="GibsToggle" type="TextureButton" parent="." unique_id=598007747]
+z_index = 25
+material = ExtResource("1_eroip")
+layout_mode = 0
+offset_left = -476.0
+offset_top = -218.0
+offset_right = 36.0
+offset_bottom = 38.0
+rotation = -0.36068898
+scale = Vector2(0.5, 0.5)
+texture_normal = ExtResource("25_qr0kj")
+texture_hover = ExtResource("26_ydtlp")
+script = ExtResource("27_bewfy")
+normal_enabled = ExtResource("25_qr0kj")
+hover_enabled = ExtResource("26_ydtlp")
+normal_disabled = ExtResource("28_h685d")
+hover_disabled = ExtResource("29_qxn0b")
 metadata/_custom_type_script = "uid://dhxe6jktcc2cx"
 
 [node name="TextureRect" type="Sprite2D" parent="." unique_id=571275672]
@@ -1221,5 +1245,6 @@ texture = ExtResource("21_s5pc3")
 [connection signal="pressed" from="SuicideButton" to="SuicideButton" method="_botton_pressed"]
 [connection signal="pressed" from="IdentifierToggleButton" to="IdentifierToggleButton" method="_botton_pressed"]
 [connection signal="pressed" from="ReticleToggleButton" to="ReticleToggleButton" method="_botton_pressed"]
+[connection signal="pressed" from="GibsToggle" to="GibsToggle" method="_botton_pressed"]
 [connection signal="value_changed" from="Noise" to="Noise" method="_on_value_changed"]
 [connection signal="value_changed" from="Music" to="Music" method="_on_value_changed"]

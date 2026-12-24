@@ -18,7 +18,7 @@ collision_layer = 33032
 collision_mask = 0
 script = ExtResource("1_8488v")
 Identify = Array[String](["Traffic Cone", "Can be destroyed."])
-HP = 6
+HP = 3
 image = NodePath("Sprite2D")
 gibs = ExtResource("2_8488v")
 

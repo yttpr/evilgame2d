@@ -124,8 +124,10 @@ func _change_weapon(amt : int) -> int:
 	Manager.current_gun_index = gun_index
 	_set_data(weapons[gun_index])
 	reload_tick = reload_lefts[gun_index]
+	var remain = remaining_clips[gun_index]
 	_set_reload(reload_lefts[gun_index] > 0, false)
-	current_clip = remaining_clips[gun_index]
+	current_clip = remain
+	remaining_clips[gun_index] = remain
 	delay_tick = delay_ticking[gun_index]
 	Player.ui.Ammo._set_loaded_amt(current_clip)
 	Player.ui.Weapons._set_active_weapon(gun_index)
@@ -143,7 +145,7 @@ func _input(event: InputEvent) -> void:
 	if Player.is_dead:
 		return
 	if event is InputEventKey and event.pressed:
-		if event.keycode == KEY_R and !is_reloading:
+		if event.keycode == Manager.reload_key and !is_reloading:
 			_set_reload(current_clip < max_clip)
 		if event.keycode == KEY_TAB:
 			_change_weapon(gun_index + 1)
@@ -254,8 +256,9 @@ func _shoot() -> void:
 		source_index = 0
 	
 	current_clip -= 1
+	remaining_clips[gun_index] = current_clip
 	Player.ui.Ammo._spend_loaded(1)
-	delay_tick += shot_delay
+	delay_tick += Player.items._check_items("FireRateDelay", shot_delay, weapons[gun_index], self)
 	if current_clip <= 0 and !skip_auto_reload:
 		_set_reload(true)
 	
@@ -341,9 +344,9 @@ func _set_reload(reloading : bool, reset_alt : bool = true) -> void:
 		audio_player._play_sound(Manager.reload_loop, 5.0)
 		is_reloading = true
 		if reload_tick <= 0:
-			reload_tick = reload_time
+			reload_tick = Player.items._check_items("ReloadTime", reload_time, gun_index, self)
 		else:
-			reload_tick = min(reload_tick, reload_time)
+			reload_tick = min(reload_tick, Player.items._check_items("ReloadTime", reload_time, gun_index, self))
 	else:
 		reload_icon.visible = false
 		audio_player.stop()
@@ -351,6 +354,7 @@ func _set_reload(reloading : bool, reset_alt : bool = true) -> void:
 			audio_player._play_sound(weapons[gun_index].ready_audio, weapons[gun_index].audio_mod)
 		is_reloading = false
 		current_clip = max_clip
+		remaining_clips[gun_index] = current_clip
 		if reset_alt:
 			_reset_alt_clip()
 		Player.ui.Ammo._set_loaded_amt(current_clip)

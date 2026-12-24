@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://dyfyk03xlumk7"]
+
+[ext_resource type="Texture2D" uid="uid://wckbt28ggn2n" path="res://sprites/items/beheading.png" id="1_bp3by"]
+[ext_resource type="Script" uid="uid://cjuy25m4ipf0h" path="res://scripts/items/uniques/quickshot_bullets.gd" id="2_0p6fr"]
+[ext_resource type="Script" uid="uid://dpfdpn0uv0xmi" path="res://scripts/items/item_data.gd" id="3_mwbed"]
+
+[resource]
+script = ExtResource("3_mwbed")
+id = "Beheading"
+identify = Array[String](["Beheading", "Damaging enemies 3 times within 1 second grants you 1 ammo.", "Manually reloading empties the rest of your clip."])
+image = ExtResource("1_bp3by")
+logic = ExtResource("2_0p6fr")
+speed = 3
+metadata/_custom_type_script = "uid://dpfdpn0uv0xmi"

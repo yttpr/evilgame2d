@@ -15,6 +15,8 @@ extends Resource
 @export var multi_mod : Dictionary[String, float]
 ##trigger calls to pop up on
 @export var trigger_displays : Array[String]
+##0-3 (check max item speed)
+@export var speed : int = 1
 
 #costs
 @export var inert : bool

@@ -201,6 +201,7 @@ follow_node = NodePath("../cam_follow_node")
 cam_speed = 5.0
 ui_offset = Vector2(-556, -305)
 ui = NodePath("PlayerUi")
+decay_time_mod = 1.0
 
 [node name="PlayerUi" parent="camera" unique_id=433024491 instance=ExtResource("22_7vkm2")]
 z_index = 6

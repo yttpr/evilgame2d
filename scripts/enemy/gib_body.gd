@@ -81,8 +81,12 @@ func _down() -> void:
 	if fall_in_pit:
 		down.tween_callback(_check_pit)
 
+@export var disableable : bool = true
 func _process(delta : float) -> void:
-	move_and_slide()
+	if disableable and Manager.disable_gibs:
+		self.queue_free()
+	if self.velocity.length() > 0:
+		move_and_slide()
 	if start_tick < 0:
 		return
 	if Manager._get_world().ticks >= start_tick + tick_time:

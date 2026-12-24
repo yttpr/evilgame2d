@@ -4,12 +4,12 @@
 [ext_resource type="AudioStream" uid="uid://dgslrkh1dywph" path="res://audio/music/ambience/leave..mp3" id="2_n7edr"]
 [ext_resource type="AudioStream" uid="uid://btbfbw1sdgtk3" path="res://audio/music/ambience/thegreatwaveoffkanagawaisnotcopyrighted.mp3" id="3_38265"]
 [ext_resource type="AudioStream" uid="uid://bmo0twv4p3gdd" path="res://audio/music/ambience/what..mp3" id="4_1s7vl"]
-[ext_resource type="Material" uid="uid://deaiqobly2dbe" path="res://sprites/objects/shader/unshaded_material.tres" id="5_ccos7"]
 [ext_resource type="TileSet" uid="uid://dhm4svj5pimlu" path="res://assets/map/static_ground_tilesest.tres" id="6_u5aos"]
 [ext_resource type="TileSet" uid="uid://dod6brs7b1yhb" path="res://assets/map/static_delta_tilesest.tres" id="7_qg8ko"]
 [ext_resource type="TileSet" uid="uid://bwf7kea16rngc" path="res://assets/map/static_walls_tileset.tres" id="8_xj7n7"]
 [ext_resource type="PackedScene" uid="uid://do3ontetdl2fy" path="res://assets/characters/player_character.tscn" id="9_p2yu4"]
 [ext_resource type="PackedScene" uid="uid://doixcjk2sjcyo" path="res://assets/objects/door.tscn" id="10_4ri4h"]
+[ext_resource type="PackedScene" uid="uid://d1f8d34agol85" path="res://assets/objects/hanging_light_white.tscn" id="10_y55ht"]
 
 [node name="Level" type="Node2D" unique_id=1232676836 node_paths=PackedStringArray("canvasmodulate")]
 y_sort_enabled = true
@@ -21,14 +21,15 @@ volumes = Array[float]([0.0, -5.0, 0.0])
 water_pits = true
 
 [node name="under_layer1" type="TileMapLayer" parent="." unique_id=133627287]
+self_modulate = Color(0.5882353, 0.5882353, 0.5882353, 1)
 z_index = -10
 y_sort_enabled = true
-material = ExtResource("5_ccos7")
 tile_map_data = PackedByteArray("AAAFAPP/AwAAAAAAAAAFAPT/AwAAAAAAAAAFAPX/AwAAAAAAAAAFAPb/AwAAAAAAAAAFAPf/AwAAAAAAAAAFAPj/AwAAAAAAAAAFAPn/AwAAAAAAAAAGAPP/AwAAAAAAAAAGAPT/AwAAAAAAAAAGAPX/AwAAAAAAAAAGAPb/AwAAAAAAAAAGAPf/AwAAAAAAAAAGAPj/AwAAAAAAAAAGAPn/AwAAAAAAAAAHAPP/AwAAAAAAAAAHAPT/AwAAAAAAAAAHAPX/AwAAAAAAAAAHAPb/AwAAAAAAAAAHAPf/AwAAAAAAAAAHAPj/AwAAAAAAAAAHAPn/AwAAAAAAAAAIAPP/AwAAAAAAAAAIAPT/AwAAAAAAAAAIAPX/AwAAAAAAAAAIAPb/AwAAAAAAAAAIAPf/AwAAAAAAAAAIAPj/AwAAAAAAAAAIAPn/AwAAAAAAAAAJAPP/AwAAAAAAAAAJAPT/AwAAAAAAAAAJAPX/AwAAAAAAAAAJAPb/AwAAAAAAAAAJAPf/AwAAAAAAAAAJAPj/AwAAAAAAAAAJAPn/AwAAAAAAAAAKAPP/AwAAAAAAAAAKAPT/AwAAAAAAAAAKAPX/AwAAAAAAAAAKAPb/AwAAAAAAAAAKAPf/AwAAAAAAAAAKAPj/AwAAAAAAAAAKAPn/AwAAAAAAAAALAPP/AwAAAAAAAAALAPT/AwAAAAAAAAALAPX/AwAAAAAAAAALAPb/AwAAAAAAAAALAPf/AwAAAAAAAAALAPj/AwAAAAAAAAALAPn/AwAAAAAAAAAMAPP/AwAAAAAAAAAMAPT/AwAAAAAAAAAMAPX/AwAAAAAAAAAMAPb/AwAAAAAAAAAMAPf/AwAAAAAAAAAMAPj/AwAAAAAAAAAMAPn/AwAAAAAAAAA=")
 tile_set = ExtResource("6_u5aos")
 physics_quadrant_size = 64
 
 [node name="under_layer2" type="TileMapLayer" parent="." unique_id=10257468]
+self_modulate = Color(0.5882353, 0.5882353, 0.5882353, 1)
 z_index = -8
 y_sort_enabled = true
 tile_set = ExtResource("6_u5aos")
@@ -43,7 +44,6 @@ physics_quadrant_size = 64
 
 [node name="decoration_layer" type="TileMapLayer" parent="." unique_id=1232708616]
 y_sort_enabled = true
-material = ExtResource("5_ccos7")
 tile_map_data = PackedByteArray("AAAEAPr/BAAAAAAAAAAFAPr/BAAAAAAAAAAGAPr/BAAAAAAAAAAHAPr/BAAAAAAAAAAIAPr/BAAAAAAAAAAJAPr/BAAAAAAAAAAKAPr/BAAAAAAAAAALAPr/BAAAAAAAAAAMAPr/BAAAAAAAAAANAPr/BAAAAAAAAAAFAPL/BAAAAAAAAAAGAPL/BAAAAAAAAAAHAPL/BAAAAAAAAAAIAPL/BAAAAAAAAAAJAPL/BAAAAAAAAAAKAPL/BAAAAAAAAAALAPL/BAAAAAAAAAAMAPL/BAAAAAAAAAAFAPH/AwAAAAAAAAAGAPH/AwAAAAAAAAAHAPH/AwAAAAAAAAAIAPH/AwAAAAAAAAAJAPH/AwAAAAAAAAAKAPH/AwAAAAAAAAALAPH/AwAAAAAAAAAMAPH/AwAAAAAAAAAEAPn/AwAAAAAAAAAFAPn/AwAAAAAAAAAGAPn/AwAAAAAAAAAHAPn/AwAAAAAAAAAIAPn/AwAAAAAAAAAJAPn/AwAAAAAAAAAKAPn/AwAAAAAAAAALAPn/AwAAAAAAAAAMAPn/AwAAAAAAAAANAPn/AwAAAAAAAAAEAPj/BAAAAAAAAQAFAPj/BAAAAAAAAQAGAPj/BAAAAAAAAQAHAPj/BAAAAAAAAQAIAPj/BAAAAAAAAQAJAPj/BAAAAAAAAQAKAPj/BAAAAAAAAQALAPj/BAAAAAAAAQAMAPj/BAAAAAAAAQANAPj/BAAAAAAAAQAEAPP/BAAAAAAAAQAEAPT/BAAAAAAAAQAEAPX/BAAAAAAAAQAEAPb/BAAAAAAAAQAEAPf/BAAAAAAAAQANAPL/BAAAAAAAAQANAPP/BAAAAAAAAQANAPT/BAAAAAAAAQANAPX/BAAAAAAAAQANAPb/BAAAAAAAAQANAPf/BAAAAAAAAQANAPD/BAAAAAAAAQANAPH/BAAAAAAAAQAEAPD/BAAAAAAAAQAFAPD/BAAAAAAAAQAGAPD/BAAAAAAAAQAHAPD/BAAAAAAAAQAIAPD/BAAAAAAAAQAJAPD/BAAAAAAAAQAKAPD/BAAAAAAAAQALAPD/BAAAAAAAAQAMAPD/BAAAAAAAAQAEAPH/BAAAAAAAAQAEAPL/BAAAAAAAAQA=")
 tile_set = ExtResource("7_qg8ko")
 physics_quadrant_size = 64
@@ -65,10 +65,12 @@ physics_quadrant_size = 64
 position = Vector2(-286, -32)
 
 [node name="CanvasModulate" type="CanvasModulate" parent="." unique_id=503539911]
-visible = false
-color = Color(0.4117647, 0.4117647, 0.4117647, 1)
+color = Color(0.8901961, 0.8901961, 0.8901961, 1)
 
 [node name="Door" parent="." unique_id=238143390 instance=ExtResource("10_4ri4h")]
 position = Vector2(576, -832)
 room = "res://assets/levels/level1/dark_corridor/darkworld/dark_shore/static/static_main/static_main.tscn"
 spawn_pos = 5
+
+[node name="HangingLight" parent="." unique_id=1485522281 instance=ExtResource("10_y55ht")]
+position = Vector2(565, -729)

@@ -222,6 +222,7 @@ func _open_menu(value : bool) -> void:
 
 var hide_identifier_button : bool
 var hide_reticle : bool
+var disable_gibs : bool
 
 var show_hitboxes : bool
 func _input(event):
@@ -587,11 +588,13 @@ func _check_save_bool(arg : String) -> bool:
 var run_data : Dictionary = {}
 func _set_run_arg(arg : String, value : Variant) -> void:
 	run_data[arg] = value
-func _get_run_arg(arg : String, default : Variant = null) -> Variant:
+func _get_run_arg(arg : String, default : Variant = null, set_default : bool = false) -> Variant:
 	if !run_data:
 		return default
 	if run_data.has(arg):
 		return run_data[arg]
+	elif set_default:
+		run_data[arg] = default
 	return default
 
 func _make_afterimage(img : Sprite2D, lifetime : float = 0.8) -> AfterImage:
@@ -627,6 +630,7 @@ func _save_config_data() -> void:
 	configuration.set_value("config", "noise", AudioServer.get_bus_volume_linear(AudioServer.get_bus_index("Noise")))
 	configuration.set_value("config", "hide_identifier", hide_identifier_button)
 	configuration.set_value("config", "hide_reticle", hide_reticle)
+	configuration.set_value("config", "disable_gibs", disable_gibs)
 	configuration.set_value("config", "character", current_chara.id.to_lower())
 	configuration.save(_get_config_path())
 func _get_default_config_data() -> void:
@@ -636,6 +640,7 @@ func _get_default_config_data() -> void:
 	_get_config_audio_data()
 	hide_identifier_button = configuration.get_value("config", "hide_identifier", false)
 	hide_reticle = configuration.get_value("config", "hide_reticle", false)
+	disable_gibs = configuration.get_value("config", "disable_gibs", false)
 	var charaName = configuration.get_value("config", "character", "saturn")
 	current_chara = ResourceLoader.load("res://assets/characters/" + charaName + "_character.tres")
 	current_weapons.assign(current_chara.base_weapons)
@@ -679,9 +684,11 @@ var identifier_key : int
 var hitbox_key : int
 var pause_key_special : int
 var pause_key_letter : int
+var reload_key : int
 
 func _setup_default_hotkeys() -> void:
 	identifier_key = KEY_CTRL
 	hitbox_key = KEY_ALT
 	pause_key_special = KEY_ESCAPE
 	pause_key_letter = KEY_P
+	reload_key = KEY_R

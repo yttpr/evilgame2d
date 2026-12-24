@@ -30,6 +30,8 @@ func _make_gibs(loc : Vector2, inertia : Vector2, data : GibData) -> void:
 	
 	if !data.images or !data.img_amts:
 		return
+	if Manager.disable_gibs:
+		return
 	
 	for i in data.images.size():
 		if i >= data.img_amts.size():
@@ -69,6 +71,7 @@ func _make_gib(loc : Vector2, inertia : Vector2, img : Texture2D, weight = 1.0, 
 	gib._set_fall_in_pit(true)
 func _make_coin(loc : Vector2, inertia : Vector2, longer_time : bool = false) -> void:
 	var gib : GibBody = Manager.coin_sprite.instantiate()
+	gib.disableable = false
 	Manager._get_world().call_deferred("add_child", gib)
 	gib.global_position = loc
 	gib._random_rotate()
@@ -81,6 +84,7 @@ func _make_coin(loc : Vector2, inertia : Vector2, longer_time : bool = false) ->
 
 func _make_blood(loc : Vector2, inertia : Vector2, first : Color, second : Color) -> void:
 	var blood : GibBody = gib_base.instantiate()
+	blood.disableable = false
 	blood.img.texture = blood_img
 	if unshaded:
 		blood.img.material = Manager.bright_mat
@@ -102,4 +106,4 @@ func _get_random_color(first : Color, second : Color) -> Color:
 	var d_b = first.b - second.b
 	var d_a = first.a - second.a
 	
-	return Color(first.r + d_r * dif, first.g + d_g * dif, first.b + d_b * dif, first.a + d_a * dif)
+	return Color(clamp(second.r + d_r * dif, 0.0, 1.0), clamp(second.g + d_g * dif, 0.0, 1.0), clamp(second.b + d_b * dif, 0.0, 1.0), clamp(second.a + d_a * dif, 0.0, 1.0))

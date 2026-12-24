@@ -153,6 +153,8 @@ func _get_hit(amt : int, type : String, source : String, mov : Vector2, extra : 
 		_on_hit(amt, type, source)
 		if !is_player:
 			Manager._get_world()._post_alert("EnemyHit", self, amt)
+			if source.contains("Player") and Manager.Player:
+				Manager.Player.items._check_items("TargetDamaged", amt, {"amt" : amt, "type" : type, "source" : source}, self)
 	if HP <= 0:
 		_die()
 	return true

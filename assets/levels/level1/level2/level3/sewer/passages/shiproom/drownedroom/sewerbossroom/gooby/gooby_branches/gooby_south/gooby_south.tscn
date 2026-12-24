@@ -178,7 +178,7 @@ scale = Vector2(-1, 1)
 flip = true
 
 [node name="FloorLight2" parent="." unique_id=1003847725 instance=ExtResource("11_dbpxp")]
-position = Vector2(-855, -1043)
+position = Vector2(-828, -1039)
 scale = Vector2(-1, 1)
 flip = true
 

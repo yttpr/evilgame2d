@@ -18,6 +18,10 @@ func _ready() -> void:
 		skip_gibs = true
 		_destroy()
 
+@export var cull_node : Node2D
+
 func _clean() -> void:
 	super._clean()
+	if cull_node:
+		cull_node.queue_free()
 	Manager._set_run_bool(killed_id, true)

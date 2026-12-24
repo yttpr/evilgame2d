@@ -1,0 +1,355 @@
+[gd_scene format=4 uid="uid://6w7pfdnljhjd"]
+
+[ext_resource type="Script" uid="uid://dyfcvkwftq7qy" path="res://scripts/game/level.gd" id="1_ooluo"]
+[ext_resource type="AudioStream" uid="uid://bgeveg3gjdkup" path="res://audio/music/ambience/tiddle.mp3" id="2_iqhxy"]
+[ext_resource type="TileSet" uid="uid://bgmxjo227n1ph" path="res://assets/map/wooden_ground_tileset.tres" id="5_op3x7"]
+[ext_resource type="TileSet" uid="uid://cahdw5b5rwh1b" path="res://assets/map/wooden_walls_tileset.tres" id="6_n2ku1"]
+[ext_resource type="Script" uid="uid://dkcutp8rgqvvh" path="res://scripts/objects/savechance_door_interactible.gd" id="7_ib0vu"]
+[ext_resource type="PackedScene" uid="uid://do3ontetdl2fy" path="res://assets/characters/player_character.tscn" id="7_xipg5"]
+[ext_resource type="AudioStream" uid="uid://c5d75pr7v7qia" path="res://audio/noise/objects/train_ambience.wav" id="8_tqkti"]
+[ext_resource type="Texture2D" uid="uid://ul310w41cksl" path="res://sprites/objects/door.png" id="8_wftbv"]
+[ext_resource type="Script" uid="uid://dbrac607rkeer" path="res://scripts/game/basic_audio.gd" id="9_iqhxy"]
+[ext_resource type="PackedScene" uid="uid://buua11h523hk7" path="res://assets/objects/expensive_station.tscn" id="9_jvh30"]
+[ext_resource type="Script" uid="uid://dltt85btu35kx" path="res://scripts/game/looping_basic_audio.gd" id="9_nh0tu"]
+[ext_resource type="PackedScene" uid="uid://cqqxafjsbfle3" path="res://assets/objects/shops/cursed_shop.tscn" id="10_hxdya"]
+[ext_resource type="PackedScene" uid="uid://bijphins3giqr" path="res://assets/objects/shop_pickup.tscn" id="11_xnv6n"]
+[ext_resource type="Resource" uid="uid://c8frp082q6h6k" path="res://assets/weapons/pools/curse_pool.tres" id="12_xipg5"]
+[ext_resource type="PackedScene" uid="uid://c6vpx74a0wsx6" path="res://assets/objects/shops/coin_shop.tscn" id="13_qmlxl"]
+[ext_resource type="Script" uid="uid://cdq0s66o1jywq" path="res://scripts/objects/door_interactible.gd" id="13_ri74u"]
+[ext_resource type="Texture2D" uid="uid://bgy244ribkjl4" path="res://sprites/objects/boarded_door.png" id="14_4ucgm"]
+[ext_resource type="PackedScene" uid="uid://covpl7kfrdfti" path="res://assets/objects/item_pickup.tscn" id="14_hxdya"]
+[ext_resource type="Script" uid="uid://0cp7rfhwgixt" path="res://scripts/objects/nonsolid_destructible.gd" id="15_rvrps"]
+[ext_resource type="PackedScene" uid="uid://dho78ga120d76" path="res://assets/objects/shops/swap_shop.tscn" id="15_xnv6n"]
+[ext_resource type="PackedScene" uid="uid://bepilnesucunw" path="res://assets/objects/locked_door.tscn" id="15_y7w31"]
+[ext_resource type="Resource" uid="uid://dpss8dou12lqo" path="res://assets/objects/wood_gibs.tres" id="16_7hh1m"]
+[ext_resource type="PackedScene" uid="uid://cocnyfkmtur73" path="res://assets/objects/carpet.tscn" id="16_xipg5"]
+[ext_resource type="Texture2D" uid="uid://csdqqjtwg845w" path="res://sprites/objects/swap_shop.png" id="17_nn5b3"]
+[ext_resource type="PackedScene" uid="uid://bkubwbjyo8t" path="res://assets/ui/identifier_hitbox.tscn" id="18_atclt"]
+[ext_resource type="PackedScene" uid="uid://cqb5h3id802a0" path="res://assets/objects/gun_pickup.tscn" id="21_atclt"]
+[ext_resource type="Resource" uid="uid://dm4u1g48yypka" path="res://assets/weapons/screwdriver.tres" id="22_hobyu"]
+[ext_resource type="PackedScene" uid="uid://lt1i2xqi3o12" path="res://assets/objects/cora_talk.tscn" id="23_cmq04"]
+[ext_resource type="PackedScene" uid="uid://bvuwmt5gbsm04" path="res://assets/objects/prayer_talk.tscn" id="24_fdknx"]
+[ext_resource type="PackedScene" uid="uid://6j1ubrcvxxax" path="res://assets/objects/barrel.tscn" id="25_nh0tu"]
+[ext_resource type="PackedScene" uid="uid://dwrrjuist48hk" path="res://assets/objects/joy_talk.tscn" id="25_tqkti"]
+[ext_resource type="PackedScene" uid="uid://cyt7ns085e1uw" path="res://assets/objects/crate.tscn" id="26_a7kxx"]
+[ext_resource type="PackedScene" uid="uid://nq364y6gndhh" path="res://assets/objects/constellation_jar.tscn" id="27_ib0vu"]
+[ext_resource type="PackedScene" uid="uid://cnfhgvboy6531" path="res://assets/objects/hanging_light.tscn" id="30_0a8sh"]
+[ext_resource type="PackedScene" uid="uid://wal36xx6tlk3" path="res://assets/objects/yield.tscn" id="31_wftbv"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_d258k"]
+size = Vector2(64, 23)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_8rps7"]
+size = Vector2(64, 23)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_hv2lo"]
+size = Vector2(64, 64)
+
+[sub_resource type="NavigationPolygon" id="NavigationPolygon_hv2lo"]
+vertices = PackedVector2Array(32, 32, -32, 32, -32, -32, 32, -32)
+polygons = Array[PackedInt32Array]([PackedInt32Array(0, 1, 2, 3)])
+outlines = Array[PackedVector2Array]([PackedVector2Array(42, -42, 42, 42, -42, 42, -42, -42)])
+
+[node name="Level" type="Node2D" unique_id=1232676836 node_paths=PackedStringArray("canvasmodulate")]
+y_sort_enabled = true
+script = ExtResource("1_ooluo")
+canvasmodulate = NodePath("CanvasModulate")
+entries = Array[Vector2]([Vector2(1184, -271)])
+songs = Array[AudioStream]([ExtResource("2_iqhxy")])
+shake_intervals = true
+shake_interval_time = 0.3
+
+[node name="walking_layer" type="TileMapLayer" parent="." unique_id=1797222288]
+z_index = -5
+y_sort_enabled = true
+tile_map_data = PackedByteArray("AAACAPf/AQAAAAEAAAACAPj/AQAAAAEAAAACAPn/AQAAAAAAAAACAPr/AQAAAAEAAAACAPv/AQAAAAEAAAADAPf/AQAAAAAAAAADAPj/AQAAAAAAAAADAPn/AQAAAAAAAAADAPr/AQAAAAAAAAADAPv/AQAAAAAAAAAEAPf/AQAAAAAAAAAEAPj/AQAAAAAAAAAEAPn/AQAAAAAAAAAEAPr/AQAAAAAAAAAEAPv/AQAAAAAAAAAFAPf/AQAAAAAAAAAFAPj/AQAAAAAAAAAFAPn/AQAAAAAAAAAFAPr/AQAAAAAAAAAFAPv/AQAAAAEAAAAGAPf/AQAAAAEAAAAGAPj/AQAAAAAAAAAGAPn/AQAAAAAAAAAGAPr/AQAAAAEAAAAGAPv/AQAAAAEAAAAHAPf/AQAAAAAAAAAHAPj/AQAAAAAAAAAHAPn/AQAAAAAAAAAHAPr/AQAAAAEAAAAHAPv/AQAAAAEAAAAIAPf/AQAAAAAAAAAIAPj/AQAAAAAAAAAIAPn/AQAAAAAAAAAIAPr/AQAAAAAAAAAIAPv/AQAAAAEAAAAJAPf/AQAAAAEAAAAJAPj/AQAAAAAAAAAJAPn/AQAAAAAAAAAJAPr/AQAAAAAAAAAJAPv/AQAAAAAAAAAKAPf/AQAAAAEAAAAKAPj/AQAAAAAAAAAKAPn/AQAAAAAAAAAKAPr/AQAAAAAAAAAKAPv/AQAAAAAAAAALAPf/AQAAAAEAAAALAPj/AQAAAAAAAAALAPn/AQAAAAEAAAALAPr/AQAAAAAAAAALAPv/AQAAAAAAAAAMAPf/AQAAAAEAAAAMAPj/AQAAAAAAAAAMAPn/AQAAAAAAAAAMAPr/AQAAAAAAAAAMAPv/AQAAAAAAAAANAPf/AQAAAAAAAAANAPj/AQAAAAAAAAANAPn/AQAAAAAAAAANAPr/AQAAAAAAAAANAPv/AQAAAAAAAAAOAPf/AQAAAAAAAAAOAPj/AQAAAAAAAAAOAPn/AQAAAAAAAAAOAPr/AQAAAAAAAAAOAPv/AQAAAAEAAAAPAPf/AQAAAAEAAAAPAPj/AQAAAAAAAAAPAPn/AQAAAAAAAAAPAPr/AQAAAAEAAAAPAPv/AQAAAAEAAAAQAPf/AQAAAAAAAAAQAPj/AQAAAAAAAAAQAPn/AQAAAAAAAAAQAPr/AQAAAAEAAAAQAPv/AQAAAAEAAAARAPf/AQAAAAAAAAARAPj/AQAAAAAAAAARAPn/AQAAAAAAAAARAPr/AQAAAAAAAAARAPv/AQAAAAAAAAASAPf/AQAAAAAAAAASAPj/AQAAAAAAAAASAPn/AQAAAAAAAAASAPr/AQAAAAAAAAASAPv/AQAAAAAAAAATAPf/AQAAAAEAAAATAPj/AQAAAAAAAAATAPn/AQAAAAEAAAATAPr/AQAAAAEAAAATAPv/AQAAAAEAAAACAPz/AQACAAAAAAADAPz/AQACAAAAAAAEAPz/AQACAAAAAAAFAPz/AQACAAAAAAAGAPz/AQACAAAAAAAHAPz/AQACAAAAAAAIAPz/AQACAAAAAAAJAPz/AQACAAAAAAAKAPz/AQACAAAAAAALAPz/AQACAAAAAAAMAPz/AQACAAAAAAANAPz/AQACAAAAAAAOAPz/AQACAAAAAAAPAPz/AQACAAAAAAAQAPz/AQACAAAAAAARAPz/AQACAAAAAAASAPz/AQACAAAAAAATAPz/AQACAAAAAAABAPb/AQACAAAAAAABAPf/AQACAAAAAAABAPj/AQACAAAAAAABAPn/AQACAAAAAAABAPr/AQACAAAAAAABAPv/AQACAAAAAAABAPz/AQACAAAAAAACAPb/AQACAAAAAAADAPb/AQACAAAAAAAEAPb/AQACAAAAAAAFAPb/AQACAAAAAAAGAPb/AQACAAAAAAAHAPb/AQACAAAAAAAIAPb/AQACAAAAAAAJAPb/AQACAAAAAAAKAPb/AQACAAAAAAALAPb/AQACAAAAAAAMAPb/AQACAAAAAAANAPb/AQACAAAAAAAOAPb/AQACAAAAAAAPAPb/AQACAAAAAAAQAPb/AQACAAAAAAARAPb/AQACAAAAAAASAPb/AQACAAAAAAATAPb/AQACAAAAAAAUAPb/AQACAAAAAAAUAPf/AQACAAAAAAAUAPj/AQACAAAAAAAUAPn/AQACAAAAAAAUAPr/AQACAAAAAAAUAPv/AQACAAAAAAAUAPz/AQACAAAAAAA=")
+tile_set = ExtResource("5_op3x7")
+physics_quadrant_size = 64
+
+[node name="decoration_layer" type="TileMapLayer" parent="." unique_id=1232708616]
+z_index = -5
+y_sort_enabled = true
+tile_map_data = PackedByteArray("AAABAPz/AQADAAIAAAACAPz/AQADAAIAAAADAPz/AQADAAIAAAAEAPz/AQADAAIAAAAFAPz/AQADAAIAAAAGAPz/AQADAAIAAAAHAPz/AQADAAIAAAAIAPz/AQADAAIAAAAJAPz/AQADAAIAAAAKAPz/AQADAAIAAAALAPz/AQADAAIAAAAMAPz/AQADAAIAAAANAPz/AQADAAIAAAAOAPz/AQADAAIAAAAPAPz/AQADAAIAAAAQAPz/AQADAAIAAAARAPz/AQADAAIAAAASAPz/AQADAAIAAAATAPz/AQADAAIAAAAUAPz/AQADAAIAAAABAPb/AQADAAIAAAABAPf/AQADAAIAAAABAPj/AQADAAIAAAABAPn/AQADAAIAAAABAPr/AQADAAIAAAABAPv/AQADAAIAAAACAPb/AQADAAIAAAADAPb/AQADAAIAAAAEAPb/AQADAAIAAAAFAPb/AQADAAIAAAAGAPb/AQADAAIAAAAHAPb/AQADAAIAAAAIAPb/AQADAAIAAAAJAPb/AQADAAIAAAAKAPb/AQADAAIAAAALAPb/AQADAAIAAAAMAPb/AQADAAIAAAANAPb/AQADAAIAAAAOAPb/AQADAAIAAAAPAPb/AQADAAIAAAAQAPb/AQADAAIAAAARAPb/AQADAAIAAAASAPb/AQADAAIAAAATAPb/AQADAAIAAAAUAPb/AQADAAIAAAAUAPf/AQADAAIAAAAUAPj/AQADAAIAAAAUAPn/AQADAAIAAAAUAPr/AQADAAIAAAAUAPv/AQADAAIAAAA=")
+tile_set = ExtResource("5_op3x7")
+physics_quadrant_size = 64
+
+[node name="display_layer" type="TileMapLayer" parent="." unique_id=1468246740]
+light_mask = 4
+y_sort_enabled = true
+tile_map_data = PackedByteArray("AAATAPb/AwAHAAMAAAACAPb/AwAHAAMAAAADAPb/AwABAAMAAAAEAPb/AwAHAAMAAAAFAPb/AwAHAAMAAAAGAPb/AwABAAMAAAAHAPb/AwABAAMAAAAIAPb/AwAHAAMAAAAJAPb/AwAHAAMAAAAKAPb/AwABAAMAAAALAPb/AwABAAMAAAAMAPb/AwAHAAMAAAANAPb/AwAHAAMAAAAOAPb/AwABAAMAAAAPAPb/AwABAAMAAAAQAPb/AwAHAAMAAAARAPb/AwAHAAMAAAASAPb/AwABAAMAAAACAPv/AwAHAAMAAAADAPv/AwABAAMAAAAEAPv/AwAHAAMAAAAFAPv/AwAHAAMAAAAGAPv/AwABAAMAAAAHAPv/AwABAAMAAAAIAPv/AwAHAAMAAAAJAPv/AwAHAAMAAAAKAPv/AwABAAMAAAALAPv/AwABAAMAAAAMAPv/AwAHAAMAAAANAPv/AwAHAAMAAAAOAPv/AwABAAMAAAAPAPv/AwABAAMAAAAQAPv/AwAHAAMAAAARAPv/AwAHAAMAAAATAPv/AwAHAAMAAAAUAPX/AwAAAAEAAAAUAPb/AwAAAAEAAAAUAPf/AwAAAAEAAAAUAPj/AwAAAAEAAAAUAPn/AwAAAAEAAAABAPX/AwACAAEAAAABAPb/AwACAAEAAAABAPf/AwACAAEAAAABAPj/AwACAAEAAAABAPn/AwACAAEAAAASAPv/AwABAAMAAAA=")
+tile_set = ExtResource("6_n2ku1")
+physics_quadrant_size = 64
+
+[node name="display_layer2_fuckup" type="TileMapLayer" parent="." unique_id=2056364257]
+light_mask = 4
+y_sort_enabled = true
+tile_map_data = PackedByteArray("AAACAPz/AwABAAEAAAADAPz/AwABAAEAAAAEAPz/AwABAAEAAAAFAPz/AwABAAEAAAAGAPz/AwABAAEAAAAHAPz/AwABAAEAAAAIAPz/AwABAAEAAAAJAPz/AwABAAEAAAAKAPz/AwABAAEAAAALAPz/AwABAAEAAAAMAPz/AwABAAEAAAANAPz/AwABAAEAAAAOAPz/AwABAAEAAAAPAPz/AwABAAEAAAAQAPz/AwABAAEAAAARAPz/AwABAAEAAAASAPz/AwABAAEAAAATAPz/AwABAAEAAAAUAPz/AwABAAEAAAABAPz/AwABAAEAAAAUAPr/AwABAAEAAAAUAPv/AwABAAEAAAABAPr/AwABAAEAAAABAPv/AwABAAEAAAA=")
+tile_set = ExtResource("6_n2ku1")
+physics_quadrant_size = 64
+
+[node name="PlayerCharacter" parent="." unique_id=1327791293 instance=ExtResource("7_xipg5")]
+position = Vector2(465, 230)
+
+[node name="LoopingBasicAudio" type="AudioStreamPlayer2D" parent="PlayerCharacter" unique_id=60562968]
+stream = ExtResource("8_tqkti")
+script = ExtResource("9_nh0tu")
+metadata/_custom_type_script = "uid://dltt85btu35kx"
+
+[node name="CanvasModulate" type="CanvasModulate" parent="." unique_id=503539911]
+color = Color(0.72156864, 0.72156864, 0.72156864, 1)
+
+[node name="Door" type="CharacterBody2D" parent="." unique_id=709276205]
+position = Vector2(1184, -256)
+collision_layer = 34816
+collision_mask = 0
+script = ExtResource("7_ib0vu")
+normal_path = "res://assets/levels/level1/dark_corridor/darkworld/dark_shore/static/static_main/subrooms/static_train_station.tscn"
+normal_exit = 1
+special_path = "res://assets/levels/level1/dark_corridor/darkworld/darkswap/dark_station.tscn"
+special_exit = 1
+save_id = "train1_bottomleft_goesdark"
+toggle_state_on_use = true
+room = "res://assets/levels/level1/dark_corridor/darkworld/darkswap/dark_station.tscn"
+spawn_pos = 1
+Identify = Array[String](["Door", "", "Interact with to enter."])
+HP = 0
+points = 0
+i_frame_time = 0.0
+mov_spd = 0
+inertia_decay = 0.0
+despawn_time = -1.0
+despawn_length = -1.0
+
+[node name="floor_size" type="CollisionShape2D" parent="Door" unique_id=929822289]
+position = Vector2(0, 10.5)
+shape = SubResource("RectangleShape2D_d258k")
+
+[node name="Sprite2D" type="Sprite2D" parent="Door" unique_id=1932073789]
+light_mask = 0
+position = Vector2(0, -48)
+texture = ExtResource("8_wftbv")
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="Door" unique_id=1110922268]
+script = ExtResource("9_iqhxy")
+
+[node name="identifier_hitbox" parent="Door" unique_id=1065231699 node_paths=PackedStringArray("body") instance=ExtResource("18_atclt")]
+position = Vector2(0, -41)
+body = NodePath("..")
+
+[node name="HangingLight" parent="Door" unique_id=1485522281 instance=ExtResource("30_0a8sh")]
+position = Vector2(-308, -127)
+
+[node name="HangingLight2" parent="Door" unique_id=1809855796 instance=ExtResource("30_0a8sh")]
+position = Vector2(-543, -143)
+
+[node name="Door2" type="CharacterBody2D" parent="." unique_id=1486686078]
+position = Vector2(224, -256)
+collision_layer = 34816
+collision_mask = 0
+script = ExtResource("13_ri74u")
+locked = true
+Identify = Array[String](["It's locked."])
+HP = 0
+points = 0
+i_frame_time = 0.0
+mov_spd = 0
+inertia_decay = 0.0
+despawn_time = -1.0
+despawn_length = -1.0
+
+[node name="floor_size" type="CollisionShape2D" parent="Door2" unique_id=153048152]
+position = Vector2(0, 10.5)
+shape = SubResource("RectangleShape2D_8rps7")
+
+[node name="Sprite2D" type="Sprite2D" parent="Door2" unique_id=2039294687]
+light_mask = 0
+position = Vector2(0, -48)
+texture = ExtResource("14_4ucgm")
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="Door2" unique_id=1855077840]
+script = ExtResource("9_iqhxy")
+
+[node name="identifier_hitbox" parent="Door2" unique_id=262373738 node_paths=PackedStringArray("body") instance=ExtResource("18_atclt")]
+position = Vector2(1, -37)
+body = NodePath("..")
+
+[node name="Door3" parent="." unique_id=783290679 instance=ExtResource("15_y7w31")]
+position = Vector2(224, -576)
+
+[node name="Door4" parent="." unique_id=1758920843 instance=ExtResource("15_y7w31")]
+position = Vector2(1184, -576)
+
+[node name="HealthInteractible" parent="." unique_id=2134730539 instance=ExtResource("9_jvh30")]
+position = Vector2(160, -544)
+killed_id = "train1expensivestation"
+
+[node name="Shop" parent="." unique_id=653630647 instance=ExtResource("10_hxdya")]
+position = Vector2(416, -544)
+
+[node name="Gun2" parent="." unique_id=1384889905 node_paths=PackedStringArray("options") instance=ExtResource("11_xnv6n")]
+position = Vector2(320, -512)
+objectname = "train1cora1"
+pool = ExtResource("12_xipg5")
+options = [NodePath("."), NodePath("../Gun3"), NodePath("../Gun5")]
+health_cost = 5
+
+[node name="Gun3" parent="." unique_id=951144703 node_paths=PackedStringArray("options") instance=ExtResource("11_xnv6n")]
+position = Vector2(416, -480)
+objectname = "train1cora2"
+pool = ExtResource("12_xipg5")
+options = [NodePath("../Gun2"), NodePath("."), NodePath("../Gun5")]
+health_cost = 5
+
+[node name="Gun5" parent="." unique_id=1304369289 node_paths=PackedStringArray("options") instance=ExtResource("11_xnv6n")]
+position = Vector2(512, -512)
+objectname = "train1cora3"
+pool = ExtResource("12_xipg5")
+options = [NodePath("../Gun2"), NodePath("../Gun3"), NodePath(".")]
+health_cost = 5
+
+[node name="Shop2" parent="." unique_id=1109104687 instance=ExtResource("13_qmlxl")]
+position = Vector2(992, -544)
+
+[node name="Item" parent="." unique_id=1314901793 instance=ExtResource("14_hxdya")]
+position = Vector2(1088, -512)
+objectname = "train1prayer1"
+
+[node name="Item2" parent="." unique_id=2126105823 instance=ExtResource("14_hxdya")]
+position = Vector2(896, -512)
+objectname = "train1prayer2"
+
+[node name="Item3" parent="." unique_id=895957026 instance=ExtResource("14_hxdya")]
+position = Vector2(992, -480)
+objectname = "train1prayer3"
+
+[node name="Shop3" type="StaticBody2D" parent="." unique_id=613231703 node_paths=PackedStringArray("image")]
+position = Vector2(736, -448)
+collision_layer = 33032
+collision_mask = 0
+script = ExtResource("15_rvrps")
+Identify = Array[String](["Trade Shop"])
+image = NodePath("Sprite2D")
+gibs = ExtResource("16_7hh1m")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Shop3" unique_id=1337640463]
+shape = SubResource("RectangleShape2D_hv2lo")
+
+[node name="Sprite2D" type="Sprite2D" parent="Shop3" unique_id=1562283018]
+light_mask = 8
+texture = ExtResource("17_nn5b3")
+
+[node name="NavigationRegion2D" type="NavigationRegion2D" parent="Shop3" unique_id=1958771761]
+position = Vector2(0, 32)
+navigation_polygon = SubResource("NavigationPolygon_hv2lo")
+navigation_layers = 6
+
+[node name="identifier_hitbox" parent="Shop3" unique_id=1395824497 node_paths=PackedStringArray("destruct") instance=ExtResource("18_atclt")]
+destruct = NodePath("..")
+
+[node name="Gun" parent="." unique_id=798203142 instance=ExtResource("11_xnv6n")]
+position = Vector2(736, -416)
+objectname = "train1joy"
+pool = ExtResource("12_xipg5")
+max_hotbar_size = 0
+
+[node name="Carpet" parent="." unique_id=1655720364 instance=ExtResource("16_xipg5")]
+position = Vector2(731.99994, -415)
+
+[node name="Shop4" parent="." unique_id=2121196171 instance=ExtResource("15_xnv6n")]
+position = Vector2(1248, -544)
+
+[node name="Gun4" parent="." unique_id=617477432 instance=ExtResource("21_atclt")]
+position = Vector2(1248, -512)
+weapon = ExtResource("22_hobyu")
+max_hotbar_size = 0
+
+[node name="Character" parent="." unique_id=567641963 instance=ExtResource("23_cmq04")]
+position = Vector2(348, -550)
+
+[node name="Character2" parent="." unique_id=874915789 instance=ExtResource("24_fdknx")]
+position = Vector2(1051, -550)
+
+[node name="Character3" parent="." unique_id=407768751 instance=ExtResource("25_tqkti")]
+position = Vector2(791, -320)
+
+[node name="Barrel" parent="." unique_id=671122360 instance=ExtResource("25_nh0tu")]
+position = Vector2(160, -480)
+
+[node name="Crate3" parent="." unique_id=1255692319 instance=ExtResource("26_a7kxx")]
+position = Vector2(352, -288)
+
+[node name="Barrel3" parent="." unique_id=108507798 instance=ExtResource("25_nh0tu")]
+position = Vector2(416, -352)
+
+[node name="Barrel4" parent="." unique_id=241403238 instance=ExtResource("25_nh0tu")]
+position = Vector2(480, -352)
+
+[node name="Crate4" parent="." unique_id=1588198433 instance=ExtResource("26_a7kxx")]
+position = Vector2(416, -288)
+
+[node name="Crate5" parent="." unique_id=530113036 instance=ExtResource("26_a7kxx")]
+position = Vector2(480, -288)
+
+[node name="Barrel5" parent="." unique_id=515646100 instance=ExtResource("25_nh0tu")]
+position = Vector2(544, -288)
+
+[node name="Barrel6" parent="." unique_id=794803311 instance=ExtResource("25_nh0tu")]
+position = Vector2(992, -352)
+
+[node name="Barrel7" parent="." unique_id=128327782 instance=ExtResource("25_nh0tu")]
+position = Vector2(1056, -352)
+
+[node name="Crate6" parent="." unique_id=1381298165 instance=ExtResource("26_a7kxx")]
+position = Vector2(928, -288)
+
+[node name="Crate7" parent="." unique_id=1049409469 instance=ExtResource("26_a7kxx")]
+position = Vector2(992, -288)
+
+[node name="Crate8" parent="." unique_id=1200287597 instance=ExtResource("26_a7kxx")]
+position = Vector2(1056, -288)
+
+[node name="Crate9" parent="." unique_id=1072433962 instance=ExtResource("26_a7kxx")]
+position = Vector2(1248, -288)
+
+[node name="Crate10" parent="." unique_id=482847287 instance=ExtResource("26_a7kxx")]
+position = Vector2(1248, -352)
+
+[node name="Barrel8" parent="." unique_id=1527719942 instance=ExtResource("25_nh0tu")]
+position = Vector2(1248, -416)
+
+[node name="Jar" parent="." unique_id=528678113 instance=ExtResource("27_ib0vu")]
+position = Vector2(608, -544)
+killed_id = "train1jar1"
+
+[node name="Jar2" parent="." unique_id=317436209 instance=ExtResource("27_ib0vu")]
+position = Vector2(672, -544)
+killed_id = "train1jar2"
+
+[node name="Jar3" parent="." unique_id=1666331363 instance=ExtResource("27_ib0vu")]
+position = Vector2(800, -544)
+killed_id = "train1jar3"
+
+[node name="Barrel2" parent="." unique_id=1807721783 instance=ExtResource("25_nh0tu")]
+position = Vector2(160, -352)
+
+[node name="Barrel9" parent="." unique_id=1785198597 instance=ExtResource("25_nh0tu")]
+position = Vector2(160, -288)
+
+[node name="HangingLight" parent="." unique_id=1740414377 instance=ExtResource("30_0a8sh")]
+position = Vector2(511, -513)
+
+[node name="HangingLight2" parent="." unique_id=1649412241 instance=ExtResource("30_0a8sh")]
+position = Vector2(238, -528)
+
+[node name="HangingLight3" parent="." unique_id=962993751 instance=ExtResource("30_0a8sh")]
+position = Vector2(272, -336)
+
+[node name="HangingLight4" parent="." unique_id=879734386 instance=ExtResource("30_0a8sh")]
+position = Vector2(1159, -521)
+
+[node name="HangingLight5" parent="." unique_id=1409800780 instance=ExtResource("30_0a8sh")]
+position = Vector2(1134, -318)
+
+[node name="WIP" parent="." unique_id=1116435566 instance=ExtResource("31_wftbv")]
+position = Vector2(736, -544)
+Identify = Array[String](["???", "\"The future is variable.\""])

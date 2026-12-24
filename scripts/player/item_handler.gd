@@ -11,6 +11,8 @@ extends Node2D
 @export var passives : Array[BasicItem]
 var selected_passive : int = -1
 
+@export var max_item_speed : int = 3
+
 @export var label : Label
 var is_ready : bool = false
 
@@ -37,12 +39,14 @@ func _check_items(parameter : String, input : Variant, special = null, caller = 
 	var hold = input
 	if hold is float or hold is int:
 		hold += Manager._get_run_arg("PlayerPermenantStat_" + parameter, 0)
-	for item in passives:
-		if !item:
-			continue
-		hold = item._pass(parameter, hold, special, caller)
-	if active:
-		hold = active._pass(parameter, hold, special, caller)
+	for i in max_item_speed + 1:
+		for item in passives:
+			if !item:
+				continue
+			if item.data.speed == i:
+				hold = item._pass(parameter, hold, special, caller)
+		if active and active.data.speed == i:
+			hold = active._pass(parameter, hold, special, caller)
 	return hold
 
 func _set_item(index : int, data : ItemData) -> void:

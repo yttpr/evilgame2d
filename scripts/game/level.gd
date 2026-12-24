@@ -25,6 +25,9 @@ var orig_color : Color
 
 @export var thick_hitboxes : bool
 
+@export var shake_intervals : bool
+@export var shake_interval_time : float
+
 #@export var keep_blood : bool
 
 var ticks : int

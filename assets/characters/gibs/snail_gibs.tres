@@ -2,8 +2,16 @@
 
 [ext_resource type="Texture2D" uid="uid://c7gfb37nrr1ri" path="res://sprites/characters/gibs/snail_blob1.png" id="1_lh0xl"]
 [ext_resource type="Texture2D" uid="uid://7iyn46k17xjd" path="res://sprites/characters/gibs/snail_blob2.png" id="2_nhabg"]
-[ext_resource type="Texture2D" uid="uid://dl4t6effg1t8y" path="res://sprites/enemies/gibs/cotton.png" id="3_rdvmv"]
+[ext_resource type="Texture2D" uid="uid://dvw05oeu6p1yi" path="res://sprites/enemies/gibs/atom_p.png" id="4_rsbti"]
+[ext_resource type="Texture2D" uid="uid://cwap62p7c1af2" path="res://sprites/enemies/gibs/atom_k.png" id="5_d7cbx"]
 [ext_resource type="Script" uid="uid://cg2xf6ds8o6hj" path="res://scripts/enemy/gib_data.gd" id="6_4dluy"]
+[ext_resource type="Texture2D" uid="uid://c8sutwi10m5qi" path="res://sprites/enemies/gibs/atom_cl.png" id="6_w7frw"]
+[ext_resource type="Texture2D" uid="uid://n6mg785t8njs" path="res://sprites/enemies/gibs/atom_na.png" id="7_4dluy"]
+[ext_resource type="Texture2D" uid="uid://doms1w82urktx" path="res://sprites/enemies/gibs/cell_membrane.png" id="8_d7cbx"]
+[ext_resource type="Texture2D" uid="uid://dtosh1b1vrevb" path="res://sprites/enemies/gibs/tooth.png" id="8_w7frw"]
+[ext_resource type="Texture2D" uid="uid://bsbhowa7rfh3g" path="res://sprites/characters/gibs/tongue.png" id="9_k643a"]
+[ext_resource type="Texture2D" uid="uid://2qyhxlrq4rnm" path="res://sprites/characters/gibs/snail_blob3.png" id="10_6joy3"]
+[ext_resource type="Texture2D" uid="uid://c6i4b0anfq6gp" path="res://sprites/characters/gibs/snail_blob4.png" id="11_hb3as"]
 
 [resource]
 script = ExtResource("6_4dluy")
@@ -11,8 +19,8 @@ blood_amt = 3
 blood_color_1 = Color(0.14901961, 0, 0.8901961, 1)
 blood_color_2 = Color(0.039215688, 0, 0.4, 1)
 floor_blood_amt = 1
-images = Array[Texture2D]([ExtResource("1_lh0xl"), ExtResource("2_nhabg"), ExtResource("3_rdvmv")])
-img_amts = Array[int]([3, 3, 5])
-weights = Array[float]([1.0, 1.0, 1.0])
-does_rotate = Array[bool]([true, true, true])
+images = Array[Texture2D]([ExtResource("1_lh0xl"), ExtResource("2_nhabg"), ExtResource("4_rsbti"), ExtResource("5_d7cbx"), ExtResource("6_w7frw"), ExtResource("7_4dluy"), ExtResource("8_d7cbx"), ExtResource("8_w7frw"), ExtResource("9_k643a"), ExtResource("10_6joy3"), ExtResource("11_hb3as")])
+img_amts = Array[int]([3, 3, 1, 1, 1, 1, 2, 3, 1, 2, 2])
+weights = Array[float]([1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.5, 1.5])
+does_rotate = Array[bool]([true, true, true, true, true, true, true, true, true, true, true])
 metadata/_custom_type_script = "uid://cg2xf6ds8o6hj"

@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://bsmiwau2ek3rs"]
+
+[ext_resource type="Texture2D" uid="uid://dp5ufk86nreys" path="res://sprites/items/confession.png" id="1_ljgkb"]
+[ext_resource type="Script" uid="uid://0g62iw6hn0sd" path="res://scripts/items/uniques/active_attack_item_cooldown.gd" id="2_8dlmj"]
+[ext_resource type="Script" uid="uid://dpfdpn0uv0xmi" path="res://scripts/items/item_data.gd" id="3_wuave"]
+
+[resource]
+script = ExtResource("3_wuave")
+id = "Confession"
+identify = Array[String](["Confession", "Active item, Right Click to shoot a laser towards the mouse, piercing walls.", "Dealing damage to enemies reduces the cooldown by an equivalent amount of seconds."])
+image = ExtResource("1_ljgkb")
+active = true
+logic = ExtResource("2_8dlmj")
+cost_type = "Cooldown"
+cost_amt = 30.0
+metadata/_custom_type_script = "uid://dpfdpn0uv0xmi"

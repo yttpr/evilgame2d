@@ -9,12 +9,15 @@ extends BasicProjectile
 @export var hit_multiple_times : bool
 
 @export var stop_enemies : bool
+@export var pierce_all : bool
 
 func _shoot(direction : Vector2, origin : Vector2) -> void:
 	super._shoot(direction, origin)
 	_next_line(length, origin - _offset(), origin - _offset() + direction * length, [])
 
 func _get_bouncer_collision_mask() -> int:
+	if pierce_all:
+		return 0
 	if stop_enemies:
 		return Manager.collision_pierceless.collision_mask
 	return bouncer.collision_mask

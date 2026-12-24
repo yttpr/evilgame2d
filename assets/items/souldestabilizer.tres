@@ -7,9 +7,10 @@
 [resource]
 script = ExtResource("3_fykfn")
 id = "SoulDestabilizer"
-identify = Array[String](["Soul Destabilizer", "\"GONE!??\"", "If a weapon's damage is 1 or lower, increase it's clip size by 25%."])
+identify = Array[String](["Soul Destabilizer", "\"GONE!??\"", "If a weapon's base damage is 1 or lower, increase it's clip size by 25%."])
 image = ExtResource("1_f5p74")
 logic = ExtResource("2_6cta8")
+speed = 2
 reset_player = true
 description = "Increase maximum clip size on all weapons by 1."
 metadata/_custom_type_script = "uid://dpfdpn0uv0xmi"

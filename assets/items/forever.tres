@@ -10,5 +10,6 @@ id = "Forever"
 identify = Array[String](["Forever", "Damage taken above 1 is reduced by 1.", "This item will sacrifice itself automatically to prevent death once."])
 image = ExtResource("1_mlptr")
 logic = ExtResource("2_xggef")
+speed = 3
 cost_type = "Item"
 metadata/_custom_type_script = "uid://dpfdpn0uv0xmi"

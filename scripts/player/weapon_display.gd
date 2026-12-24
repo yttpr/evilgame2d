@@ -80,9 +80,9 @@ func _update_reloads() -> void:
 		return
 	for i in inv_amt:
 		if i != active_index:
-			displays[i].cooldown.scale.y = Manager.Player.weapon_handler.reload_lefts[i] / Manager.current_weapons[i].reload_time
+			displays[i].cooldown.scale.y = Manager.Player.weapon_handler.reload_lefts[i] / Manager.Player.items._check_items("GetReloadTime", Manager.current_weapons[i].reload_time, i, Manager.Player.weapon_handler)
 		else:
-			displays[i].cooldown.scale.y = Manager.Player.weapon_handler.reload_tick / Manager.current_weapons[i].reload_time
+			displays[i].cooldown.scale.y = Manager.Player.weapon_handler.reload_tick / Manager.Player.items._check_items("GetReloadTime", Manager.current_weapons[i].reload_time, i, Manager.Player.weapon_handler)
 
 func _process(delta : float) -> void:
 	if is_reloading:

@@ -21,8 +21,9 @@ func _ready() -> void:
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
-	ticks -= 1
-	if ticks <= 0:
+	if ticks > 0:
+		ticks -= 1
+	if ticks <= 0 and image.offset != Vector2.ZERO:
 		image.offset = Vector2.ZERO
 	_process_i_frames(delta)
 

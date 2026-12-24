@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://1to4n4gwa4ll"]
+
+[ext_resource type="Script" uid="uid://c76pjlipw2flx" path="res://scripts/weapons/hitscan_projectile.gd" id="1_hfold"]
+[ext_resource type="AudioStream" uid="uid://cuas681yu3a2o" path="res://audio/noise/weapon/magic_shoot.ogg" id="2_hfold"]
+
+[node name="HitscanBullet" type="Node2D" unique_id=13675771]
+script = ExtResource("1_hfold")
+collider_duration = 0.02
+length = 2500.0
+pierce_all = true
+type = "Cos"
+dmg = 5
+knockback_mod = 3000.0
+by_lifetime = true
+lifetime = 0.5
+tracer_width = 10.0
+tracer_color = Color(1, 0, 0, 1)
+tracer_time = 0.5
+shot_sound = ExtResource("2_hfold")
+audio_mod = 8.0
+death_quote = Array[String](["\"I see no gods above me.\"", "\"Look to the stars.\"", "\"Awaken me.\""])

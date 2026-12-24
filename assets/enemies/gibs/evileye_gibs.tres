@@ -3,6 +3,8 @@
 [ext_resource type="Texture2D" uid="uid://rvjrsqhnnqa2" path="res://sprites/enemies/gibs/small_flesh.png" id="2_7x1o6"]
 [ext_resource type="Texture2D" uid="uid://byoinkest3kip" path="res://sprites/enemies/gibs/anatomical_heart.png" id="3_47q7i"]
 [ext_resource type="Texture2D" uid="uid://2ykl16y4fnal" path="res://sprites/enemies/gibs/spine_bit.png" id="3_poxgo"]
+[ext_resource type="Texture2D" uid="uid://cy6ra02u76uia" path="res://sprites/enemies/gibs/fat_chunk.png" id="4_5pxiy"]
+[ext_resource type="Texture2D" uid="uid://cnwdlyvpag82d" path="res://sprites/enemies/gibs/fat_small_chunk.png" id="5_poxgo"]
 [ext_resource type="Script" uid="uid://cg2xf6ds8o6hj" path="res://scripts/enemy/gib_data.gd" id="5_s3bkk"]
 
 [resource]
@@ -13,9 +15,9 @@ blood_amt = 10
 blood_color_1 = Color(0.8509804, 0, 0, 1)
 blood_color_2 = Color(0.16862746, 0, 0.039215688, 1)
 floor_blood_amt = 5
-images = Array[Texture2D]([ExtResource("3_poxgo"), ExtResource("2_7x1o6"), ExtResource("3_47q7i")])
-img_amts = Array[int]([15, 40, 1])
-weights = Array[float]([0.5, 0.5, 1.0])
-does_rotate = Array[bool]([true, true, true])
+images = Array[Texture2D]([ExtResource("3_poxgo"), ExtResource("2_7x1o6"), ExtResource("3_47q7i"), ExtResource("4_5pxiy"), ExtResource("5_poxgo")])
+img_amts = Array[int]([10, 20, 5, 10])
+weights = Array[float]([0.5, 0.5, 1.0, 1.0, 0.8])
+does_rotate = Array[bool]([true, true, true, true, true])
 many_gibs = true
 metadata/_custom_type_script = "uid://cg2xf6ds8o6hj"

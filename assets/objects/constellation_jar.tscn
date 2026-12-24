@@ -19,10 +19,11 @@ vertices = PackedVector2Array(32, 32, -32, 32, -32, -32, 32, -32)
 polygons = Array[PackedInt32Array]([PackedInt32Array(0, 1, 2, 3)])
 outlines = Array[PackedVector2Array]([PackedVector2Array(42, -42, 42, 42, -42, 42, -42, -42)])
 
-[node name="Jar" type="StaticBody2D" unique_id=653630647 node_paths=PackedStringArray("image")]
+[node name="Jar" type="StaticBody2D" unique_id=653630647 node_paths=PackedStringArray("cull_node", "image")]
 collision_layer = 33032
 collision_mask = 0
 script = ExtResource("1_m2rsp")
+cull_node = NodePath("Sprite2D/marker_holder")
 Identify = Array[String](["Constellation Jar", "\"An eternal piece of the sky.\"", "Can be destroyed. Will drop coins."])
 HP = 3
 image = NodePath("Sprite2D")

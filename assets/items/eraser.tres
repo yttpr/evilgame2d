@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://b3buuy58gj0x2"]
+
+[ext_resource type="Texture2D" uid="uid://u86owmo0mwtw" path="res://sprites/items/eraser.png" id="1_0hp7g"]
+[ext_resource type="Script" uid="uid://435jyrj0gasa" path="res://scripts/items/uniques/reload_shortening.gd" id="2_wjmjv"]
+[ext_resource type="Script" uid="uid://dpfdpn0uv0xmi" path="res://scripts/items/item_data.gd" id="3_kgsrw"]
+
+[resource]
+script = ExtResource("3_kgsrw")
+id = "Eraser"
+identify = Array[String](["Eraser", "Reduces reload time by the amount of ammo still in the clip.", "Slightly increases fire rate."])
+image = ExtResource("1_0hp7g")
+logic = ExtResource("2_wjmjv")
+multi_mod = Dictionary[String, float]({
+"FireRateDelay": 0.75
+})
+metadata/_custom_type_script = "uid://dpfdpn0uv0xmi"

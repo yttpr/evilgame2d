@@ -14,7 +14,7 @@ extends Camera2D
 var trauma : float = 0.0 # Current shake strength
 var trauma_power : int = 2 # Trauma exponent. Increase for more extreme shaking
 
-var decay_time_mod : float
+@export var decay_time_mod : float
 var current_position : Vector2
 var tick_wait = 0
 
@@ -49,6 +49,7 @@ func _input(event):
 		if event.keycode == KEY_MINUS or event.keycode == KEY_Q:
 			_zoom(-1)
 
+var shake_interval : float = 0.0
 var queued_reset_zoom : bool
 func _process(delta : float) -> void:
 	if queued_reset_zoom:
@@ -63,10 +64,18 @@ func _process(delta : float) -> void:
 		var distance = follow_node.global_position - current_position
 		current_position += distance * cam_speed * delta #* (delta / Player._get_slowest_time())
 		global_position = current_position
-		
 	else:
 		global_position = Vector2(500, 275)
-	if trauma: # If the camera is currently shaking
+	
+	#room shake
+	if Manager._get_world().shake_intervals:
+		shake_interval += delta
+		if shake_interval > Manager._get_world().shake_interval_time:
+			shake_interval = 0
+			add_trauma(0.12)
+	
+	if trauma and !Manager.is_paused: # If the camera is currently shaking
+		#print("SHAKING")
 		trauma = max(trauma - decay * pow(1 / decay_time_mod, 0.35) * delta, 0) # Decay the shake strength
 		shake() # Shake the camera
 	
