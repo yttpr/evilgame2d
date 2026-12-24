@@ -61,3 +61,10 @@ res://assets/map/gooby_flood_tileset.tres
 res://assets/map/gooby_ground_tileset.tres
 res://assets/map/gooby_walls_tileset.tres
 res://assets/objects/cone.tscn
+res://assets/levels/level1/dark_corridor/forest/forest_main/forest_main.tscn
+res://assets/map/tree_ground_tileset.tres
+res://assets/levels/level1/dark_corridor/forest/forest_main/forest_shops/forest_path.tscn
+res://assets/levels/level1/dark_corridor/forest/forest_main/forest_shops/forest_heal.tscn
+res://assets/items/letter_e.tres
+res://assets/items/letter_a.tres
+res://scripts/items/uniques/healpoints_item.gd

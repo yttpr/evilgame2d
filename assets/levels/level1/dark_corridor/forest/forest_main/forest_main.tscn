@@ -19,7 +19,7 @@
 y_sort_enabled = true
 script = ExtResource("1_iij1d")
 canvasmodulate = NodePath("CanvasModulate")
-entries = Array[Vector2]([Vector2(-1536, -113), Vector2(800, -5681), Vector2(-5184, -1521), Vector2(5536, 79), Vector2(-5024, -4593), Vector2(3712, -1521), Vector2(96, -1521), Vector2(32, -3697), Vector2(-5696, 207), Vector2(4128, -2801)])
+entries = Array[Vector2]([Vector2(-1536, -113), Vector2(800, -5681), Vector2(-5184, -1521), Vector2(5536, 79), Vector2(-5024, -4593), Vector2(3712, -1521), Vector2(96, -1521), Vector2(32, -3697), Vector2(-5696, 207), Vector2(4128, -2801), Vector2(2240, -4273)])
 songs = Array[AudioStream]([ExtResource("2_dgslh"), ExtResource("3_1sd0g"), ExtResource("4_uk5q7")])
 volumes = Array[float]([6.0, 2.0, 2.0])
 EnemySpawnLocs = [NodePath("EnemySpawner"), NodePath("EnemySpawner2"), NodePath("EnemySpawner3"), NodePath("EnemySpawner4"), NodePath("EnemySpawner5"), NodePath("EnemySpawner6"), NodePath("EnemySpawner7"), NodePath("EnemySpawner8"), NodePath("EnemySpawner9")]
@@ -1243,3 +1243,7 @@ position = Vector2(-5629, 203)
 position = Vector2(4046, -2810)
 scale = Vector2(-1, 1)
 flip = true
+
+[node name="Door11" parent="." unique_id=373873206 instance=ExtResource("11_8p73l")]
+position = Vector2(2240, -4288)
+room = "res://assets/levels/level1/dark_corridor/forest/forest_main/forest_shops/forest_path.tscn"

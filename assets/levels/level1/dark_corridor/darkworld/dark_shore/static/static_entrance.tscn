@@ -85,8 +85,8 @@ position = Vector2(879, -689)
 
 [node name="Door3" parent="." unique_id=1209257601 instance=ExtResource("7_s7dn6")]
 position = Vector2(704, 512)
-room = "res://assets/levels/level1/dark_corridor/dark_corridor.tscn"
-spawn_pos = 2
+room = "res://assets/levels/level1/dark_corridor/forest/forest_main/forest_shops/forest_path.tscn"
+spawn_pos = 1
 
 [node name="HangingLight" parent="." unique_id=1628988948 instance=ExtResource("12_3cifp")]
 position = Vector2(751, 516)

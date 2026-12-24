@@ -17,6 +17,9 @@ func _load_item(name : String) -> ItemData:
 	return ResourceLoader.load("res://assets/items/" + name + ".tres")
 
 func _perform_active() -> void:
+	if data.cost_amt == 0.0:
+		Manager._set_run_arg("PlayerPermenantStat_MaxHP", Manager._get_run_arg("PlayerPermenantStat_MaxHP", 0) + 1)
+		handler.Player._update_healthtype()
 	Manager.current_hp += 1
 	Manager.Player.HP = Manager.current_hp
 	Manager.Player.ui.Health._set_current_health(Manager.current_hp)
