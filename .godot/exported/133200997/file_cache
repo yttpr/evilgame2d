@@ -109,7 +109,7 @@ res://assets/projectile/FishBullet.tscn::ddf0707c634a7e03dd3c4f91e7ac03f1::17886
 res://assets/projectile/MagicLineBullet.tscn::53f93d9de32e04c4f35774c849ff2b20::1786611208::res://.godot/exported/133200997/export-5a94be5034ba49a5241a6053f5fbdd20-MagicLineBullet.scn
 res://assets/projectile/NailBullet.tscn::94af57952e8f6bf4251f01423ac08e06::1786509366::res://.godot/exported/133200997/export-a53edcc0372ba8a00bf6cd2861ec26bd-NailBullet.scn
 res://assets/projectile/RotwillisBullet.tscn::2c667f0b71094c16ebca82b4db192be6::1797543142::res://.godot/exported/133200997/export-cd0d0b730cc76c4d4fa152fedcaf3f2a-RotwillisBullet.scn
-res://assets/weapons/pools/curse_pool.tres::a65310e62563e04a7082d1f58e14bdc9::1788682049::res://.godot/exported/133200997/export-899e24327b6430c90f847f1f9bd5f102-curse_pool.res
+res://assets/weapons/pools/curse_pool.tres::46e7d553da2c79424ac3bb71aec5d603::1798167989::res://.godot/exported/133200997/export-899e24327b6430c90f847f1f9bd5f102-curse_pool.res
 res://assets/weapons/antigun.tres::22f28a0ca8f5a2e6706d9b2421a00d3d::1797070455::res://.godot/exported/133200997/export-2c2bbfdc451535594fea3b875f483f9d-antigun.res
 res://assets/weapons/drowninghigh.tres::197b4e14b22218998b0d88edb51c0221::1797070659::res://.godot/exported/133200997/export-ff3177bb8463c9dd3b715fd2da81fa58-drowninghigh.res
 res://assets/weapons/rotwillis.tres::cb8c3e9305992e6e909b357e8b0067e9::1797991406::res://.godot/exported/133200997/export-431b6c74a4a231dfaeeff08b2bef48b3-rotwillis.res
@@ -161,7 +161,7 @@ res://assets/levels/level1/untitled/iloveyou/infinite_hallways/hallway_morechase
 res://assets/levels/level1/untitled/iloveyou/infinite_hallways/hallway_safe_maze.tscn::5b881f0b26e7f62c72b9c8b5868f3535::1788148150::res://.godot/exported/133200997/export-55fe757a0fbc03399a03e87c8a500431-hallway_safe_maze.scn
 res://assets/levels/level1/untitled/iloveyou/infinite_hallways/hallway_screwdriver.tscn::14d10d3de757f818d5ac2aeea8ca655b::1788148156::res://.godot/exported/133200997/export-16010b9a07e99b53ed1049c0ecaeba6e-hallway_screwdriver.scn
 res://assets/levels/level1/untitled/iloveyou/infinite_hallways/hallway_sign.tscn::4744b52db9ac80b122a99f61801f4a86::1788148037::res://.godot/exported/133200997/export-f1b02a8118ae2fd937650c4c82bee399-hallway_sign.scn
-res://assets/map/sewer_ground_tileset.tres::af54064469f27aedf2f6d9555ca1e493::1798098930::res://.godot/exported/133200997/export-3b777f90726cec1572bba51719608c5a-sewer_ground_tileset.res
+res://assets/map/sewer_ground_tileset.tres::af54064469f27aedf2f6d9555ca1e493::1798167096::res://.godot/exported/133200997/export-3b777f90726cec1572bba51719608c5a-sewer_ground_tileset.res
 res://assets/map/sewer_walls_tileset.tres::cb8262e6ddbefe54557bc11b09b17327::1798098930::res://.godot/exported/133200997/export-9376c4ecae0ba7cf0994401e7eb25d5f-sewer_walls_tileset.res
 res://assets/objects/health_station.tscn::8bd977a0bb403fa5881f6a69f25eba40::1797062274::res://.godot/exported/133200997/export-6d91e76555fb5f3253daad8576b209a0-health_station.scn
 res://assets/objects/health_gibs.tres::10d7b05ea1036a2caac2b0c8944fccf2::1786255576::res://.godot/exported/133200997/export-7451809f351f796e98665bdded832ada-health_gibs.res
@@ -368,7 +368,7 @@ res://assets/enemies/gibs/medamaude_gibs.tres::5f822f1616f4aeb80bb8adafbe4411e4:
 res://assets/enemies/medamaude.tscn::2f9991584b64723f0cc10caa3530c2ab::1797895062::res://.godot/exported/133200997/export-db6eed030f2cabf2e34a238212518a37-medamaude.scn
 res://assets/levels/level1/dark_corridor/darkworld/darkswap/dark_swap.tscn::6d6159197bc83c6422af9a745fff797d::1788672312::res://.godot/exported/133200997/export-94f0c57d8a7275821b6ddc9a5890f564-dark_swap.scn
 res://assets/projectile/NormalBullet.tscn::11fe94f981f78cdfc191b285eea134b2::1787990001::res://.godot/exported/133200997/export-86ab6b92224fdb32fa620430b203bcc7-NormalBullet.scn
-res://assets/levels/level1/dark_corridor/darkworld/darkswap/darkbridges/dark_bridges.tscn::c23a5073cb083ec66587d47a41809135::1798106892::res://.godot/exported/133200997/export-d7441d2f6f4eea4266f4554ffd5fb969-dark_bridges.scn
+res://assets/levels/level1/dark_corridor/darkworld/darkswap/darkbridges/dark_bridges.tscn::1f814c5f720a8589124d9e157fae4495::1798167096::res://.godot/exported/133200997/export-d7441d2f6f4eea4266f4554ffd5fb969-dark_bridges.scn
 res://assets/levels/level1/level2/sigmaaaa_awesome/rustintro/rust_branches/rust_coinshop/rust_coinshop.tscn::9cb01f042792de2b0606c6493e3f0656::1798070338::res://.godot/exported/133200997/export-ac441e76e3f50f9f30858c92cfa40942-rust_coinshop.scn
 res://assets/levels/level1/level2/sigmaaaa_awesome/rustintro/rust_branches/rust_branches.tscn::74f1eb208ba9ca6f2938b745d2910a0f::1787976024::res://.godot/exported/133200997/export-f6b3a9733456fd7343189353263b29f0-rust_branches.scn
 res://assets/objects/shops/coin_shop.tscn::c7ea81f67b1844b06693bfbfc965978c::1797066120::res://.godot/exported/133200997/export-274889ef1b9a4bc6c395d82c24d25dea-coin_shop.scn
@@ -404,9 +404,9 @@ res://assets/projectile/EvileyeBigLaser.tscn::7b6b289116c5b6e5d3eacc62fce128f8::
 res://assets/projectile/EvileyeLaserSubBullet.tscn::f51b26639a7b0c975133ca09e8bfe399::1788844133::res://.godot/exported/133200997/export-b49dc8b40df812bd0e52b545f6d8af0d-EvileyeLaserSubBullet.scn
 res://assets/projectile/EvileyeSpreadBullet.tscn::070693fc23701da015aa497d883b28eb::1788844044::res://.godot/exported/133200997/export-4520b394cfc9af95fd6e287f624cb606-EvileyeSpreadBullet.scn
 res://assets/projectile/EvileyeSpreadSubBullet.tscn::eb5b9f62a626da76d63d7c71c70a8458::1788844051::res://.godot/exported/133200997/export-9e9070515aed8ac56a3da87a9c086db1-EvileyeSpreadSubBullet.scn
-res://assets/items/pools/main_item_pool.tres::00c2203d76f65f45d8f51bce8ebf1de6::1798009688::res://.godot/exported/133200997/export-0b260cdddcb7f1f6f5833ac9adcc23fc-main_item_pool.res
+res://assets/items/pools/main_item_pool.tres::018ec321ea49a255bc7136c0137bc93a::1798167904::res://.godot/exported/133200997/export-0b260cdddcb7f1f6f5833ac9adcc23fc-main_item_pool.res
 res://assets/items/dial.tres::57bb940486ea3db656614bf2476c4b43::1797912088::res://.godot/exported/133200997/export-a90f451ecd7bd61cb5af483194876e4e-dial.res
-res://assets/items/frequencyisolator.tres::9009785ba917fe0c16370975c8b90c68::1797903582::res://.godot/exported/133200997/export-85b6404f54f126d249fe18b5ee32a3e0-frequencyisolator.res
+res://assets/items/frequencyisolator.tres::9d9f1161c25f5b6fd9948154acec3e90::1798155837::res://.godot/exported/133200997/export-85b6404f54f126d249fe18b5ee32a3e0-frequencyisolator.res
 res://assets/items/glasscompass.tres::b6a62f9593cd14d15fec3893fd4ffc4f::1797063053::res://.godot/exported/133200997/export-53fe23fb2b0894dcf4983776a412a63b-glasscompass.res
 res://assets/items/gluehundred.tres::846b37ae8b740430882461838080c0dd::1797929906::res://.godot/exported/133200997/export-66774ca19df3ce19331eef62e5465925-gluehundred.res
 res://assets/items/martyr.tres::df36cd8d60152e01b1f8bd63ea72a0e0::1797904658::res://.godot/exported/133200997/export-2e4cc7038389ac0a7c93e6447590cb52-martyr.res
@@ -420,7 +420,7 @@ res://assets/items/springlocks.tres::f45646804472f81f38fa1071445c1034::179793042
 res://assets/items/stargazer.tres::297dda04fc1c5a4ad138c6249b5bf63d::1797901966::res://.godot/exported/133200997/export-22aabc35045081a84f0ec95e89a03904-stargazer.res
 res://assets/levels/level1/item_draw.tscn::95caba5f5d4dd0a839d99f9291de6d54::1797312493::res://.godot/exported/133200997/export-e6d177d58103eba20e34f0f27d742f93-item_draw.scn
 res://assets/objects/item_pickup.tscn::2a2703c8e9fe748cdc20ce8f9535e170::1797063403::res://.godot/exported/133200997/export-157950dd05d14154f389faa7e9c1ae5e-item_pickup.scn
-res://assets/ui/item_display.tscn::67a0978b03d8ff0314787b84b3fb2252::1797563719::res://.godot/exported/133200997/export-af0c8a706b8bbef1f73f1dec9e465896-item_display.scn
+res://assets/ui/item_display.tscn::07e66d5a3e02e481bac15a099ba2a954::1798166573::res://.godot/exported/133200997/export-af0c8a706b8bbef1f73f1dec9e465896-item_display.scn
 res://assets/ui/shield_icon.tscn::d5054ba1d8ef1d6609c964b40cca6af1::1788928882::res://.godot/exported/133200997/export-ac81bb4a665e1cd93018fd5e642004d8-shield_icon.scn
 res://assets/enemies/pixel_clone.tscn::fd289acdb80e4b519fd7806e9dadc213::1797069868::res://.godot/exported/133200997/export-26e2aa1c593704248df91f5eb944bd38-pixel_clone.scn
 res://assets/enemydata/camera.tres::bdd2e3569fc3cc07d5a74bbbf00d5916::1789099373::res://.godot/exported/133200997/export-12b0b8982f7f71f98589aaf578fd32ea-camera.res
@@ -462,7 +462,7 @@ res://assets/items/pools/spawn_item_pool.tres::6a1d2992baf700b1be46b04189185ac8:
 res://assets/ui/Identifier_Mouse.tscn::48b7b3b79686c7b4eb839ce3ccce6e25::1797389249::res://.godot/exported/133200997/export-54eade57c4e0bb1e05e33b2cdec2db15-Identifier_Mouse.scn
 res://assets/ui/Identifier_Text.tscn::75bddea2edb1283e4e5d528d7a343948::1797065458::res://.godot/exported/133200997/export-ce24ea448d6d52482b14e1d0d17b019f-Identifier_Text.scn
 res://assets/ui/identifier_hitbox.tscn::2311ace65e7849b3a29faa80e0d8d071::1797065759::res://.godot/exported/133200997/export-94c9636667637347acbd53dba1cd8570-identifier_hitbox.scn
-res://assets/levels/test_room.tscn::ec971e6287be0aac0d2f47ab8caac799::1797893022::res://.godot/exported/133200997/export-7561f4fde4b814edc53865e824d1c1d9-test_room.scn
+res://assets/levels/test_room.tscn::ec971e6287be0aac0d2f47ab8caac799::1798168246::res://.godot/exported/133200997/export-7561f4fde4b814edc53865e824d1c1d9-test_room.scn
 res://assets/objects/shops/tutorial_signs.tscn::1a6ea8ed7d4b43c24e73769cb9788d52::1797395294::res://.godot/exported/133200997/export-70dbbe27c53d7d350dcbb9728b63edc5-tutorial_signs.scn
 res://assets/levels/level1/dark_corridor/forest/forest_entry.tscn::8812ac0481c899945efa9d5388c674a3::1797549563::res://.godot/exported/133200997/export-fcd670c0dbaece90f7fd7dd46a325229-forest_entry.scn
 res://assets/map/tree_ground_tileset.tres::12c817f3114874a4c6a140b2f559131d::1798151058::res://.godot/exported/133200997/export-9bef65a8a89246dc4a3b177a0cb410df-tree_ground_tileset.res
@@ -571,8 +571,8 @@ res://sprites/map/tileset_static_normalize.tres::1b6a254bd933d02db4ac211020b9b1f
 res://sprites/objects/lab_beast_image.tres::4aad7cda2c170f86bec62e84148a8863::1797709813::res://.godot/exported/133200997/export-bff3bf4a4f8e765dad5612679e444ec2-lab_beast_image.res
 res://assets/enemies/gibs/solitaire_gibs.tres::dfec8a6cc89941e8a20a556e7185343e::1797893884::res://.godot/exported/133200997/export-9e011497dd9e5fe94e759184e314ae10-solitaire_gibs.res
 res://assets/enemies/solitaire.tscn::45093d53b890c21a9390f06b9ba99704::1797899680::res://.godot/exported/133200997/export-582933245045594923e3eccb71e8c030-solitaire.scn
-res://assets/items/familiarbook.tres::f3e48f9a47d163e607c195a32ff72322::1797897929::res://.godot/exported/133200997/export-f9c81a71a77ff47cea7777fa9176ae26-familiarbook.res
-res://assets/items/letter_a.tres::764679acfaef1a337a3bd23a153b991b::1798151954::res://.godot/exported/133200997/export-ae41b870679d0e5ea2bf2f765f4499e4-letter_a.res
+res://assets/items/familiarbook.tres::ef6aeaf3a81649aafabba1b2a7c6affa::1798162460::res://.godot/exported/133200997/export-f9c81a71a77ff47cea7777fa9176ae26-familiarbook.res
+res://assets/items/letter_a.tres::27c95b1d174204b9ab81bfdb313e0eb8::1798160117::res://.godot/exported/133200997/export-ae41b870679d0e5ea2bf2f765f4499e4-letter_a.res
 res://assets/items/letter_b.tres::f3c23431890b78edefb5ab6cfa50de59::1797916571::res://.godot/exported/133200997/export-c8655340db83b35973ecb18aeef6f2fd-letter_b.res
 res://assets/items/letter_c.tres::d256fb0283ce9a90d7df4fa3045916b9::1797916571::res://.godot/exported/133200997/export-02cc0c15754957ca2c98e0c5e0a1f3cf-letter_c.res
 res://assets/items/letter_d.tres::8a5abe7310f728626461d5483692bc25::1797916571::res://.godot/exported/133200997/export-110b0ee4d46683f452b50ed6fb6ad667-letter_d.res
@@ -595,7 +595,7 @@ res://assets/projectile/GrenadeItemBomb.tscn::da2b5f0165d0b9766ce3a574924aaf1f::
 res://assets/projectile/GrenadeSubBullet.tscn::dbe977c98a3d8e9d39deb987f28ca392::1797927525::res://.godot/exported/133200997/export-97aabe50d2ec996bd9eb60e4bc0d5b03-GrenadeSubBullet.scn
 res://assets/projectile/tracks_enemies_area.tscn::7766e7c1b42ea6375d3a500dc512a777::1797919566::res://.godot/exported/133200997/export-a60b320bbfa25f90d90419284858e9b5-tracks_enemies_area.scn
 res://assets/ui/Sprint_Effects.tscn::3cca13d9b081a7c444012b2915a8dbbc::1797927079::res://.godot/exported/133200997/export-727b8925d2c4249d44ac3912043c27ca-Sprint_Effects.scn
-res://assets/items/blooddiamond.tres::949e300a70cdd104e9cb292fae7a2837::1797979076::res://.godot/exported/133200997/export-80aadbb0463dcc2a0b78f69eae71ca29-blooddiamond.res
+res://assets/items/blooddiamond.tres::bbb844e327285ebd0be22e160409fa8b::1798160094::res://.godot/exported/133200997/export-80aadbb0463dcc2a0b78f69eae71ca29-blooddiamond.res
 res://assets/items/forever.tres::0421f48513f4dd556c4c0b68ad87dfad::1797998457::res://.godot/exported/133200997/export-5bff82db8ddc702ef91decb2cb9ff521-forever.res
 res://assets/items/sanddial.tres::7aa0f87d78cc96469660abe4eac43dcc::1797998768::res://.godot/exported/133200997/export-0a76c2e84f624023c725de92beeb85f0-sanddial.res
 res://assets/items/souldestabilizer.tres::0b465b327507a4a03c491a2bf78e19ef::1797998216::res://.godot/exported/133200997/export-c0410e29210ca621d96228ba01b3d77c-souldestabilizer.res
@@ -612,3 +612,11 @@ res://assets/map/wooden_walls_tileset.tres::ce17c587799d1d9254f6f1d78d151f94::17
 res://assets/objects/SaveChanceDoor.tscn::09c3bd38b6858ed9d1ed8098f7332328::1798098000::res://.godot/exported/133200997/export-ce8aa2f3d53488952718e623e01c5b41-SaveChanceDoor.scn
 res://assets/projectile/ItemHitscanBullet.tscn::3862eda4c21694fc8e00054e5724dc19::1798007823::res://.godot/exported/133200997/export-935520dc52c48ffde61f7a126e8108d1-ItemHitscanBullet.scn
 res://sprites/map/wooden_walls_normalize.tres::66f2551614a0c8b6a53177864289eff1::1798097179::res://.godot/exported/133200997/export-5b68679215d0fd57dae06bcbfdd1ed22-wooden_walls_normalize.res
+res://assets/items/pools/tag_survival_pool.tres::15eebddcf547121c3e28d47a2b635d14::1798162070::res://.godot/exported/133200997/export-a01ab77316959d64519da8fdf0b5bb17-tag_survival_pool.res
+res://assets/items/pools/tag_damage_pool.tres::f7ae83c435bcfb47d94f7295563c12ec::1798162070::res://.godot/exported/133200997/export-835bfc6a2c7d8fd57c0248e917bb014b-tag_damage_pool.res
+res://assets/items/pools/tag_sustain_pool.tres::b382b16a2464ed588712ec7582615919::1798167904::res://.godot/exported/133200997/export-278580a22cc59997d01a1cfdeeba79ae-tag_sustain_pool.res
+res://assets/items/pools/valid_passives_pool.tres::251b4cc7159bb83a4c59e432b58fb1fa::1798162070::res://.godot/exported/133200997/export-171e0c0b75b885b220f91d5b3225e85f-valid_passives_pool.res
+res://assets/items/friendship_briefcase.tres::fd3c4ab4c9d6cff578d8ea7faf65564b::1798159707::res://.godot/exported/133200997/export-70c960c06c74eeef055bb1f38a903f62-friendship_briefcase.res
+res://assets/items/red_envelope.tres::5f52ed40c914a4ce2695cfc938e39c84::1798156934::res://.godot/exported/133200997/export-3c665ccb168176b4ea209674c2e26a97-red_envelope.res
+res://assets/items/nosferatu.tres::44a23243c6bd80c8a91c9372f0c32679::1798165619::res://.godot/exported/133200997/export-98d19e12f6272b8b5ac813735a23fe1a-nosferatu.res
+res://assets/items/violet_envelope.tres::f5c517833031c9753af20c619c6c6d6c::1798156934::res://.godot/exported/133200997/export-be4f60ed901e3f53ec7b43a40bb483c6-violet_envelope.res

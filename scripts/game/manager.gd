@@ -36,6 +36,8 @@ var current_weapons : Array[WeaponData]
 var current_item_index : int = 0
 var current_active : ItemData
 var current_passives : Array[ItemData]
+var current_item_active_id : int
+var current_item_passive_ids : Array[int]
 
 var current_zoom : float = -1
 
@@ -675,7 +677,7 @@ func _save_scores_data() -> void:
 func _save_current_score() -> void:
 	if !score_data:
 		_load_scores_data()
-	if score_data.has_section_key("scores", current_chara.id.to_lower()) and score_data.get_value("scores", current_chara.id.to_lower()) < points:
+	if !score_data.has_section_key("scores", current_chara.id.to_lower()) or score_data.get_value("scores", current_chara.id.to_lower()) < points:
 		score_data.set_value("scores", current_chara.id.to_lower(), points)
 		_save_scores_data()
 

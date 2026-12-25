@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="ItemPoolData" format=3 uid="uid://c6mn10xs2n268"]
+
+[ext_resource type="Script" uid="uid://dpfdpn0uv0xmi" path="res://scripts/items/item_data.gd" id="1_qvpmn"]
+[ext_resource type="Resource" uid="uid://doxbr2y767q2a" path="res://assets/items/frequencyisolator.tres" id="2_2r7uy"]
+[ext_resource type="Script" uid="uid://wit6uv4lanen" path="res://scripts/items/itempooldata.gd" id="2_biq1b"]
+[ext_resource type="Resource" uid="uid://c8g1nvxdpwy6r" path="res://assets/items/broom.tres" id="3_8f670"]
+[ext_resource type="Resource" uid="uid://b36kdjacf57gn" path="res://assets/items/friendship_briefcase.tres" id="3_g56em"]
+[ext_resource type="Resource" uid="uid://mhyb1ae2fk0g" path="res://assets/items/forever.tres" id="4_r12b8"]
+[ext_resource type="Resource" uid="uid://dg6j85drvex6b" path="res://assets/items/gluehundred.tres" id="5_ykmww"]
+[ext_resource type="Resource" uid="uid://cvff1h2j5p286" path="res://assets/items/martyr.tres" id="6_syusj"]
+[ext_resource type="Resource" uid="uid://dmyg0pl6ktnk1" path="res://assets/items/nevermind.tres" id="7_0bdnm"]
+[ext_resource type="Resource" uid="uid://dmaijhqvp770i" path="res://assets/items/red_envelope.tres" id="8_qbkhj"]
+[ext_resource type="Resource" uid="uid://dtsbyvaixt4tn" path="res://assets/items/stargazer.tres" id="9_stgjd"]
+[ext_resource type="Resource" uid="uid://cxiu1cat0buui" path="res://assets/items/wrongnoose.tres" id="10_xkvn8"]
+[ext_resource type="Resource" uid="uid://cwam3pdcyiobt" path="res://assets/items/familiarbook.tres" id="13_7ds3b"]
+[ext_resource type="Resource" uid="uid://bwt0inyj3ulwm" path="res://assets/items/glasscompass.tres" id="14_s8ssd"]
+
+[resource]
+script = ExtResource("2_biq1b")
+base_pool = Array[ExtResource("1_qvpmn")]([ExtResource("2_2r7uy"), ExtResource("4_r12b8"), ExtResource("5_ykmww"), ExtResource("6_syusj"), ExtResource("7_0bdnm"), ExtResource("8_qbkhj"), ExtResource("9_stgjd"), ExtResource("10_xkvn8"), ExtResource("3_g56em")])
+starters = Array[ExtResource("1_qvpmn")]([ExtResource("3_8f670"), ExtResource("14_s8ssd"), ExtResource("13_7ds3b")])
+metadata/_custom_type_script = "uid://wit6uv4lanen"

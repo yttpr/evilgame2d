@@ -16,6 +16,8 @@ extends Node2D
 ##parameters to activate on
 @export var trigger_displays : Array[String]
 
+var special_data : int
+
 func _pass(parameter : String, input : Variant, args : Variant, caller : Node2D) -> Variant:
 	if addition_mod.has(parameter):
 		input += addition_mod[parameter]
@@ -104,3 +106,7 @@ func _show_on_cooldown() -> void:
 	_fail_activation()
 func _fail_activation() -> void:
 	Manager._play_oneshot(Manager.Player.global_position, Manager.ui_fail, 20)
+
+
+func _get_identify() -> Array[String]:
+	return data.identify

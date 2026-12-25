@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="ItemPoolData" format=3 uid="uid://rv2l505s845j"]
+
+[ext_resource type="Script" uid="uid://dpfdpn0uv0xmi" path="res://scripts/items/item_data.gd" id="1_0dvfh"]
+[ext_resource type="Resource" uid="uid://ddji5tdvkrsym" path="res://assets/items/another_gun.tres" id="2_akvem"]
+[ext_resource type="Resource" uid="uid://bsmiwau2ek3rs" path="res://assets/items/confession.tres" id="3_sjpwk"]
+[ext_resource type="Resource" uid="uid://c67lm87rmon1b" path="res://assets/items/hexedscope.tres" id="4_sw2m7"]
+[ext_resource type="Script" uid="uid://wit6uv4lanen" path="res://scripts/items/itempooldata.gd" id="4_xcfej"]
+[ext_resource type="Resource" uid="uid://1bsfob7hvrt" path="res://assets/items/hormonegasses.tres" id="5_iwjn6"]
+[ext_resource type="Resource" uid="uid://cmpyncxbfxn0f" path="res://assets/items/ninekey.tres" id="6_ueviy"]
+[ext_resource type="Resource" uid="uid://d336blsapflfe" path="res://assets/items/palestar.tres" id="7_0icn0"]
+[ext_resource type="Resource" uid="uid://d1ynnw2ve711y" path="res://assets/items/receiver.tres" id="8_ug6j2"]
+[ext_resource type="Resource" uid="uid://dw0suif6v255h" path="res://assets/items/sanddial.tres" id="9_ceesr"]
+[ext_resource type="Resource" uid="uid://dngwh36obasoo" path="res://assets/items/secondstop.tres" id="10_n06pe"]
+[ext_resource type="Resource" uid="uid://qcih3xaued0q" path="res://assets/items/greed.tres" id="11_iwjn6"]
+
+[resource]
+script = ExtResource("4_xcfej")
+base_pool = Array[ExtResource("1_0dvfh")]([ExtResource("2_akvem"), ExtResource("3_sjpwk"), ExtResource("4_sw2m7"), ExtResource("5_iwjn6"), ExtResource("6_ueviy"), ExtResource("7_0icn0"), ExtResource("8_ug6j2"), ExtResource("9_ceesr"), ExtResource("10_n06pe"), ExtResource("11_iwjn6")])
+metadata/_custom_type_script = "uid://wit6uv4lanen"

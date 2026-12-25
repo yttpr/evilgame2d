@@ -29,6 +29,7 @@ func _close_options() -> void:
 				Manager._create_damage(option.global_position, false, true, true)
 			option.queue_free()
 
+var special_data : int
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	if Manager._check_run_bool(objectname):
@@ -54,6 +55,13 @@ func _ready() -> void:
 	Identify = weapon.identify
 	if !Identify or Identify.size() <= 0: Identify = [""]
 	label.visible = false
+	
+	if !Manager._get_run_arg(objectname + "_special_data"):
+		special_data = Manager._get_run_arg("ItemSpecialDataCount", 1)
+		Manager._set_run_arg(objectname + "_special_data", special_data)
+		Manager._set_run_arg("ItemSpecialDataCount", special_data + 1)
+	else:
+		special_data = Manager._get_run_arg(objectname + "_special_data")
 
 @export var include_starters : bool
 @export var separate_pool : bool
@@ -104,16 +112,21 @@ func _run() -> void:
 	if weapon.active:
 		if Manager.Player.items.active:
 			var current = Manager.Player.items.active.data
+			var special = Manager.Player.items.active.special_data
 			Manager.Player.items._set_item(-1, weapon)
+			Manager.Player.items.active.special_data = special_data
+			Manager.current_item_active_id = special_data
 			if save_only_taken:
 				Manager._set_run_bool(weapon.id, true)
 			weapon = current
+			special_data = special
 			image.texture = weapon.image
 			Identify = weapon.identify
 			if !Identify or Identify.size() <= 0: Identify = [""]
 			health_cost = 0
 			coin_cost = 0
 			Manager._set_run_arg(self.objectname, weapon.id.to_lower())
+			Manager._set_run_arg(objectname + "_special_data", special_data)
 			Manager._set_run_arg(objectname + "_coins", coin_cost)
 			Manager._set_run_arg(objectname + "_hearts", health_cost)
 		else:
@@ -125,16 +138,21 @@ func _run() -> void:
 	else:
 		if Manager.Player.items.passives[Manager.current_item_index]:
 			var current = Manager.Player.items.passives[Manager.current_item_index].data
+			var special = Manager.Player.items.passives[Manager.current_item_index].special_data
 			Manager.Player.items._set_item(Manager.current_item_index, weapon)
+			Manager.Player.items.passives[Manager.current_item_index].special_data = special_data
+			Manager.current_item_passive_ids[Manager.current_item_index] = special_data
 			if save_only_taken:
 				Manager._set_run_bool(weapon.id, true)
 			weapon = current
+			special_data = special
 			image.texture = weapon.image
 			Identify = weapon.identify
 			if !Identify or Identify.size() <= 0: Identify = [""]
 			health_cost = 0
 			coin_cost = 0
 			Manager._set_run_arg(self.objectname, weapon.id.to_lower())
+			Manager._set_run_arg(objectname + "_special_data", special_data)
 			Manager._set_run_arg(objectname + "_coins", coin_cost)
 			Manager._set_run_arg(objectname + "_hearts", health_cost)
 		else:

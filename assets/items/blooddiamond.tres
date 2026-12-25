@@ -7,7 +7,7 @@
 [resource]
 script = ExtResource("3_is7mp")
 id = "BloodDiamond"
-identify = Array[String](["Blood Diamond", "Active item, Right Click to use. Consumed on activation.", "Permenantly increase max health by 3. Heal 3 health."])
+identify = Array[String](["Blood Diamond", "Active item, Right Click to use. Consumed on activation.", "Permenantly increase max health by 1. Heal 3 health, going into overheal if necessary."])
 image = ExtResource("1_irnvd")
 active = true
 logic = ExtResource("2_6lb11")

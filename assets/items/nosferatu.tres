@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://ily3tl6ctjjj"]
+
+[ext_resource type="Texture2D" uid="uid://bs2mf4lvqcpju" path="res://sprites/items/nosferatu.png" id="1_vpkmy"]
+[ext_resource type="Script" uid="uid://260t1de7fnvn" path="res://scripts/items/uniques/refill_item.gd" id="2_vpkmy"]
+[ext_resource type="Script" uid="uid://dpfdpn0uv0xmi" path="res://scripts/items/item_data.gd" id="3_7nf6t"]
+
+[resource]
+script = ExtResource("3_7nf6t")
+id = "Nosferatu"
+identify = Array[String](["Nosferatu Glass", "Each kill slightly increases reload and fire rates, up to 80%. ", "Being hit resets this boost. "])
+image = ExtResource("1_vpkmy")
+logic = ExtResource("2_vpkmy")
+speed = 2
+metadata/_custom_type_script = "uid://dpfdpn0uv0xmi"

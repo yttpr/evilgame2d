@@ -4,7 +4,7 @@ extends BasicItem
 
 
 func _perform_active() -> void:
-	Manager._set_run_arg("PlayerPermenantStat_MaxHP", Manager._get_run_arg("PlayerPermenantStat_MaxHP", 0) + 3)
+	Manager._set_run_arg("PlayerPermenantStat_MaxHP", Manager._get_run_arg("PlayerPermenantStat_MaxHP", 0) + 1)
 	Manager.current_hp += 3
 	handler.Player.HP = Manager.current_hp
 	handler.Player._update_healthtype()

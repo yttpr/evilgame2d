@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://dmaijhqvp770i"]
+
+[ext_resource type="Texture2D" uid="uid://dj1nv4fcsrcyw" path="res://sprites/items/red_envelope.png" id="1_p23xu"]
+[ext_resource type="Script" uid="uid://d1mn10l30flev" path="res://scripts/items/uniques/type_shield_item.gd" id="2_p23xu"]
+[ext_resource type="Script" uid="uid://dpfdpn0uv0xmi" path="res://scripts/items/item_data.gd" id="3_nc0jr"]
+
+[resource]
+script = ExtResource("3_nc0jr")
+id = "Red_Envelope"
+identify = Array[String](["Red Envelope", "Blocks an instance of damage aligned with the Sin axis.", "On activation, this item is replaced with its Other."])
+image = ExtResource("1_p23xu")
+logic = ExtResource("2_p23xu")
+cost_type = "Item"
+cost_amt = -1.0
+description = "Block an instance of damage."
+metadata/_custom_type_script = "uid://dpfdpn0uv0xmi"

@@ -12,6 +12,7 @@
 [ext_resource type="Texture2D" uid="uid://bk8b0cpiyttpu" path="res://sprites/ui/break_icon.png" id="6_o4md2"]
 [ext_resource type="Texture2D" uid="uid://cuyrd5ruuvwqt" path="res://sprites/ui/ui_danger.png" id="7_rhoag"]
 [ext_resource type="Script" uid="uid://b8xtkyolhdy8h" path="res://scripts/game/WeaponIconIdentifier.gd" id="12_833ew"]
+[ext_resource type="Script" uid="uid://b7js1lpiqwm0q" path="res://scripts/game/ItemIconIdentifier.gd" id="13_6w87s"]
 [ext_resource type="Script" uid="uid://ctyhytkonpq1" path="res://scripts/game/item_pointer_identified.gd" id="13_a6eau"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_a6eau"]
@@ -32,14 +33,14 @@ cooldown_cost = ExtResource("3_g2e8s")
 item_cost = ExtResource("6_o4md2")
 danger_cost = ExtResource("7_rhoag")
 
-[node name="active" type="Node2D" parent="." unique_id=353433729 node_paths=PackedStringArray("frame", "weapon", "cooldown", "type", "identifier")]
+[node name="active" type="Node2D" parent="." unique_id=353433729 node_paths=PackedStringArray("frame", "weapon", "cooldown", "type", "item")]
 material = ExtResource("1_5kyve")
 script = ExtResource("4_o4md2")
 frame = NodePath("frame")
 weapon = NodePath("item")
 cooldown = NodePath("cooldown")
 type = NodePath("cost")
-identifier = NodePath("WeaponIconIdentifier")
+item = NodePath("WeaponIconIdentifier")
 
 [node name="frame" type="Sprite2D" parent="active" unique_id=1515207231]
 self_modulate = Color(0.6509804, 0.6509804, 0.6509804, 1)
@@ -89,7 +90,7 @@ scale = Vector2(1.6000031, 1.7)
 collision_layer = 32768
 collision_mask = 0
 script = ExtResource("12_833ew")
-IdentifyUI = Array[String](["When acquiring an Active item, it will go to this slot.", "Generally, Active items must be manually used by utilizing Right Click.", ""])
+IdentifyUI = Array[String](["When acquiring an active item, it will go to this slot.", "Generally, active items can be used by pressing Right Click."])
 icon = NodePath("..")
 identified = NodePath("..")
 metadata/_custom_type_script = "uid://b8xtkyolhdy8h"
@@ -100,7 +101,8 @@ shape = SubResource("RectangleShape2D_a6eau")
 [node name="WeaponIconIdentifier" type="Area2D" parent="active" unique_id=2010749950 node_paths=PackedStringArray("icon", "identified")]
 collision_layer = 32768
 collision_mask = 0
-script = ExtResource("12_833ew")
+script = ExtResource("13_6w87s")
+default_identify = Array[String](["Currently you have no active item."])
 icon = NodePath("../..")
 identified = NodePath("../..")
 metadata/_custom_type_script = "uid://b8xtkyolhdy8h"
@@ -108,7 +110,7 @@ metadata/_custom_type_script = "uid://b8xtkyolhdy8h"
 [node name="CollisionShape2D" type="CollisionShape2D" parent="active/WeaponIconIdentifier" unique_id=803718981]
 shape = SubResource("RectangleShape2D_a6eau")
 
-[node name="passive1" type="Node2D" parent="." unique_id=843991189 node_paths=PackedStringArray("frame", "weapon", "cooldown", "type", "identifier")]
+[node name="passive1" type="Node2D" parent="." unique_id=843991189 node_paths=PackedStringArray("frame", "weapon", "cooldown", "type", "item")]
 material = ExtResource("1_5kyve")
 position = Vector2(82, 0)
 scale = Vector2(0.8, 0.8)
@@ -117,7 +119,7 @@ frame = NodePath("frame")
 weapon = NodePath("item")
 cooldown = NodePath("cooldown")
 type = NodePath("cost")
-identifier = NodePath("WeaponIconIdentifier")
+item = NodePath("WeaponIconIdentifier")
 
 [node name="frame" type="Sprite2D" parent="passive1" unique_id=326102357]
 self_modulate = Color(0.6509804, 0.6509804, 0.6509804, 1)
@@ -178,7 +180,8 @@ shape = SubResource("RectangleShape2D_a6eau")
 [node name="WeaponIconIdentifier" type="Area2D" parent="passive1" unique_id=175351075 node_paths=PackedStringArray("icon", "identified")]
 collision_layer = 32768
 collision_mask = 0
-script = ExtResource("12_833ew")
+script = ExtResource("13_6w87s")
+default_identify = Array[String](["Currently you have no passive item in this slot."])
 icon = NodePath("../..")
 identified = NodePath("../..")
 metadata/_custom_type_script = "uid://b8xtkyolhdy8h"
@@ -186,7 +189,7 @@ metadata/_custom_type_script = "uid://b8xtkyolhdy8h"
 [node name="CollisionShape2D" type="CollisionShape2D" parent="passive1/WeaponIconIdentifier" unique_id=47467920]
 shape = SubResource("RectangleShape2D_a6eau")
 
-[node name="passive2" type="Node2D" parent="." unique_id=378797242 node_paths=PackedStringArray("frame", "weapon", "cooldown", "type", "identifier")]
+[node name="passive2" type="Node2D" parent="." unique_id=378797242 node_paths=PackedStringArray("frame", "weapon", "cooldown", "type", "item")]
 material = ExtResource("1_5kyve")
 position = Vector2(156, 0)
 scale = Vector2(0.8, 0.8)
@@ -195,7 +198,7 @@ frame = NodePath("frame")
 weapon = NodePath("item")
 cooldown = NodePath("cooldown")
 type = NodePath("cost")
-identifier = NodePath("WeaponIconIdentifier")
+item = NodePath("WeaponIconIdentifier")
 
 [node name="frame" type="Sprite2D" parent="passive2" unique_id=1555820775]
 self_modulate = Color(0.6509804, 0.6509804, 0.6509804, 1)
@@ -234,7 +237,8 @@ color = Color(0.65, 0.65, 0.65, 0.4862745)
 [node name="WeaponIconIdentifier" type="Area2D" parent="passive2" unique_id=28309739 node_paths=PackedStringArray("icon", "identified")]
 collision_layer = 32768
 collision_mask = 0
-script = ExtResource("12_833ew")
+script = ExtResource("13_6w87s")
+default_identify = Array[String](["Currently you have no passive item in this slot."])
 icon = NodePath("../..")
 identified = NodePath("../..")
 metadata/_custom_type_script = "uid://b8xtkyolhdy8h"
@@ -242,7 +246,7 @@ metadata/_custom_type_script = "uid://b8xtkyolhdy8h"
 [node name="CollisionShape2D" type="CollisionShape2D" parent="passive2/WeaponIconIdentifier" unique_id=391261514]
 shape = SubResource("RectangleShape2D_a6eau")
 
-[node name="passive3" type="Node2D" parent="." unique_id=803195566 node_paths=PackedStringArray("frame", "weapon", "cooldown", "type", "identifier")]
+[node name="passive3" type="Node2D" parent="." unique_id=803195566 node_paths=PackedStringArray("frame", "weapon", "cooldown", "type", "item")]
 material = ExtResource("1_5kyve")
 position = Vector2(230, 0)
 scale = Vector2(0.8, 0.8)
@@ -251,7 +255,7 @@ frame = NodePath("frame")
 weapon = NodePath("item")
 cooldown = NodePath("cooldown")
 type = NodePath("cost")
-identifier = NodePath("WeaponIconIdentifier")
+item = NodePath("WeaponIconIdentifier")
 
 [node name="frame" type="Sprite2D" parent="passive3" unique_id=1204224372]
 self_modulate = Color(0.6509804, 0.6509804, 0.6509804, 1)
@@ -290,7 +294,8 @@ color = Color(0.65, 0.65, 0.65, 0.4862745)
 [node name="WeaponIconIdentifier" type="Area2D" parent="passive3" unique_id=561645542 node_paths=PackedStringArray("icon", "identified")]
 collision_layer = 32768
 collision_mask = 0
-script = ExtResource("12_833ew")
+script = ExtResource("13_6w87s")
+default_identify = Array[String](["Currently you have no passive item in this slot."])
 icon = NodePath("../..")
 identified = NodePath("../..")
 metadata/_custom_type_script = "uid://b8xtkyolhdy8h"

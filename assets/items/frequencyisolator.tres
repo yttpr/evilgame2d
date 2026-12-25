@@ -10,6 +10,7 @@ id = "FrequencyIsolator"
 identify = Array[String](["Frequency Isolator", "Blocks damage, on a cooldown."])
 image = ExtResource("1_gkul2")
 logic = ExtResource("2_gkul2")
+speed = 2
 cost_type = "Cooldown"
 cost_amt = 120.0
 description = "Block an instance of damage."

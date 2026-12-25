@@ -44,9 +44,11 @@
 [ext_resource type="Resource" uid="uid://bdh1wgfqllc25" path="res://assets/weapons/wtmiyr.tres" id="42_5s0rf"]
 [ext_resource type="Resource" uid="uid://c6r15ck1tx8cg" path="res://assets/weapons/moonlight.tres" id="43_2ddoi"]
 [ext_resource type="Resource" uid="uid://c0sbe74eon172" path="res://assets/weapons/waves.tres" id="44_72mix"]
+[ext_resource type="Resource" uid="uid://cof8aewqlh05i" path="res://assets/weapons/revolver_sin.tres" id="45_7g445"]
+[ext_resource type="Resource" uid="uid://kdr7gvrk2hd" path="res://assets/weapons/toygun_cos.tres" id="46_i6po8"]
 
 [resource]
 script = ExtResource("2_tnldn")
 base_pool = Array[ExtResource("1_mg8pj")]([ExtResource("3_2hqdi"), ExtResource("23_oyy8j"), ExtResource("9_4uboy"), ExtResource("15_2qtt3"), ExtResource("17_bmnly"), ExtResource("10_tfivx"), ExtResource("14_kh2pp"), ExtResource("21_oyy8j"), ExtResource("17_4jcdd"), ExtResource("19_gxv3y"), ExtResource("22_vgffk"), ExtResource("7_v5xo6"), ExtResource("4_luth6"), ExtResource("18_gxv3y"), ExtResource("5_2hqdi"), ExtResource("11_8cnpj"), ExtResource("13_i7uva"), ExtResource("2_5dysp"), ExtResource("12_lbqd3"), ExtResource("25_oataj"), ExtResource("26_u0uno"), ExtResource("27_ayt2s"), ExtResource("28_ebyef"), ExtResource("29_0xgjf"), ExtResource("31_jns40"), ExtResource("32_s485h")])
-starters = Array[ExtResource("1_mg8pj")]([ExtResource("29_6nvdi"), ExtResource("30_2ddoi"), ExtResource("31_72mix"), ExtResource("32_c1q10"), ExtResource("33_7g445"), ExtResource("34_i6po8"), ExtResource("35_w7lh8"), ExtResource("36_m7ccn"), ExtResource("37_odjow"), ExtResource("38_skxnb"), ExtResource("39_qjiht"), ExtResource("40_3gcn0"), ExtResource("41_s7l0k"), ExtResource("42_5s0rf"), ExtResource("43_2ddoi"), ExtResource("44_72mix")])
+starters = Array[ExtResource("1_mg8pj")]([ExtResource("29_6nvdi"), ExtResource("30_2ddoi"), ExtResource("31_72mix"), ExtResource("32_c1q10"), ExtResource("33_7g445"), ExtResource("34_i6po8"), ExtResource("35_w7lh8"), ExtResource("36_m7ccn"), ExtResource("37_odjow"), ExtResource("38_skxnb"), ExtResource("39_qjiht"), ExtResource("40_3gcn0"), ExtResource("41_s7l0k"), ExtResource("42_5s0rf"), ExtResource("43_2ddoi"), ExtResource("44_72mix"), ExtResource("45_7g445"), ExtResource("46_i6po8")])
 metadata/_custom_type_script = "uid://1r25lpvdp18l"

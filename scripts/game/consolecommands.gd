@@ -44,6 +44,20 @@ func _on_text_submitted(command : String) -> void:
 			print("invalid item")
 			return
 		Manager.Player.items._set_item(Manager.current_item_index, item)
+		if item.active:
+			var special = Manager.current_item_active_id
+			if special <= 0:
+				special = Manager._get_run_arg("ItemSpecialDataCount", 1)
+				Manager._set_run_arg("ItemSpecialDataCount", special + 1)
+				Manager.current_item_active_id = special
+			Manager.Player.items.active.special_data = special
+		else:
+			var special = Manager.current_item_passive_ids[Manager.current_item_index]
+			if special <= 0:
+				special = Manager._get_run_arg("ItemSpecialDataCount", 1)
+				Manager._set_run_arg("ItemSpecialDataCount", special + 1)
+				Manager.current_item_passive_ids[Manager.current_item_index] = special
+			Manager.Player.items.passives[Manager.current_item_index].special_data = special
 	if args[0] == "setenemy" or args[0] == "addenemy" or args[0] == "getenemy":
 		var enemy : PackedScene = ResourceLoader.load("res://assets/enemies/" + args[1] + ".tscn")
 		if !enemy:

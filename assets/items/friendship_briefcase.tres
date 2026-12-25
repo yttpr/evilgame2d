@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://b36kdjacf57gn"]
+
+[ext_resource type="Texture2D" uid="uid://b3inntgc4u6uq" path="res://sprites/items/rerolls.png" id="1_rhv5t"]
+[ext_resource type="Script" uid="uid://duu7xlbjlbx11" path="res://scripts/items/uniques/reroll_activeitem.gd" id="2_2dgd8"]
+[ext_resource type="Script" uid="uid://dpfdpn0uv0xmi" path="res://scripts/items/item_data.gd" id="3_d3bko"]
+
+[resource]
+script = ExtResource("3_d3bko")
+id = "Friendship_Briefcase"
+identify = Array[String](["Friendship Briefcase", "Active item, Right Click to use. Costs 5 coins to activate.", "Reroll a random held passive item."])
+image = ExtResource("1_rhv5t")
+active = true
+logic = ExtResource("2_2dgd8")
+cost_type = "Coin"
+cost_amt = 5.0
+metadata/_custom_type_script = "uid://dpfdpn0uv0xmi"

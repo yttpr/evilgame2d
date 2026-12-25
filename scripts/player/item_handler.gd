@@ -147,6 +147,12 @@ func _reset_player() -> void:
 	else:
 		_do_reset_player()
 func _do_reset_player() -> void:
+	var reload_tick = Player.weapon_handler.reload_tick
+	var clip = Player.weapon_handler.current_clip
+	
+	var clip_lefts = Player.weapon_handler.remaining_clips
+	var tick_lefts = Player.weapon_handler.reload_lefts
+	
 	# reset player
 	Player._set_data(Player.data)
 	Player.ui.Health._set_max_health(ceili(_check_items("MaxHP", Player.data.HP, Player.data, self)))
@@ -155,11 +161,20 @@ func _do_reset_player() -> void:
 	# reset weapons
 	Player.weapon_handler.mouse_down = false
 	Player.ui.Weapons._set_weapons_data(Player.weapon_handler.weapons)
-	Player.weapon_handler._reset_arrays()
+	Player.weapon_handler._update_arrays()
 	Player.weapon_handler._set_reload(false)
 	Player.weapon_handler._set_data(Player.weapon_handler.weapons[Manager.current_gun_index])
 	Player.ui.Weapons._set_active_weapon(Manager.current_gun_index)
 	Player.weapon_handler._reset_alt_clip()
+	Player.weapon_handler.remaining_clips = clip_lefts
+	Player.weapon_handler.reload_lefts = tick_lefts
+	Player.weapon_handler.current_clip = min(clip, Player.weapon_handler.max_clip)
+	Player.weapon_handler.remaining_clips[Player.weapon_handler.gun_index] = Player.weapon_handler.current_clip
+	Player.weapon_handler.reload_tick = reload_tick
+	Player.weapon_handler.reload_lefts[Player.weapon_handler.gun_index] = Player.weapon_handler.reload_tick
+	if Player.weapon_handler.reload_tick > 0.0:
+		Player.weapon_handler._set_reload(true)
+	Player.ui.Ammo._set_loaded_amt(clip)
 
 func _update_selected_passive() -> void:
 	selected_passive = Manager.current_item_index
@@ -197,23 +212,33 @@ func _display_passive(id : int, amt : float = 2.0, go_max : bool = true) -> void
 
 func _get_items() -> void:
 	_set_item(-1, Manager.current_active)
+	if active:
+		active.special_data = Manager.current_item_active_id
 	for i in Manager.current_passives.size():
 		_set_item(i, Manager.current_passives[i])
+		if passives[i]:
+			passives[i].special_data = Manager.current_item_passive_ids[i]
 
 func _set_items() -> void:
 	if !Manager.Player:
 		return
 	if active:
 		Manager.current_active = active.data
+		Manager.current_item_active_id = active.special_data
 	else:
 		Manager.current_active = null
+		Manager.current_item_active_id = -1
 	Manager.current_passives = []
 	Manager.current_passives.resize(max_passives)
+	Manager.current_item_passive_ids = []
+	Manager.current_item_passive_ids.resize(max_passives)
 	for i in passives.size():
 		if passives[i]:
 			Manager.current_passives[i] = passives[i].data
+			Manager.current_item_passive_ids[i] = passives[i].special_data
 		else:
 			Manager.current_passives[i] = null
+			Manager.current_item_passive_ids[i] = -1
 	Player.ui.Items._set_item_data()
 
 func _clear_items() -> void:

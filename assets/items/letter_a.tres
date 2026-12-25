@@ -7,7 +7,7 @@
 [resource]
 script = ExtResource("3_3fink")
 id = "Letter_A"
-identify = Array[String](["Scarlet Letter", "Active item, Right Click to use.", "Permenantly increases max health by 1 and heals 1 HP. Consumed on use."])
+identify = Array[String](["Scarlet Letter", "Active item, Right Click to use.", "Heals 1 HP, going into overheal if necessary. Consumed on use."])
 image = ExtResource("1_gqhdr")
 active = true
 logic = ExtResource("2_2ex63")

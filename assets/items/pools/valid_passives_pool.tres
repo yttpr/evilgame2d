@@ -1,0 +1,30 @@
+[gd_resource type="Resource" script_class="ItemPoolData" format=3 uid="uid://bn3mdaeprixd2"]
+
+[ext_resource type="Script" uid="uid://dpfdpn0uv0xmi" path="res://scripts/items/item_data.gd" id="1_yo3yb"]
+[ext_resource type="Resource" uid="uid://doxbr2y767q2a" path="res://assets/items/frequencyisolator.tres" id="2_0x4mc"]
+[ext_resource type="Resource" uid="uid://dg6j85drvex6b" path="res://assets/items/gluehundred.tres" id="3_7yfdb"]
+[ext_resource type="Resource" uid="uid://qcih3xaued0q" path="res://assets/items/greed.tres" id="4_5risn"]
+[ext_resource type="Resource" uid="uid://c67lm87rmon1b" path="res://assets/items/hexedscope.tres" id="5_kudxy"]
+[ext_resource type="Resource" uid="uid://cvff1h2j5p286" path="res://assets/items/martyr.tres" id="6_nik6v"]
+[ext_resource type="Resource" uid="uid://dngwh36obasoo" path="res://assets/items/secondstop.tres" id="7_n4uja"]
+[ext_resource type="Resource" uid="uid://klhs8ir7r8to" path="res://assets/items/silverbullet.tres" id="8_cg1ng"]
+[ext_resource type="Resource" uid="uid://cjrjo5jt7odkf" path="res://assets/items/stalkinglens.tres" id="9_howgd"]
+[ext_resource type="Resource" uid="uid://dmyg0pl6ktnk1" path="res://assets/items/nevermind.tres" id="11_or65b"]
+[ext_resource type="Resource" uid="uid://d336blsapflfe" path="res://assets/items/palestar.tres" id="13_fv8fq"]
+[ext_resource type="Resource" uid="uid://cmpyncxbfxn0f" path="res://assets/items/ninekey.tres" id="14_ilk2u"]
+[ext_resource type="Resource" uid="uid://ddji5tdvkrsym" path="res://assets/items/another_gun.tres" id="16_vnp3u"]
+[ext_resource type="Resource" uid="uid://dlaxqwln0fwnh" path="res://assets/items/souldestabilizer.tres" id="18_x30di"]
+[ext_resource type="Resource" uid="uid://mhyb1ae2fk0g" path="res://assets/items/forever.tres" id="19_dyvn1"]
+[ext_resource type="Resource" uid="uid://b3buuy58gj0x2" path="res://assets/items/eraser.tres" id="21_hwq2p"]
+[ext_resource type="Resource" uid="uid://dyfyk03xlumk7" path="res://assets/items/beheading.tres" id="22_d3ylk"]
+[ext_resource type="Resource" uid="uid://6n4r7n5lt1k3" path="res://assets/items/violet_envelope.tres" id="23_s0c5d"]
+[ext_resource type="Resource" uid="uid://dmaijhqvp770i" path="res://assets/items/red_envelope.tres" id="24_w2ypx"]
+[ext_resource type="Script" uid="uid://wit6uv4lanen" path="res://scripts/items/itempooldata.gd" id="25_8a8bl"]
+[ext_resource type="Resource" uid="uid://c80j155sx68an" path="res://assets/items/alarm.tres" id="26_vndrm"]
+[ext_resource type="Resource" uid="uid://bcp00fa0k2n2a" path="res://assets/items/dial.tres" id="27_wilrv"]
+[ext_resource type="Resource" uid="uid://bwt0inyj3ulwm" path="res://assets/items/glasscompass.tres" id="28_2xdyb"]
+
+[resource]
+script = ExtResource("25_8a8bl")
+base_pool = Array[ExtResource("1_yo3yb")]([ExtResource("26_vndrm"), ExtResource("16_vnp3u"), ExtResource("22_d3ylk"), ExtResource("27_wilrv"), ExtResource("21_hwq2p"), ExtResource("19_dyvn1"), ExtResource("2_0x4mc"), ExtResource("28_2xdyb"), ExtResource("3_7yfdb"), ExtResource("4_5risn"), ExtResource("5_kudxy"), ExtResource("6_nik6v"), ExtResource("11_or65b"), ExtResource("14_ilk2u"), ExtResource("13_fv8fq"), ExtResource("24_w2ypx"), ExtResource("7_n4uja"), ExtResource("8_cg1ng"), ExtResource("18_x30di"), ExtResource("9_howgd"), ExtResource("23_s0c5d")])
+metadata/_custom_type_script = "uid://wit6uv4lanen"

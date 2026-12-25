@@ -9,3 +9,4 @@ extends Node2D
 @export var type : Sprite2D
 
 @export var identifier : WeaponIconIdentifier
+@export var item : ItemIconIdentifier

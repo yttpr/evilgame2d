@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="ItemPoolData" format=3 uid="uid://sbwhkeuj7uru"]
+
+[ext_resource type="Script" uid="uid://dpfdpn0uv0xmi" path="res://scripts/items/item_data.gd" id="1_ijsw1"]
+[ext_resource type="Script" uid="uid://wit6uv4lanen" path="res://scripts/items/itempooldata.gd" id="2_3ael6"]
+[ext_resource type="Resource" uid="uid://dyfyk03xlumk7" path="res://assets/items/beheading.tres" id="2_mvp1v"]
+[ext_resource type="Resource" uid="uid://b3buuy58gj0x2" path="res://assets/items/eraser.tres" id="3_b2l0y"]
+[ext_resource type="Resource" uid="uid://c80j155sx68an" path="res://assets/items/alarm.tres" id="5_cvkbl"]
+[ext_resource type="Resource" uid="uid://klhs8ir7r8to" path="res://assets/items/silverbullet.tres" id="5_paho2"]
+[ext_resource type="Resource" uid="uid://dlaxqwln0fwnh" path="res://assets/items/souldestabilizer.tres" id="6_1vsm6"]
+[ext_resource type="Resource" uid="uid://bcp00fa0k2n2a" path="res://assets/items/dial.tres" id="6_lwava"]
+[ext_resource type="Resource" uid="uid://cjrjo5jt7odkf" path="res://assets/items/stalkinglens.tres" id="7_gtkxm"]
+[ext_resource type="Resource" uid="uid://ily3tl6ctjjj" path="res://assets/items/nosferatu.tres" id="7_nfji2"]
+[ext_resource type="Resource" uid="uid://b6lsy2pgcslek" path="res://assets/items/springlocks.tres" id="11_vqe71"]
+
+[resource]
+script = ExtResource("2_3ael6")
+base_pool = Array[ExtResource("1_ijsw1")]([ExtResource("2_mvp1v"), ExtResource("3_b2l0y"), ExtResource("5_paho2"), ExtResource("6_1vsm6"), ExtResource("7_gtkxm"), ExtResource("7_nfji2")])
+starters = Array[ExtResource("1_ijsw1")]([ExtResource("5_cvkbl"), ExtResource("6_lwava"), ExtResource("11_vqe71")])
+metadata/_custom_type_script = "uid://wit6uv4lanen"

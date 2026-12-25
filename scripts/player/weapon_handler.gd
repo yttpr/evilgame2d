@@ -304,6 +304,10 @@ func _reset_arrays() -> void:
 			amt = 0
 		remaining_clips.append(amt)
 		delay_ticking.append(0)
+func _update_arrays() -> void:
+	for i in remaining_clips.size():
+		var amt = min(remaining_clips[i], ceili(Player.items._check_items("MaxClip", weapons[i].clip_size, weapons[i], self)))
+		remaining_clips[i] = amt
 
 func _add_weapon(data : WeaponData) -> void:
 	if weapons.size() >= 10:
@@ -378,6 +382,11 @@ func _update_color() -> void:
 	else:
 		aim_color = Color.YELLOW
 
+##UNFINISHED
+func _update_loading_status() -> void:
+	if Player.ui.Ammo.clip != max_clip:
+		Player.ui.Ammo._set_clip_size(max_clip)
+	pass
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
 	if Player.is_dead:
