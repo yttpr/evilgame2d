@@ -19,18 +19,16 @@ func _try_perform_active() -> void:
 		_fail_activation()
 		return
 	
+	if Manager.current_item_index >= handler.passives.size() or !handler.passives[Manager.current_item_index]:
+		handler._trigger_label("No passive item in this slot to reroll!")
+		_fail_activation()
+		return
+	
 	super._try_perform_active()
 
 func _perform_active() -> void:
-	var items = []
-	for i in handler.passives.size():
-		if handler.passives[i] != null:
-			items.append(i)
 	
-	if items.size() <= 0:
-		return
-	
-	var slot = items[randi_range(0, items.size() - 1)]
+	var slot = Manager.current_item_index
 	var itemid = handler.passives[slot].data.id
 	
 	if !list or !list.base_pool or list.base_pool.size() <= 0:

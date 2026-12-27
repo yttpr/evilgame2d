@@ -13,7 +13,6 @@
 [ext_resource type="Script" uid="uid://c4l3txmv6gpvl" path="res://scripts/enemy/enemy_spawner.gd" id="9_jbuxr"]
 [ext_resource type="PackedScene" uid="uid://cnfhgvboy6531" path="res://assets/objects/hanging_light.tscn" id="11_ogphn"]
 [ext_resource type="PackedScene" uid="uid://doixcjk2sjcyo" path="res://assets/objects/door.tscn" id="12_kdg1h"]
-[ext_resource type="PackedScene" uid="uid://wal36xx6tlk3" path="res://assets/objects/yield.tscn" id="13_edyu5"]
 [ext_resource type="PackedScene" uid="uid://de7awstkhemwu" path="res://assets/objects/rustblock.tscn" id="13_f7syp"]
 [ext_resource type="PackedScene" uid="uid://o1eya1wp5ph3" path="res://assets/objects/rustwall.tscn" id="14_3bu81"]
 [ext_resource type="PackedScene" uid="uid://biov72kshyrcn" path="res://assets/objects/cone.tscn" id="14_8wusr"]
@@ -29,7 +28,7 @@
 y_sort_enabled = true
 script = ExtResource("1_786qi")
 canvasmodulate = NodePath("CanvasModulate")
-entries = Array[Vector2]([Vector2(-128, -113), Vector2(3680, 463), Vector2(-5312, 1871)])
+entries = Array[Vector2]([Vector2(-128, -113), Vector2(3680, 463), Vector2(-5312, 1871), Vector2(3584, 4367)])
 songs = Array[AudioStream]([ExtResource("2_yjvhh"), ExtResource("3_52van"), ExtResource("4_x1jl6"), ExtResource("5_hhjrj"), ExtResource("6_f7syp")])
 volumes = Array[float]([-7.0, -5.0, -6.0, -5.0, -5.0])
 
@@ -300,9 +299,6 @@ position = Vector2(2976, 928)
 
 [node name="Crate29" parent="." unique_id=1972532467 instance=ExtResource("13_f7syp")]
 position = Vector2(2912, 928)
-
-[node name="WIP3" parent="." unique_id=619749619 instance=ExtResource("13_edyu5")]
-position = Vector2(3584, 4384)
 
 [node name="explosive_sin" parent="." unique_id=1461833243 instance=ExtResource("7_wwmle")]
 position = Vector2(2592, 4448)
@@ -1441,3 +1437,7 @@ killed_id = "Rust_Coins_3"
 [node name="Jar4" parent="." unique_id=1671184575 instance=ExtResource("24_gub85")]
 position = Vector2(3424, 4384)
 killed_id = "Rust_Coins_4"
+
+[node name="Door4" parent="." unique_id=1998579768 instance=ExtResource("12_kdg1h")]
+position = Vector2(3584, 4352)
+room = "res://assets/levels/level1/level2/sigmaaaa_awesome/rustintro/catwalks/catwalks_small_first.tscn"

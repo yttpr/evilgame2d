@@ -7,11 +7,21 @@ extends Node2D
 @export var run_first_offset : bool
 var first : bool
 
+var activated : bool = false
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	if run_first_offset:
 		first = true
-	_go_up()
+	if get_tree():
+		activated = true
+		_go_up()
+
+func _process(delta: float) -> void:
+	if activated:
+		return
+	if get_tree():
+		activated = true
+		_go_up()
 
 func _go_up() -> void:
 	var tick = time

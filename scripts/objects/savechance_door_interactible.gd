@@ -11,6 +11,8 @@ extends DoorInteractible
 @export var save_id : String
 @export var toggle_state_on_use : bool = false
 
+@export var others : Array[SaveChanceDoor_Interactible]
+
 func _run() -> void:
 	room = normal_path
 	spawn_pos = normal_exit
@@ -30,4 +32,14 @@ func _run() -> void:
 	
 	if toggle_state_on_use:
 		Manager._set_run_arg(save_id, !Manager._get_run_arg(save_id, false))
-		#print("toggled")
+		
+		if others:
+			for door in others:
+				door._try_swap()
+
+
+func _try_swap() -> void:
+	if !Manager.run_data.has(save_id):
+		return
+	if toggle_state_on_use:
+		Manager._set_run_arg(save_id, !Manager._get_run_arg(save_id, false))

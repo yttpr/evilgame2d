@@ -17,8 +17,8 @@ res://assets/enemies/pixel.tscn::24c963c53056e35bd66b3c2ad32cbb22::1797475738::r
 res://assets/enemies/evildog.tscn::7baba72cea755fea4817e201f274b16b::1797748363::res://.godot/exported/133200997/export-5a4887b51c337d80b84aa8d04f40a68d-evildog.scn
 res://assets/enemies/skeleton_shooter.tscn::5eb3f240a688b6b850cf4bc549693fb1::1797069136::res://.godot/exported/133200997/export-da77c16d80cc1b525104cc55ae7e3f10-skeleton_shooter.scn
 res://assets/enemies/test_enemy.tscn::0925f4d89ef038b6dad1334a26a9c233::1797069785::res://.godot/exported/133200997/export-a494c4f7b909dcda5759bba848873b66-test_enemy.scn
-res://assets/map/basic_ground_tileset.tres::ed899e99cef8509f6204df0d0692bd4c::1798070211::res://.godot/exported/133200997/export-965f0fcd41d5bc6ad516b31bd1b02830-basic_ground_tileset.res
-res://assets/map/basic_walls_tileset.tres::5a4283d1572c7f87c5f2e875b3bb086c::1798070211::res://.godot/exported/133200997/export-7b1351c9ccca6d09a53ee0a42f7fe68c-basic_walls_tileset.res
+res://assets/map/basic_ground_tileset.tres::ed899e99cef8509f6204df0d0692bd4c::1798197784::res://.godot/exported/133200997/export-965f0fcd41d5bc6ad516b31bd1b02830-basic_ground_tileset.res
+res://assets/map/basic_walls_tileset.tres::5a4283d1572c7f87c5f2e875b3bb086c::1798197784::res://.godot/exported/133200997/export-7b1351c9ccca6d09a53ee0a42f7fe68c-basic_walls_tileset.res
 res://assets/objects/barrel.tscn::0cf6648c0dfabb14c46f54f82c760e78::1797478089::res://.godot/exported/133200997/export-8d5428e2f3c8489e00ef092bfd6a3190-barrel.scn
 res://assets/objects/crate.tscn::8c84fab3c7e89e054a33f1ed377b13ff::1797066203::res://.godot/exported/133200997/export-12fca8c5e7f07ede2a98f532700c16fb-crate.scn
 res://assets/objects/wood_gibs.tres::99a7d64ac9426de439adbdf4642622cc::1785653342::res://.godot/exported/133200997/export-3e27cdfd486d6b1406fdd3a56d80ddd2-wood_gibs.res
@@ -161,15 +161,15 @@ res://assets/levels/level1/untitled/iloveyou/infinite_hallways/hallway_morechase
 res://assets/levels/level1/untitled/iloveyou/infinite_hallways/hallway_safe_maze.tscn::5b881f0b26e7f62c72b9c8b5868f3535::1788148150::res://.godot/exported/133200997/export-55fe757a0fbc03399a03e87c8a500431-hallway_safe_maze.scn
 res://assets/levels/level1/untitled/iloveyou/infinite_hallways/hallway_screwdriver.tscn::14d10d3de757f818d5ac2aeea8ca655b::1788148156::res://.godot/exported/133200997/export-16010b9a07e99b53ed1049c0ecaeba6e-hallway_screwdriver.scn
 res://assets/levels/level1/untitled/iloveyou/infinite_hallways/hallway_sign.tscn::4744b52db9ac80b122a99f61801f4a86::1788148037::res://.godot/exported/133200997/export-f1b02a8118ae2fd937650c4c82bee399-hallway_sign.scn
-res://assets/map/sewer_ground_tileset.tres::af54064469f27aedf2f6d9555ca1e493::1798167096::res://.godot/exported/133200997/export-3b777f90726cec1572bba51719608c5a-sewer_ground_tileset.res
-res://assets/map/sewer_walls_tileset.tres::cb8262e6ddbefe54557bc11b09b17327::1798098930::res://.godot/exported/133200997/export-9376c4ecae0ba7cf0994401e7eb25d5f-sewer_walls_tileset.res
+res://assets/map/sewer_ground_tileset.tres::af54064469f27aedf2f6d9555ca1e493::1798197721::res://.godot/exported/133200997/export-3b777f90726cec1572bba51719608c5a-sewer_ground_tileset.res
+res://assets/map/sewer_walls_tileset.tres::cb8262e6ddbefe54557bc11b09b17327::1798198199::res://.godot/exported/133200997/export-9376c4ecae0ba7cf0994401e7eb25d5f-sewer_walls_tileset.res
 res://assets/objects/health_station.tscn::8bd977a0bb403fa5881f6a69f25eba40::1797062274::res://.godot/exported/133200997/export-6d91e76555fb5f3253daad8576b209a0-health_station.scn
 res://assets/objects/health_gibs.tres::10d7b05ea1036a2caac2b0c8944fccf2::1786255576::res://.godot/exported/133200997/export-7451809f351f796e98665bdded832ada-health_gibs.res
 res://assets/projectile/CrossProjectile.tscn::20cfe4fdc015d57700471c668721211a::1797541046::res://.godot/exported/133200997/export-6010b74866982638c830773566e81ba8-CrossProjectile.scn
 res://assets/projectile/EnemyFloorFire.tscn::ffae112a6fa63149313936430cf23cda::1786593470::res://.godot/exported/133200997/export-c1d9c6fb006c2184e3d8c65c3456720b-EnemyFloorFire.scn
 res://assets/projectile/Fireball.tscn::8ea781fba28a49909f675a63709580b0::1788844738::res://.godot/exported/133200997/export-bbe53c5e6251292fe7597cebd580afef-Fireball.scn
 res://assets/projectile/FloatBullet.tscn::82c8e83f47f294bee00e7d6955fe8a77::1788656210::res://.godot/exported/133200997/export-cf7e2d9beac01e8f8bdd00588010c0fe-FloatBullet.scn
-res://assets/ui/water_splash.tscn::0560f266f2ae2a772c6b500aa551845f::1786221317::res://.godot/exported/133200997/export-b708938a5a37b1d9056001666940be89-water_splash.scn
+res://assets/ui/water_splash.tscn::0560f266f2ae2a772c6b500aa551845f::1798201672::res://.godot/exported/133200997/export-b708938a5a37b1d9056001666940be89-water_splash.scn
 res://sprites/map/tileset_sewer_normalize.tres::8a7485bd59e68890dc8d2dfd95b44c37::1786219592::res://.godot/exported/133200997/export-20fc8d9e18881f04a2d83456ce19949a-tileset_sewer_normalize.res
 res://assets/ui/global_noise.tscn::7189f7ee8caccd4633fc17cce545658d::1786302871::res://.godot/exported/133200997/export-45642a87906c550be1c15bc2986426af-global_noise.scn
 res://assets/projectile/ButterflyProjectile.tscn::270869802d24173608598e12f9b6abff::1787807317::res://.godot/exported/133200997/export-e4cdebb913d7c50451bcbaaaa79f947c-ButterflyProjectile.scn
@@ -233,7 +233,7 @@ res://assets/enemies/foxtrot.tscn::67c41be3218ae6463d2d3dfd84e1b3e8::1797748213:
 res://assets/enemies/letter_n.tscn::451e747a7607d49de9ff98ebb8617c30::1797634675::res://.godot/exported/133200997/export-0bcd6947e35440a4ec9a7d33adc85b5e-letter_n.scn
 res://assets/enemies/obelisk.tscn::633c79a22f82168d31374f1e3ed904e5::1797650277::res://.godot/exported/133200997/export-18be42c31a0347c270aeaec57dcf5c10-obelisk.scn
 res://assets/enemies/papereater.tscn::dc241e27e02f2cd3cf4aabf232b45d62::1797625000::res://.godot/exported/133200997/export-d9daddf07170836b9a8bfa9a5f95ed5f-papereater.scn
-res://assets/map/gooby_ground_tileset.tres::5c7b637f0d9ae8ef7b26feec6da14ffd::1798107600::res://.godot/exported/133200997/export-1ac7d0e1a83da619eb1960ee808be97f-gooby_ground_tileset.res
+res://assets/map/gooby_ground_tileset.tres::5c7b637f0d9ae8ef7b26feec6da14ffd::1798197784::res://.godot/exported/133200997/export-1ac7d0e1a83da619eb1960ee808be97f-gooby_ground_tileset.res
 res://assets/map/gooby_walls_tileset.tres::2c63e990112ecb8188c8c2966217ff47::1798107600::res://.godot/exported/133200997/export-547561a4721d8e259cb6e8e898941f37-gooby_walls_tileset.res
 res://assets/objects/goobycube_gibs.tres::250772f1b6e6327351b8fa4c0964547a::1786503522::res://.godot/exported/133200997/export-4d870f00016f5bbde93960a569ef40be-goobycube_gibs.res
 res://assets/objects/gooby_cube.tscn::a199b048b65bf9ee057a62beecb5e5bc::1797628080::res://.godot/exported/133200997/export-4783f64014d33d70960babe3b110a35f-gooby_cube.scn
@@ -462,7 +462,7 @@ res://assets/items/pools/spawn_item_pool.tres::6a1d2992baf700b1be46b04189185ac8:
 res://assets/ui/Identifier_Mouse.tscn::48b7b3b79686c7b4eb839ce3ccce6e25::1797389249::res://.godot/exported/133200997/export-54eade57c4e0bb1e05e33b2cdec2db15-Identifier_Mouse.scn
 res://assets/ui/Identifier_Text.tscn::75bddea2edb1283e4e5d528d7a343948::1797065458::res://.godot/exported/133200997/export-ce24ea448d6d52482b14e1d0d17b019f-Identifier_Text.scn
 res://assets/ui/identifier_hitbox.tscn::2311ace65e7849b3a29faa80e0d8d071::1797065759::res://.godot/exported/133200997/export-94c9636667637347acbd53dba1cd8570-identifier_hitbox.scn
-res://assets/levels/test_room.tscn::ec971e6287be0aac0d2f47ab8caac799::1798168246::res://.godot/exported/133200997/export-7561f4fde4b814edc53865e824d1c1d9-test_room.scn
+res://assets/levels/test_room.tscn::ec971e6287be0aac0d2f47ab8caac799::1798197823::res://.godot/exported/133200997/export-7561f4fde4b814edc53865e824d1c1d9-test_room.scn
 res://assets/objects/shops/tutorial_signs.tscn::1a6ea8ed7d4b43c24e73769cb9788d52::1797395294::res://.godot/exported/133200997/export-70dbbe27c53d7d350dcbb9728b63edc5-tutorial_signs.scn
 res://assets/levels/level1/dark_corridor/forest/forest_entry.tscn::8812ac0481c899945efa9d5388c674a3::1797549563::res://.godot/exported/133200997/export-fcd670c0dbaece90f7fd7dd46a325229-forest_entry.scn
 res://assets/map/tree_ground_tileset.tres::12c817f3114874a4c6a140b2f559131d::1798151058::res://.godot/exported/133200997/export-9bef65a8a89246dc4a3b177a0cb410df-tree_ground_tileset.res
@@ -620,3 +620,8 @@ res://assets/items/friendship_briefcase.tres::fd3c4ab4c9d6cff578d8ea7faf65564b::
 res://assets/items/red_envelope.tres::5f52ed40c914a4ce2695cfc938e39c84::1798156934::res://.godot/exported/133200997/export-3c665ccb168176b4ea209674c2e26a97-red_envelope.res
 res://assets/items/nosferatu.tres::44a23243c6bd80c8a91c9372f0c32679::1798165619::res://.godot/exported/133200997/export-98d19e12f6272b8b5ac813735a23fe1a-nosferatu.res
 res://assets/items/violet_envelope.tres::f5c517833031c9753af20c619c6c6d6c::1798156934::res://.godot/exported/133200997/export-be4f60ed901e3f53ec7b43a40bb483c6-violet_envelope.res
+res://assets/levels/level1/level2/sigmaaaa_awesome/rustintro/catwalks/catwalks_small_first.tscn::51de884383fe65563171912b9b44da50::1798208527::res://.godot/exported/133200997/export-aa34fc89b500b7552bf02300a74904b7-catwalks_small_first.scn
+res://assets/map/catwalks_ground_tileset.tres::b4f2652cc9199489e432a04d8f6ff2d3::1798201007::res://.godot/exported/133200997/export-4d051a28fae19a1ffccdce5719e8ac7d-catwalks_ground_tileset.res
+res://assets/map/catwalks_walls_tileset.tres::ab34a8064a57b48db566c05ba14235e8::1798197823::res://.godot/exported/133200997/export-4f08a264b60751e76356c28995c63089-catwalks_walls_tileset.res
+res://assets/map/catwalks_flood_tileset.tres::e92d221a86c4cec609ff16358d456138::1798200531::res://.godot/exported/133200997/export-93506b95c0656918b145e10d0d36a97e-catwalks_flood_tileset.res
+res://assets/objects/hanging_light_dim.tscn::3cc43a90987c7fc516d4b53b1252af75::1798200158::res://.godot/exported/133200997/export-08fede507578535dce302df8b70712f8-hanging_light_dim.scn

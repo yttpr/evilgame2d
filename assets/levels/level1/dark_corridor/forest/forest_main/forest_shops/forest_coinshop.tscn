@@ -9,6 +9,7 @@
 [ext_resource type="PackedScene" uid="uid://do3ontetdl2fy" path="res://assets/characters/player_character.tscn" id="7_jiprm"]
 [ext_resource type="PackedScene" uid="uid://c6vpx74a0wsx6" path="res://assets/objects/shops/coin_shop.tscn" id="8_ac1ou"]
 [ext_resource type="PackedScene" uid="uid://covpl7kfrdfti" path="res://assets/objects/item_pickup.tscn" id="9_ad2fi"]
+[ext_resource type="Resource" uid="uid://c6mn10xs2n268" path="res://assets/items/pools/tag_survival_pool.tres" id="10_f7xrv"]
 [ext_resource type="Script" uid="uid://b16s3m8lmynse" path="res://scripts/objects/exploding_destructible.gd" id="15_5jv55"]
 [ext_resource type="PackedScene" uid="uid://buua11h523hk7" path="res://assets/objects/expensive_station.tscn" id="16_1oroj"]
 [ext_resource type="PackedScene" uid="uid://c37jk7nke2lj5" path="res://assets/projectile/CosBarrelBullet.tscn" id="16_mprxk"]
@@ -106,14 +107,17 @@ position = Vector2(-96, -32)
 [node name="Item" parent="." unique_id=1667895021 instance=ExtResource("9_ad2fi")]
 position = Vector2(-192, 32)
 objectname = "coinforestitem1"
+priority = ExtResource("10_f7xrv")
 
 [node name="Item2" parent="." unique_id=1390000108 instance=ExtResource("9_ad2fi")]
 position = Vector2(0, 32)
 objectname = "coinforestitem2"
+priority = ExtResource("10_f7xrv")
 
 [node name="Item3" parent="." unique_id=586733591 instance=ExtResource("9_ad2fi")]
 position = Vector2(-96, 64)
 objectname = "coinforestitem3"
+priority = ExtResource("10_f7xrv")
 
 [node name="Stump" parent="." unique_id=671849993 instance=ExtResource("16_ruuhm")]
 position = Vector2(544, -32)

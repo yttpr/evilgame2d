@@ -1,0 +1,41 @@
+[gd_scene format=3 uid="uid://cijv4nhbxh4w6"]
+
+[ext_resource type="Script" uid="uid://cilvq38eigu1o" path="res://scripts/objects/cloud_generator.gd" id="1_j7eu4"]
+[ext_resource type="Texture2D" uid="uid://b2yjx2xgleosr" path="res://sprites/map/catwalks_cloud_object.png" id="2_uvta5"]
+
+[node name="CloudGenerator" type="Node2D" unique_id=381016441 node_paths=PackedStringArray("images")]
+z_index = 1
+script = ExtResource("1_j7eu4")
+texture = ExtResource("2_uvta5")
+texture_scale = Vector2(1, 1)
+x_move_rate = -10.0
+spawn_interval_time = 100.0
+max_amt = 15
+images = [NodePath("Sprite2D7"), NodePath("Sprite2D6"), NodePath("Sprite2D5"), NodePath("Sprite2D4"), NodePath("Sprite2D3"), NodePath("Sprite2D2"), NodePath("Sprite2D")]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=984835444]
+texture = ExtResource("2_uvta5")
+
+[node name="Sprite2D2" type="Sprite2D" parent="." unique_id=194228847]
+position = Vector2(-1035, 0)
+texture = ExtResource("2_uvta5")
+
+[node name="Sprite2D3" type="Sprite2D" parent="." unique_id=570426386]
+position = Vector2(-2012, 0)
+texture = ExtResource("2_uvta5")
+
+[node name="Sprite2D4" type="Sprite2D" parent="." unique_id=148405053]
+position = Vector2(-3021, 0)
+texture = ExtResource("2_uvta5")
+
+[node name="Sprite2D5" type="Sprite2D" parent="." unique_id=1986584053]
+position = Vector2(-3995, 0)
+texture = ExtResource("2_uvta5")
+
+[node name="Sprite2D6" type="Sprite2D" parent="." unique_id=1715456935]
+position = Vector2(-4978, 0)
+texture = ExtResource("2_uvta5")
+
+[node name="Sprite2D7" type="Sprite2D" parent="." unique_id=88160408]
+position = Vector2(-5971, 0)
+texture = ExtResource("2_uvta5")

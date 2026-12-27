@@ -22,6 +22,7 @@ var orig_color : Color
 
 @export var water_pits : bool
 @export var water_floor : bool
+@export var water_level_mod : float = 0.0
 
 @export var thick_hitboxes : bool
 

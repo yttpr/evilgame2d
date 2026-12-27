@@ -124,6 +124,8 @@ func _shoot_buddy(dir : Vector2) -> void:
 @export var hover_time : float = 1.5
 @export var hover_dist : float = -20.0
 func _go_up() -> void:
+	if !get_tree():
+		return
 	var tween = get_tree().create_tween()
 	tween.set_ease(Tween.EASE_IN_OUT)
 	tween.set_trans(Tween.TRANS_SINE)
@@ -131,6 +133,8 @@ func _go_up() -> void:
 	tween.tween_callback(_go_down)
 
 func _go_down() -> void:
+	if !get_tree():
+		return
 	var tween = get_tree().create_tween()
 	tween.set_ease(Tween.EASE_IN_OUT)
 	tween.set_trans(Tween.TRANS_SINE)

@@ -23,6 +23,7 @@
 [ext_resource type="PackedScene" uid="uid://cnfhgvboy6531" path="res://assets/objects/hanging_light.tscn" id="21_g204c"]
 [ext_resource type="PackedScene" uid="uid://bpbt17mons5ov" path="res://assets/objects/explosive_sin.tscn" id="22_t5775"]
 [ext_resource type="PackedScene" uid="uid://bvuwmt5gbsm04" path="res://assets/objects/prayer_talk.tscn" id="23_vguoi"]
+[ext_resource type="Resource" uid="uid://sbwhkeuj7uru" path="res://assets/items/pools/tag_sustain_pool.tres" id="26_hgitb"]
 [ext_resource type="PackedScene" uid="uid://b7a6medvh0rfo" path="res://assets/enemies/camera.tscn" id="29_w6n4a"]
 [ext_resource type="PackedScene" uid="uid://covpl7kfrdfti" path="res://assets/objects/item_pickup.tscn" id="30_njyqt"]
 
@@ -348,11 +349,14 @@ position = Vector2(2781, 955)
 [node name="Item" parent="." unique_id=1759039140 instance=ExtResource("30_njyqt")]
 position = Vector2(1632, -288)
 objectname = "rustcoinshopitem2"
+priority = ExtResource("26_hgitb")
 
 [node name="Item2" parent="." unique_id=781510898 instance=ExtResource("30_njyqt")]
 position = Vector2(1376, -288)
 objectname = "rustcoinshopitem1"
+priority = ExtResource("26_hgitb")
 
 [node name="Item3" parent="." unique_id=1890438647 instance=ExtResource("30_njyqt")]
 position = Vector2(1504, -256)
 objectname = "rustcoinshopitem3"
+priority = ExtResource("26_hgitb")

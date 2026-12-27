@@ -3,6 +3,7 @@ class_name ItemShopInteractible
 extends BaseInteractible
 
 @export var objectname : String
+@export var priority : ItemPoolData
 @export var pool : ItemPoolData
 var weapon : ItemData
 
@@ -42,11 +43,11 @@ func _ready() -> void:
 	else:
 		weapon = _load_weapon(Manager._get_run_arg(objectname))
 	
-	if !Manager._get_run_arg(objectname + "_coins"):
+	if !Manager.run_data.has(objectname + "_coins"):
 		Manager._set_run_arg(objectname + "_coins", coin_cost)
 	else:
 		coin_cost = Manager._get_run_arg(objectname + "_coins")
-	if !Manager._get_run_arg(objectname + "_hearts"):
+	if !Manager.run_data.has(objectname + "_hearts"):
 		Manager._set_run_arg(objectname + "_hearts", health_cost)
 	else:
 		health_cost = Manager._get_run_arg(objectname + "_hearts")
@@ -56,7 +57,7 @@ func _ready() -> void:
 	if !Identify or Identify.size() <= 0: Identify = [""]
 	label.visible = false
 	
-	if !Manager._get_run_arg(objectname + "_special_data"):
+	if !Manager.run_data.has(objectname + "_special_data"):
 		special_data = Manager._get_run_arg("ItemSpecialDataCount", 1)
 		Manager._set_run_arg(objectname + "_special_data", special_data)
 		Manager._set_run_arg("ItemSpecialDataCount", special_data + 1)
@@ -70,16 +71,28 @@ func _get_weapon() -> void:
 	if separate_pool:
 		ex = "__"
 	var list = []
-	for item in pool.base_pool:
-		if !Manager._check_run_bool(item.id + ex) or (Manager.allow_duplicate_items and !item.really_no_duplicates):
-			list.append(item)
-	for item in pool.unlocks:
-		if Manager._check_save_bool(item.id) and (!Manager._check_run_bool(item.id + ex) or (Manager.allow_duplicate_items and !item.really_no_duplicates)):
-			list.append(item)
-	if include_starters or Manager.allow_starter_items:
-		for item in pool.starters:
+	if priority:
+		for item in priority.base_pool:
 			if !Manager._check_run_bool(item.id + ex) or (Manager.allow_duplicate_items and !item.really_no_duplicates):
 				list.append(item)
+		for item in priority.unlocks:
+			if Manager._check_save_bool(item.id) and (!Manager._check_run_bool(item.id + ex) or (Manager.allow_duplicate_items and !item.really_no_duplicates)):
+				list.append(item)
+		if include_starters or Manager.allow_starter_items:
+			for item in priority.starters:
+				if !Manager._check_run_bool(item.id + ex) or (Manager.allow_duplicate_items and !item.really_no_duplicates):
+					list.append(item)
+	if list.size() <= 0:
+		for item in pool.base_pool:
+			if !Manager._check_run_bool(item.id + ex) or (Manager.allow_duplicate_items and !item.really_no_duplicates):
+				list.append(item)
+		for item in pool.unlocks:
+			if Manager._check_save_bool(item.id) and (!Manager._check_run_bool(item.id + ex) or (Manager.allow_duplicate_items and !item.really_no_duplicates)):
+				list.append(item)
+		if include_starters or Manager.allow_starter_items:
+			for item in pool.starters:
+				if !Manager._check_run_bool(item.id + ex) or (Manager.allow_duplicate_items and !item.really_no_duplicates):
+					list.append(item)
 	if list.size() <= 0:
 		list.assign(pool.base_pool)
 		for item in pool.unlocks:

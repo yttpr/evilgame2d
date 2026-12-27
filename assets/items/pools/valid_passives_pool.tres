@@ -17,6 +17,7 @@
 [ext_resource type="Resource" uid="uid://mhyb1ae2fk0g" path="res://assets/items/forever.tres" id="19_dyvn1"]
 [ext_resource type="Resource" uid="uid://b3buuy58gj0x2" path="res://assets/items/eraser.tres" id="21_hwq2p"]
 [ext_resource type="Resource" uid="uid://dyfyk03xlumk7" path="res://assets/items/beheading.tres" id="22_d3ylk"]
+[ext_resource type="Resource" uid="uid://ily3tl6ctjjj" path="res://assets/items/nosferatu.tres" id="23_1es5j"]
 [ext_resource type="Resource" uid="uid://6n4r7n5lt1k3" path="res://assets/items/violet_envelope.tres" id="23_s0c5d"]
 [ext_resource type="Resource" uid="uid://dmaijhqvp770i" path="res://assets/items/red_envelope.tres" id="24_w2ypx"]
 [ext_resource type="Script" uid="uid://wit6uv4lanen" path="res://scripts/items/itempooldata.gd" id="25_8a8bl"]
@@ -26,5 +27,5 @@
 
 [resource]
 script = ExtResource("25_8a8bl")
-base_pool = Array[ExtResource("1_yo3yb")]([ExtResource("26_vndrm"), ExtResource("16_vnp3u"), ExtResource("22_d3ylk"), ExtResource("27_wilrv"), ExtResource("21_hwq2p"), ExtResource("19_dyvn1"), ExtResource("2_0x4mc"), ExtResource("28_2xdyb"), ExtResource("3_7yfdb"), ExtResource("4_5risn"), ExtResource("5_kudxy"), ExtResource("6_nik6v"), ExtResource("11_or65b"), ExtResource("14_ilk2u"), ExtResource("13_fv8fq"), ExtResource("24_w2ypx"), ExtResource("7_n4uja"), ExtResource("8_cg1ng"), ExtResource("18_x30di"), ExtResource("9_howgd"), ExtResource("23_s0c5d")])
+base_pool = Array[ExtResource("1_yo3yb")]([ExtResource("26_vndrm"), ExtResource("16_vnp3u"), ExtResource("22_d3ylk"), ExtResource("27_wilrv"), ExtResource("21_hwq2p"), ExtResource("19_dyvn1"), ExtResource("2_0x4mc"), ExtResource("28_2xdyb"), ExtResource("3_7yfdb"), ExtResource("4_5risn"), ExtResource("5_kudxy"), ExtResource("6_nik6v"), ExtResource("11_or65b"), ExtResource("14_ilk2u"), ExtResource("13_fv8fq"), ExtResource("24_w2ypx"), ExtResource("7_n4uja"), ExtResource("8_cg1ng"), ExtResource("18_x30di"), ExtResource("9_howgd"), ExtResource("23_s0c5d"), ExtResource("23_1es5j")])
 metadata/_custom_type_script = "uid://wit6uv4lanen"

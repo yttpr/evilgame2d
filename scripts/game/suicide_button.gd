@@ -11,7 +11,7 @@ func _botton_pressed() -> void:
 	Manager._unpause()
 	#handler.suicided = true
 	Manager.Player.death_quotes = death_quotes
-	Manager.Player._get_hit(ceili(Manager.Player.items._check_items("MaxHP", Manager.current_chara.HP, Manager.current_chara)), "NULL", "Item", Vector2.from_angle(randf_range(0.0, 2*PI)) * 500)
+	Manager.Player._get_hit(Manager.current_hp, "NULL", "Item", Vector2.from_angle(randf_range(0.0, 2*PI)) * 500)
 	Manager.Player.dead_cooldown = 0.0
 	#handler._enter(true)
 	await get_tree().create_timer(2).timeout

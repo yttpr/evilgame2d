@@ -11,6 +11,7 @@
 [ext_resource type="PackedScene" uid="uid://bj4q7m6aham57" path="res://assets/objects/shadow_crate.tscn" id="8_xbqb7"]
 [ext_resource type="PackedScene" uid="uid://orj2rq0rm4l6" path="res://assets/objects/explosive_cos.tscn" id="9_72mwn"]
 [ext_resource type="PackedScene" uid="uid://covpl7kfrdfti" path="res://assets/objects/item_pickup.tscn" id="9_td8fr"]
+[ext_resource type="Resource" uid="uid://rv2l505s845j" path="res://assets/items/pools/tag_damage_pool.tres" id="10_auhs5"]
 [ext_resource type="PackedScene" uid="uid://bijphins3giqr" path="res://assets/objects/shop_pickup.tscn" id="10_jbqmr"]
 [ext_resource type="Resource" uid="uid://c8frp082q6h6k" path="res://assets/weapons/pools/curse_pool.tres" id="11_grk5p"]
 [ext_resource type="PackedScene" uid="uid://dho78ga120d76" path="res://assets/objects/shops/swap_shop.tscn" id="12_grk5p"]
@@ -84,14 +85,17 @@ position = Vector2(-480, -2976)
 [node name="Item" parent="." unique_id=1235907498 instance=ExtResource("9_td8fr")]
 position = Vector2(-480, -2912)
 objectname = "labcoinshopitem1"
+priority = ExtResource("10_auhs5")
 
 [node name="Item2" parent="." unique_id=1362754657 instance=ExtResource("9_td8fr")]
 position = Vector2(800, -2912)
 objectname = "labcoinshopitem2"
+priority = ExtResource("10_auhs5")
 
 [node name="Item3" parent="." unique_id=441436881 instance=ExtResource("9_td8fr")]
 position = Vector2(96, -2912)
 objectname = "labcoinshopitem3"
+priority = ExtResource("10_auhs5")
 
 [node name="Gun" parent="." unique_id=1437758995 instance=ExtResource("10_jbqmr")]
 position = Vector2(352, -2912)

@@ -30,11 +30,11 @@ func _ready() -> void:
 	else:
 		weapon = _load_weapon(Manager._get_run_arg(objectname))
 	
-	if !Manager._get_run_arg(objectname + "_coins"):
+	if !Manager.run_data.has(objectname + "_coins"):
 		Manager._set_run_arg(objectname + "_coins", coin_cost)
 	else:
 		coin_cost = Manager._get_run_arg(objectname + "_coins")
-	if !Manager._get_run_arg(objectname + "_hearts"):
+	if !Manager.run_data.has(objectname + "_hearts"):
 		Manager._set_run_arg(objectname + "_hearts", health_cost)
 	else:
 		health_cost = Manager._get_run_arg(objectname + "_hearts")

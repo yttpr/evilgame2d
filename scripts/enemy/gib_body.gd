@@ -38,6 +38,8 @@ func _random_flip() -> void:
 	if randf_range(0.0, 1.0) < 0.5:
 		img.flip_h = true
 
+var water_time_mod : float = 0.0
+
 var offset : float
 func _prep(inertia : Vector2, vertical : bool = false) -> void:
 	start_tick = Manager._get_world().ticks
@@ -64,7 +66,10 @@ func _prep(inertia : Vector2, vertical : bool = false) -> void:
 	up.set_ease(Tween.EASE_OUT)
 	up.set_trans(Tween.TRANS_SINE)
 	offset = randf_range(0, height) + i * height_multi
-	down_time_mod = height_mod / (offset - i)
+	down_time_mod = (height_mod) / (offset - i)
+	if Manager._get_world().water_level_mod > 0.0:
+		water_time_mod = abs(Manager._get_world().water_level_mod / (offset - i))
+	#print(water_time_mod)
 	up.tween_property(img, "position", Vector2(0.0, offset), time / 1.8)
 	if !floats:
 		up.tween_callback(_down)
@@ -87,6 +92,10 @@ func _process(delta : float) -> void:
 		self.queue_free()
 	if self.velocity.length() > 0:
 		move_and_slide()
+	if do_check_z:
+		if !Manager._check_in_pit(img):
+			img.z_index = -5
+			do_check_z = false
 	if start_tick < 0:
 		return
 	if Manager._get_world().ticks >= start_tick + tick_time:
@@ -99,16 +108,29 @@ func _process(delta : float) -> void:
 var fall_in_pit : bool
 func _set_fall_in_pit(value : bool = true) -> void:
 	fall_in_pit = value
-
+var do_check_z : bool = false
 func _check_pit() -> void:
+	#print("FUCK")
 	if Manager._check_in_pit(self):
-		_fall()
+		if !Manager._get_world().water_pits or water_time_mod <= 0.0:
+			_fall()
+		else:
+			do_check_z = true
+			var down = Manager._get_world().get_tree().create_tween()
+			down.set_ease(Tween.EASE_IN)
+			#down.set_trans(Tween.TRANS_SINE)
+			down.tween_property(img, "position", Vector2(0, Manager._get_world().water_level_mod), 0.1)
+			down.tween_callback(_fall)
 	elif Manager._get_world().water_floor:
-		var splash = Manager.water_splash.instantiate()
-		Manager._get_world().add_child(splash)
-		splash.scale = Vector2.ONE * 0.3
-		splash.global_position = self.global_position
-		Manager._play_oneshot(self.global_position, Manager.splash_noise, 10)
+		_splash()
+		return
+func _splash() -> void:
+	var splash = Manager.water_splash.instantiate()
+	Manager._get_world().add_child(splash)
+	#splash._set_offset(img.position)
+	splash.scale = Vector2.ONE * 0.3
+	splash.global_position = self.global_position
+	Manager._play_oneshot(self.global_position, Manager.splash_noise, 10)
 
 func _fall() -> void:
 	if Manager._get_world().water_pits:
@@ -117,6 +139,11 @@ func _fall() -> void:
 		Manager._get_world().add_child(splash)
 		splash.scale = Vector2.ONE * 0.3
 		splash.global_position = self.global_position
+		#splash._set_offset(img.position)
+		if water_time_mod > 0.0:
+			splash.sprite.global_position = img.global_position
+			if !Manager._check_in_pit(splash.sprite):
+				splash.sprite.z_index = -5
 		Manager._play_oneshot(self.global_position, Manager.splash_noise, 10)
 	var down = Manager._get_world().get_tree().create_tween()
 	down.tween_property(img, "scale", Vector2.ZERO, 1.0)
