@@ -16,7 +16,7 @@ func _pass(parameter : String, input : Variant, args : Variant, caller : Node2D)
 		_set_boost_val(0.0)
 		handler._display_passive(slot_index, 0.5)
 	if parameter == "EnemyDie":
-		_set_boost_val(_get_boost_val() + 3)
+		_set_boost_val(_get_boost_val() + 1)
 		handler._display_passive(slot_index, 0.5)
 	
 	if parameter == "ReloadTime":

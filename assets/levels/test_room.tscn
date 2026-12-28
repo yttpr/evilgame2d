@@ -7,7 +7,7 @@
 [ext_resource type="PackedScene" uid="uid://do3ontetdl2fy" path="res://assets/characters/player_character.tscn" id="5_iyd5r"]
 [ext_resource type="PackedScene" uid="uid://doixcjk2sjcyo" path="res://assets/objects/door.tscn" id="6_o3emi"]
 [ext_resource type="PackedScene" uid="uid://nq364y6gndhh" path="res://assets/objects/constellation_jar.tscn" id="10_65li2"]
-[ext_resource type="PackedScene" uid="uid://dttb0s112jone" path="res://assets/enemies/solitaire.tscn" id="11_7640y"]
+[ext_resource type="PackedScene" uid="uid://cchn4breh5s8" path="res://assets/enemies/clione.tscn" id="11_7640y"]
 [ext_resource type="PackedScene" uid="uid://c2noafr7q7su5" path="res://assets/objects/the_moon.tscn" id="15_ey3nn"]
 [ext_resource type="PackedScene" uid="uid://cnfhgvboy6531" path="res://assets/objects/hanging_light.tscn" id="16_ynq6d"]
 [ext_resource type="PackedScene" uid="uid://6j1ubrcvxxax" path="res://assets/objects/barrel.tscn" id="17_85txy"]
@@ -90,5 +90,5 @@ position = Vector2(160, 288)
 killed_id = "Test_Coins_3"
 hit_mod = 16.0
 
-[node name="Solitaire" parent="." unique_id=879402814 instance=ExtResource("11_7640y")]
-position = Vector2(768, 544)
+[node name="Clione" parent="." unique_id=511877534 instance=ExtResource("11_7640y")]
+position = Vector2(1056, 448)

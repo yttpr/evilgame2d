@@ -26,3 +26,17 @@ res://scripts/items/uniques/slowdown_item.gd
 res://scripts/items/uniques/FlameWalkItem.gd
 res://scripts/player/item_handler.gd
 res://assets/levels/level1/level2/sigmaaaa_awesome/rustintro/catwalks/catwalks_small_first.tscn
+res://assets/enemies/clione.tscn
+res://scripts/weapons/force_global_rot_proj.gd
+res://assets/projectile/BouncyBall.tscn
+res://scripts/weapons/auto_rotator.gd
+res://assets/projectile/ClioneBubble.tscn
+res://assets/levels/test_room.tscn
+res://scripts/enemy/enemy_withbullets.gd
+res://scripts/enemy/gib_body.gd
+res://assets/enemies/gibs/clione_gibs.tres
+res://assets/enemies/hauntling.tscn
+res://assets/enemies/gibs/hauntling_gibs.tres
+res://assets/enemies/spawns/spawns_catwalks_flying.tres
+res://assets/enemies/spawns/spawns_catwalks_ground.tres
+res://scores.ini

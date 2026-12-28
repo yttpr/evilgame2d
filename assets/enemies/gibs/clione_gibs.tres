@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="GibData" format=3 uid="uid://rlxk85k0yojq"]
+
+[ext_resource type="Texture2D" uid="uid://jahjsw3xv5e6" path="res://sprites/enemies/gibs/bubble_large.png" id="1_vv3xw"]
+[ext_resource type="Texture2D" uid="uid://b6xv80pw1i02q" path="res://sprites/enemies/gibs/bubble_small.png" id="2_ufqn1"]
+[ext_resource type="Texture2D" uid="uid://doms1w82urktx" path="res://sprites/enemies/gibs/cell_membrane.png" id="3_wwuoi"]
+[ext_resource type="Texture2D" uid="uid://c5f7rksmicttl" path="res://sprites/enemies/gibs/clione_heart.png" id="4_74xm6"]
+[ext_resource type="Script" uid="uid://cg2xf6ds8o6hj" path="res://scripts/enemy/gib_data.gd" id="6_qjkfu"]
+
+[resource]
+script = ExtResource("6_qjkfu")
+coins = 2
+blood_amt = 2
+blood_color_1 = Color(0.25490198, 0.8235294, 1, 1)
+blood_color_2 = Color(0.33919996, 0.48548, 0.53, 0.3372549)
+floor_blood_amt = 2
+images = Array[Texture2D]([ExtResource("1_vv3xw"), ExtResource("2_ufqn1"), ExtResource("3_wwuoi"), ExtResource("4_74xm6")])
+img_amts = Array[int]([3, 5, 4, 1])
+weights = Array[float]([1.0, 0.4, 0.7, 1.0])
+does_rotate = Array[bool]([true, true, true, true])
+ignore_gravity = Array[bool]([false, false, false, true])
+metadata/_custom_type_script = "uid://cg2xf6ds8o6hj"

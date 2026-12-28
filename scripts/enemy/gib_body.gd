@@ -110,7 +110,6 @@ func _set_fall_in_pit(value : bool = true) -> void:
 	fall_in_pit = value
 var do_check_z : bool = false
 func _check_pit() -> void:
-	#print("FUCK")
 	if Manager._check_in_pit(self):
 		if !Manager._get_world().water_pits or water_time_mod <= 0.0:
 			_fall()

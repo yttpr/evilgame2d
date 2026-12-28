@@ -11,7 +11,7 @@
 script = ExtResource("4_rkkl8")
 coins = 1
 blood_amt = 2
-blood_color_2 = Color(0.34117648, 0, 0.5529412, 1)
+blood_color_2 = Color(0.27058825, 0.19215687, 0.30588236, 1)
 floor_blood_amt = 1
 images = Array[Texture2D]([ExtResource("1_lu6ut"), ExtResource("2_j30a8"), ExtResource("3_jblgq"), ExtResource("4_j30a8"), ExtResource("5_jblgq")])
 img_amts = Array[int]([2, 3, 2, 4, 3])

@@ -1,0 +1,40 @@
+[gd_scene format=3 uid="uid://5r4qxnau67oa"]
+
+[ext_resource type="Script" uid="uid://d238n15xvb3dm" path="res://scripts/weapons/force_global_rot_proj.gd" id="1_at66v"]
+[ext_resource type="Material" uid="uid://deaiqobly2dbe" path="res://sprites/objects/shader/unshaded_material.tres" id="3_m5qro"]
+[ext_resource type="Texture2D" uid="uid://cx2ob63umhepj" path="res://sprites/weapons/projectiles/outlines/empty_bullet_outline.png" id="4_at66v"]
+[ext_resource type="Texture2D" uid="uid://cwd62ljt2gtwa" path="res://sprites/weapons/projectiles/empty_bullet.png" id="4_cr6f1"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_hv2lo"]
+radius = 1.0
+
+[node name="ProjectileBullet" type="CharacterBody2D" unique_id=178175801 node_paths=PackedStringArray("img", "body")]
+collision_layer = 0
+collision_mask = 4
+script = ExtResource("1_at66v")
+img = NodePath("Sprite2D")
+body = NodePath(".")
+radius = 16.0
+rot_spd = 16.0
+type = "Cos"
+dmg = 1
+source = "Enemy_Projectile_Clione"
+knockback_mod = 0.0
+pierce_amt = -1
+make_gibs = true
+death_quote = Array[String](["\"I couldn't even hear you on the phone...\"", "\"Your memory walks as a roving ghost...\"", "\"Tacet alibi\"", "\"Hold me underwater...\"", "\"I've been living with my head down...\"", "\"Comatose\"", "\"...A one-note monotone...\"", "\"...Lost in the three note area code...\"", "\"She was soaked into the carpet, and her clothes...\"", "\"All is full of love...\"", "\"...All is beautiful...\"", "\"I love you better when you're kept in check.\"", "\"...All the love to pass through you...\"", "\"Rows of evergreen...\"", "\"...Stand by silent water...\""])
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1458183932]
+z_index = 2
+material = ExtResource("3_m5qro")
+position = Vector2(0, -58)
+scale = Vector2(1.5, 1.5)
+texture = ExtResource("4_cr6f1")
+
+[node name="Sprite2D2" type="Sprite2D" parent="Sprite2D" unique_id=2089582780]
+z_index = 2
+material = ExtResource("3_m5qro")
+texture = ExtResource("4_at66v")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1551581519]
+shape = SubResource("CircleShape2D_hv2lo")
