@@ -12,6 +12,7 @@
 [ext_resource type="PackedScene" uid="uid://doixcjk2sjcyo" path="res://assets/objects/door.tscn" id="8_0sxpd"]
 [ext_resource type="PackedScene" uid="uid://cijv4nhbxh4w6" path="res://assets/objects/CloudGenerator.tscn" id="8_ou6fj"]
 [ext_resource type="PackedScene" uid="uid://bfgsnhq1ggd7b" path="res://assets/objects/hanging_light_dim.tscn" id="11_tnp1u"]
+[ext_resource type="PackedScene" uid="uid://wal36xx6tlk3" path="res://assets/objects/yield.tscn" id="13_ud20n"]
 
 [node name="Level" type="Node2D" unique_id=1232676836 node_paths=PackedStringArray("canvasmodulate")]
 y_sort_enabled = true
@@ -101,3 +102,6 @@ position = Vector2(3424, -1024)
 
 [node name="CloudGenerator4" parent="." unique_id=103485731 instance=ExtResource("8_ou6fj")]
 position = Vector2(3552, 768)
+
+[node name="WIP" parent="." unique_id=653630647 instance=ExtResource("13_ud20n")]
+position = Vector2(107, -380)

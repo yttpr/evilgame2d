@@ -6,7 +6,7 @@ var bullet : PackedScene
 var tracker : Area2D
 
 func _ready() -> void:
-	tick = randf_range(-1.0, 0.0)
+	tick = randf_range(0.0, handler._check_items("FireRateDelay", 1.0, data, handler.Player.weapon_handler))
 	super._ready()
 	targets = []
 	tracker = preload("res://assets/projectile/tracks_enemies_area.tscn").instantiate()
@@ -58,15 +58,17 @@ func _get_target() -> Node2D:
 var tick : float = 0.0
 func _process(delta: float) -> void:
 	super._process(delta)
-	tick += delta
-	if tick >= 2.5:
+	if handler.Player.is_dead:
+		return
+	tick -= delta
+	if tick <= 0.0:
 		var target = _get_target()
 		if target:
 			_shoot_buddy(tracker.global_position.direction_to(target.global_position))
 			handler._display_passive(slot_index, 0.5)
-			tick = 0.0
+			tick = handler._check_items("FireRateDelay", 2.5, data, handler.Player.weapon_handler)
 		else:
-			tick = 1.0
+			tick = handler._check_items("FireRateDelay", 1.5, data, handler.Player.weapon_handler)
 
 var source_mod : String = "abcdefghijklmnopqrstuvwxyz"
 var source_index : int = 0

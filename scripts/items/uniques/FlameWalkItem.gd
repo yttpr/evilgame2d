@@ -17,6 +17,8 @@ func _ready() -> void:
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
 	super._process(delta)
+	if handler.Player.is_dead:
+		return
 	ticks += delta
 	if ticks > 0.1:
 		ticks = 0.0

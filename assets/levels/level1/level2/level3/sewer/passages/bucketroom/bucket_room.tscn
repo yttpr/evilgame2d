@@ -24,7 +24,7 @@
 y_sort_enabled = true
 script = ExtResource("1_fb8d5")
 canvasmodulate = NodePath("CanvasModulate")
-entries = Array[Vector2]([Vector2(32, -15)])
+entries = Array[Vector2]([Vector2(32, -15), Vector2(2016, -497)])
 songs = Array[AudioStream]([ExtResource("2_i33tr"), ExtResource("3_nnv4t"), ExtResource("4_5c2dr")])
 volumes = Array[float]([-7.0, 0.0, -10.0, 0.0])
 water_pits = true
@@ -450,3 +450,7 @@ killed_id = "Bucket_Jar_2"
 [node name="Jar3" parent="." unique_id=1676282639 instance=ExtResource("19_u0i8v")]
 position = Vector2(2144, -416)
 killed_id = "Bucket_Jar_3"
+
+[node name="Door2" parent="." unique_id=1840881958 instance=ExtResource("8_tulv1")]
+position = Vector2(2016, -512)
+room = "res://assets/levels/level1/level2/level3/sewer/passages/bucketroom/bucket_swap_room.tscn"

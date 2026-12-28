@@ -16,15 +16,14 @@ func _pass(parameter : String, input : Variant, args : Variant, caller : Node2D)
 		_set_boost_val(0.0)
 		handler._display_passive(slot_index, 0.5)
 	if parameter == "EnemyDie":
-		print("KILL")
-		_set_boost_val(_get_boost_val() + 5)
+		_set_boost_val(_get_boost_val() + 3)
 		handler._display_passive(slot_index, 0.5)
 	
-	if parameter == "ReloadTime" or parameter == "FireRateDelay":
+	if parameter == "ReloadTime":
 		if _get_boost_val() > 0.0:
 			input *= (100 - _get_boost_val()) / 100.0
 			handler._display_passive(slot_index, 0.50)
-	elif parameter == "GetReloadTime":
+	elif parameter == "GetReloadTime" or parameter == "FireRateDelay":
 		if _get_boost_val() > 0.0:
 			input *= (100 - _get_boost_val()) / 100.0
 	

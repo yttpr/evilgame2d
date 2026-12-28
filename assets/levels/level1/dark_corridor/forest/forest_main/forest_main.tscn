@@ -145,13 +145,11 @@ spawn_pos = 3
 
 [node name="Door4" parent="." unique_id=1958724653 instance=ExtResource("11_8p73l")]
 position = Vector2(5536, 64)
-room = "res://assets/levels/level1/dark_corridor/forest/forest_main/forest_main.tscn"
-spawn_pos = 4
+room = "res://assets/levels/level1/dark_corridor/forest/forest_main/forest_shops/forest_second_swap.tscn"
 
 [node name="Door5" parent="." unique_id=1717566741 instance=ExtResource("11_8p73l")]
 position = Vector2(-5024, -4608)
-room = "res://assets/levels/level1/dark_corridor/forest/forest_main/forest_main.tscn"
-spawn_pos = 3
+room = "res://assets/levels/level1/dark_corridor/forest/forest_main/forest_shops/forest_third_swap.tscn"
 
 [node name="Tree" parent="." unique_id=653630647 instance=ExtResource("8_rf7tf")]
 position = Vector2(736, -5216)
