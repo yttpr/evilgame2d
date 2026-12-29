@@ -7,7 +7,7 @@
 [resource]
 script = ExtResource("3_7nf6t")
 id = "Nosferatu"
-identify = Array[String](["Nosferatu Glass", "Each kill slightly increases reload and fire rates, up to 80%. ", "Being hit resets this boost. "])
+identify = Array[String](["Nosferatu Glass", "Each kill slightly increases reload and fire rates, up to 50%. ", "Being hit resets this boost. "])
 image = ExtResource("1_vpkmy")
 logic = ExtResource("2_vpkmy")
 speed = 2

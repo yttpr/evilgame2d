@@ -21,7 +21,7 @@ by_lifetime = true
 lifetime = 3.0
 tracer_width = 12.0
 shot_sound = ExtResource("2_dffst")
-audio_mod = 2.0
+audio_mod = -6.0
 make_gibs = true
 death_quote = Array[String](["\"Player ITEM ????\""])
 

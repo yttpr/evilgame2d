@@ -30,8 +30,8 @@ func _pass(parameter : String, input : Variant, args : Variant, caller : Node2D)
 	return super._pass(parameter, input, args, caller)
 
 func _set_boost_val(amt : int) -> void:
-	if amt > 80:
-		amt = 80
+	if amt > 50:
+		amt = 50
 	Manager._set_run_arg(save_id + str(special_data), amt)
 func _get_boost_val() -> int:
 	return Manager._get_run_arg(save_id + str(special_data), 0)

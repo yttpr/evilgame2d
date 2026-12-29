@@ -7,7 +7,7 @@
 [resource]
 script = ExtResource("3_vvxa4")
 id = "Alarm"
-identify = Array[String](["6 AM Alarm Clock", "\"...Wake up!\"", "Held weapon reloads twice as fast."])
+identify = Array[String](["6 AM Alarm Clock", "\"...Wake up!\"", "Held weapon reloads significantly faster."])
 image = ExtResource("1_mfsvk")
 logic = ExtResource("2_ufwke")
 description = "Held weapon reloads twice as fast."

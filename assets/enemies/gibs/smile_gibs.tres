@@ -4,7 +4,7 @@
 
 [resource]
 script = ExtResource("5_q0aci")
-coins = 7
+coins = 3
 blood_amt = 4
 blood_color_1 = Color(1, 0.93333334, 0, 0.5254902)
 blood_color_2 = Color(0.21, 0.19600001, 0, 1)

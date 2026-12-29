@@ -98,3 +98,7 @@ res://assets/projectile/THE_Bullet.tscn
 res://assets/weapons/the_gun.tres
 res://assets/objects/constellation_jar.tscn
 res://assets/objects/jar_gibs.tres
+res://assets/items/nosferatu.tres
+res://scripts/items/uniques/faster_reloader.gd
+res://assets/items/alarm.tres
+res://assets/enemies/gibs/smile_gibs.tres

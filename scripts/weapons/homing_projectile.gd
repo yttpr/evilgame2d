@@ -55,7 +55,7 @@ func _process(delta : float) -> void:
 		if slowdown_when_target and dist_to < 50:
 			m_spd = max(0.0, m_spd - m_spd * 6 * delta)
 		elif slowdown_when_target and dist_to < orig_speed / 10.0:
-			m_spd = max(100, m_spd - m_spd * 6 * delta)
+			m_spd = max(basic_slow_cap, m_spd - m_spd * 6 * delta)
 		elif slowdown_when_target:
 			m_spd = min(orig_speed, m_spd + orig_speed * 20 * delta)
 		if img_rotate_spd == 0.0 and do_img_rotate:
