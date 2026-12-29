@@ -1,0 +1,31 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://cl0gjbslrcoly"]
+
+[ext_resource type="Texture2D" uid="uid://bwknfsut1ork6" path="res://sprites/items/healpot.png" id="1_l4ntm"]
+[ext_resource type="Script" uid="uid://c8q4dmvc4yubl" path="res://scripts/items/uniques/healpot_item.gd" id="2_srtht"]
+[ext_resource type="Script" uid="uid://dpfdpn0uv0xmi" path="res://scripts/items/item_data.gd" id="3_ji6ul"]
+
+[resource]
+script = ExtResource("3_ji6ul")
+id = "LittleFlower"
+identify = Array[String](["Little Flower", "Active item, Right Click to consume and fully heal.", "Provides small passive stat bonuses."])
+image = ExtResource("1_l4ntm")
+active = true
+logic = ExtResource("2_srtht")
+addition_mod = Dictionary[String, float]({
+"MaxHP": 1.0
+})
+multi_mod = Dictionary[String, float]({
+"FireRateDelay": 0.75,
+"GetReloadTime": 0.85,
+"GetSpd": 1.25,
+"ReloadTime": 0.85
+})
+floori_mod = Dictionary[String, float]({
+"GetDmgAmt": 1.2,
+"MaxClip": 1.2,
+"SetDmgAmt": 1.2
+})
+cost_type = "Item"
+check_player_health = true
+reset_player = true
+metadata/_custom_type_script = "uid://dpfdpn0uv0xmi"

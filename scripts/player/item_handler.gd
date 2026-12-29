@@ -90,6 +90,7 @@ func _set_item(index : int, data : ItemData) -> void:
 		active.slot_index = -1
 		active.addition_mod = data.addition_mod
 		active.multi_mod = data.multi_mod
+		active.floori_mod = data.floori_mod
 		active.trigger_displays = data.trigger_displays
 		active.inert = data.inert
 		active._initialize()
@@ -119,6 +120,7 @@ func _set_item(index : int, data : ItemData) -> void:
 		passives[index].slot_index = index
 		passives[index].addition_mod = data.addition_mod
 		passives[index].multi_mod = data.multi_mod
+		passives[index].floori_mod = data.floori_mod
 		passives[index].trigger_displays = data.trigger_displays
 		passives[index].inert = data.inert
 		passives[index]._initialize()

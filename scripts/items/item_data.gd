@@ -13,6 +13,8 @@ extends Resource
 @export var addition_mod : Dictionary[String, float]
 ##string : float
 @export var multi_mod : Dictionary[String, float]
+##string : float
+@export var floori_mod : Dictionary[String, float]
 ##trigger calls to pop up on
 @export var trigger_displays : Array[String]
 ##0-3 (check max item speed)

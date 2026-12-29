@@ -59,3 +59,6 @@ res://assets/items/windupkey.tres
 res://assets/items/ninekey.tres
 res://assets/items/pools/valid_passives_pool.tres
 res://assets/characters/player_character.tscn
+res://scripts/items/item_data.gd
+res://scripts/items/basic_item.gd
+res://assets/items/littleflower.tres
