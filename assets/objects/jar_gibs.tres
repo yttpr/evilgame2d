@@ -8,7 +8,7 @@
 
 [resource]
 script = ExtResource("3_lnen0")
-coins = 3
+coins = 1
 has_many_coins = true
 blood_amt = 3
 blood_color_1 = Color(0.83, 1, 1, 1)

@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="WeaponData" format=3 uid="uid://c1iudxlm3gy74"]
+
+[ext_resource type="PackedScene" uid="uid://dnxa8r6uig8cl" path="res://assets/projectile/THE_Bullet.tscn" id="1_jhdj8"]
+[ext_resource type="AudioStream" uid="uid://b386uaj2ymxb5" path="res://audio/noise/weapon/static_ready.ogg" id="2_jhdj8"]
+[ext_resource type="Script" uid="uid://bgp4l7nl10lfi" path="res://scripts/weapons/weapon_data.gd" id="3_ko4gs"]
+[ext_resource type="Texture2D" uid="uid://ch2puu746sdwh" path="res://sprites/weapons/letter_the_weapon.png" id="4_jhdj8"]
+
+[resource]
+script = ExtResource("3_ko4gs")
+id = "The_Gun"
+identify = Array[String](["THE", "\"Most common word.\""])
+weapon_img = ExtResource("4_jhdj8")
+bullet = ExtResource("1_jhdj8")
+bullet_type = "Projectile"
+weapon_type = "Bullet"
+damage_amt = 1
+damage_type = "Cos"
+knockback = 800.0
+pierce_amt = -1
+clip_size = 3
+shot_delay = 0.1
+reload_time = 3.0
+ready_audio = ExtResource("2_jhdj8")
+damage_level = 1
+metadata/_custom_type_script = "uid://bgp4l7nl10lfi"

@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="WeaponData" format=3 uid="uid://dsuim1bbnmq84"]
+
+[ext_resource type="PackedScene" uid="uid://bs08q86loa64d" path="res://assets/projectile/SheathProjectile.tscn" id="1_amrjv"]
+[ext_resource type="AudioStream" uid="uid://b386uaj2ymxb5" path="res://audio/noise/weapon/static_ready.ogg" id="2_nox2g"]
+[ext_resource type="Script" uid="uid://bgp4l7nl10lfi" path="res://scripts/weapons/weapon_data.gd" id="3_hq61u"]
+[ext_resource type="Texture2D" uid="uid://cr0v2qjyivj2o" path="res://sprites/weapons/thesheath.png" id="4_hq61u"]
+
+[resource]
+script = ExtResource("3_hq61u")
+id = "Sheath"
+identify = Array[String](["The Sheath", "\"RAAAHHH\""])
+weapon_img = ExtResource("4_hq61u")
+bullet = ExtResource("1_amrjv")
+bullet_type = "Projectile"
+weapon_type = "Magic"
+damage_amt = 1
+damage_type = "Sin"
+knockback = 650.0
+full_auto = true
+clip_size = 2
+shot_delay = 0.15
+reload_time = 0.6
+ready_audio = ExtResource("2_nox2g")
+damage_level = 1
+metadata/_custom_type_script = "uid://bgp4l7nl10lfi"

@@ -31,7 +31,7 @@ func _set_follow(field : Node2D, need_see := false) -> void:
 	require_see = need_see
 	did_see = false
 	tick = process_tick
-	if Follow_Target != old:
+	if Follow_Target:
 		_set_target(Vector2(Follow_Target.global_position))
 
 @export var delay_time : float
@@ -99,7 +99,7 @@ func _to_target(targetNode : Node2D) -> float:
 	return Movable.global_position.distance_to(targetNode.global_position)
 
 func _set_target(target_pos: Vector2) -> void:
-	if nav_agent.target_position == target_pos:
+	if nav_agent.target_position == target_pos and !_at_target():
 		return
 	nav_agent.target_position = target_pos
 

@@ -1,0 +1,52 @@
+[gd_scene format=3 uid="uid://dw0nf1ww1sq2b"]
+
+[ext_resource type="Script" uid="uid://clao3q81tdtw7" path="res://scripts/weapons/homing_projectile.gd" id="1_lwtk3"]
+[ext_resource type="AudioStream" uid="uid://bgoeu5nvfvt5" path="res://audio/noise/weapon/sin_launch.wav" id="2_lwtk3"]
+[ext_resource type="Material" uid="uid://deaiqobly2dbe" path="res://sprites/objects/shader/unshaded_material.tres" id="3_2eol2"]
+[ext_resource type="Texture2D" uid="uid://rive6cnfb6c2" path="res://sprites/weapons/projectiles/verybig_bullet.png" id="4_lwtk3"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_hv2lo"]
+radius = 1.0
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_4xa2y"]
+radius = 511.17
+
+[node name="ProjectileBullet" type="CharacterBody2D" unique_id=178175801 node_paths=PackedStringArray("detection", "img", "body")]
+collision_layer = 0
+collision_mask = 8
+script = ExtResource("1_lwtk3")
+detection = NodePath("Area2D")
+turn_spd = 40.0
+track_mouse_instead = true
+slowdown_when_target = true
+basic_slow_cap = 10.0
+img = NodePath("Sprite2D")
+body = NodePath(".")
+spd = 2000.0
+radius = 32.0
+make_backup_colliders = true
+by_lifetime = true
+lifetime = 13.2
+tracer_width = 12.0
+tracer_time = 0.2
+shot_sound = ExtResource("2_lwtk3")
+audio_mod = 10.0
+make_gibs = true
+death_quote = Array[String](["\"The hunter has become the hunter.\"", "\"Look at me.\"", "\"All you had to do...\"", "\"Follow the signs...\"", "\"He's here he's there he's everywhere...\"", "\"Willingly caught in her web\"", "\"Give up your autonomy.\"", "\"You are more than just an animal.\"", "\"Exit Left\""])
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1458183932]
+material = ExtResource("3_2eol2")
+texture = ExtResource("4_lwtk3")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1551581519]
+shape = SubResource("CircleShape2D_hv2lo")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=449690862]
+collision_layer = 0
+collision_mask = 512
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1952246366]
+shape = SubResource("CircleShape2D_4xa2y")
+
+[connection signal="body_entered" from="Area2D" to="." method="_body_entered"]
+[connection signal="body_exited" from="Area2D" to="." method="_body_exited"]

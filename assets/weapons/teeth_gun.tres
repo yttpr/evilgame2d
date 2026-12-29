@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="WeaponData" format=3 uid="uid://c1nty3pjo0xb3"]
+
+[ext_resource type="PackedScene" uid="uid://deuvhr2pcmqg4" path="res://assets/projectile/tooth_bullet.tscn" id="1_b31p3"]
+[ext_resource type="AudioStream" uid="uid://bdslbaoib6h7m" path="res://audio/noise/weapon/gun_ready.ogg" id="2_w6o7t"]
+[ext_resource type="Script" uid="uid://bgp4l7nl10lfi" path="res://scripts/weapons/weapon_data.gd" id="3_ofwsc"]
+[ext_resource type="Texture2D" uid="uid://3w562kwlxdv8" path="res://sprites/weapons/teeth_weapon.png" id="4_b31p3"]
+
+[resource]
+script = ExtResource("3_ofwsc")
+id = "Teeth_Gun"
+identify = Array[String](["Tooth Gun", "\"It hurts.\"", "Aligned with both axes."])
+weapon_img = ExtResource("4_b31p3")
+bullet = ExtResource("1_b31p3")
+bullet_type = "Projectile"
+weapon_type = "Bullet"
+damage_amt = 1
+damage_type = "NULL"
+knockback = 250.0
+clip_size = 2
+shot_delay = 0.2
+reload_time = 1.8
+aim_length = 44.0
+ready_audio = ExtResource("2_w6o7t")
+damage_level = 1
+special_info = "Deals both damage types."
+metadata/_custom_type_script = "uid://bgp4l7nl10lfi"

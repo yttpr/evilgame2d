@@ -47,6 +47,10 @@ func _shoot(direction : Vector2, origin : Vector2) -> void:
 	img.modulate = tracer_color
 	
 	_make_the_collider()
+	if DoT_Collider:
+		DoT_tick = DoT_interval
+	if backups_only_blocks:
+		_make_objects_collider()
 
 func _make_the_collider() -> void:
 	collider = Manager._create_dmg_collider(dmg, type, source, body.velocity.normalized() * knockback_mod)
@@ -56,13 +60,37 @@ func _make_the_collider() -> void:
 	collider._set_pierce(-1)
 	collider._make_collider()
 	collider._set_circle(radius)
+	if !DoT_Collider:
+		collider._set_duration(false, 0)
+	else:
+		collider._set_duration(true, 0.2)
+	collider.death_quote = death_quote
+	collider.projectile = self
+
+func _make_objects_collider() -> void:
+	collider = Manager._create_dmg_collider(dmg, type, source, body.velocity.normalized() * knockback_mod)
+	collider.name = "Collider"
+	collider._set_parent(self)
+	collider._set_collision(Manager.collision_destructibles)
+	collider._set_pierce(-1)
+	collider._make_collider()
+	collider._set_circle(radius)
 	collider._set_duration(false, 0)
 	collider.death_quote = death_quote
 	collider.projectile = self
 
+@export var DoT_Collider : bool = false
+@export var DoT_interval : float = 1.5
+var DoT_tick : float = 0.0
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
 	img.rotate(rot_spd * delta)
+	
+	if DoT_Collider:
+		DoT_tick -= delta
+		if DoT_tick <= 0.0:
+			DoT_tick = DoT_interval
+			_make_the_collider()
 	
 	var current = self.global_position
 	
@@ -84,7 +112,8 @@ func _process(delta: float) -> void:
 			if make_backup_colliders:
 				_make_backup_line(current, self.global_position + dist.normalized() * radius)
 			body.velocity = body.velocity.bounce(collision.get_normal())
-			collider.inertia = body.velocity.normalized() * knockback_mod
+			if collider:
+				collider.inertia = body.velocity.normalized() * knockback_mod
 		else:
 			Manager._play_oneshot(self.global_position, Manager.base_hit_sound, 25.0, 1.5)
 			if make_backup_colliders:
@@ -106,13 +135,16 @@ func _hit_made(position : Vector2 = Vector2.ZERO) -> bool:
 	pierce_amt -= 1
 	return false
 
-
+@export var backups_only_blocks : bool
 func _make_backup_line(orig : Vector2, target : Vector2) -> DamageCollider:
-	var col = Manager._create_dmg_collider(dmg, type, source, (orig.direction_to(target)) * knockback_mod)
+	var col = Manager._create_dmg_collider(dmg, type, source, (orig.direction_to(target)) * max(abs(knockback_mod), 100))
 	col.is_backup = true
 	col._set_to_world()
 	col.pierce = pierce_amt
-	col._set_collision(damager)
+	var spec = damager
+	if backups_only_blocks:
+		spec = Manager.collision_destructibles
+	col._set_collision(spec)
 	col._set_line(orig, target + orig.direction_to(target) * abs(knockback_mod) / 60.0)
 	col.frame_buffer = 2
 	col._set_duration(true, 0.03)

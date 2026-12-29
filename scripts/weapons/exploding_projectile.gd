@@ -26,6 +26,9 @@ func _explode() -> void:
 @export var collision_only_player : bool
 @export var collision_only_enemy : bool
 @export var collision_only_walls : bool
+
+@export var y_min_buddies : float
+
 func _shoot_buddy(dir : Vector2) -> void:
 	var proj : BasicProjectile = bullet.instantiate()
 	Manager._get_world().call_deferred("add_child", proj)
@@ -47,7 +50,7 @@ func _shoot_buddy(dir : Vector2) -> void:
 		proj._set_collision(proj.source, Manager.collision_walls, Manager.collision_walls)
 	else:
 		proj._set_collision(proj.source, Manager.collision_walls, Manager.collision_all)
-	proj.y_change = shoot_from.position.y
+	proj.y_change = min(shoot_from.position.y, y_min_buddies)
 	proj.call_deferred("_shoot", dir, shoot_from.global_position)
 
 

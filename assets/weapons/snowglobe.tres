@@ -1,0 +1,28 @@
+[gd_resource type="Resource" script_class="WeaponData" format=3 uid="uid://b8tiiv1i1s123"]
+
+[ext_resource type="PackedScene" uid="uid://bbctecdvm6sm1" path="res://assets/projectile/SnowBall.tscn" id="1_6mt8j"]
+[ext_resource type="AudioStream" uid="uid://bnvvpkgt0debo" path="res://audio/noise/weapon/magic_ready_1.wav" id="2_f6wod"]
+[ext_resource type="Script" uid="uid://bgp4l7nl10lfi" path="res://scripts/weapons/weapon_data.gd" id="3_7gdo0"]
+[ext_resource type="Texture2D" uid="uid://bbybnss6ayh0u" path="res://sprites/weapons/snowglobe_weapon.png" id="4_f6wod"]
+
+[resource]
+script = ExtResource("3_7gdo0")
+id = "Snowglobe"
+identify = Array[String](["Snowglobe", "\"A perfect world.\""])
+weapon_img = ExtResource("4_f6wod")
+bullet = ExtResource("1_6mt8j")
+bullet_type = "Projectile_9"
+weapon_type = "Magic"
+damage_amt = 1
+damage_type = "Cos"
+knockback = 500.0
+pierce_amt = -1
+full_auto = true
+clip_size = 10
+shot_delay = 0.35
+reload_time = 3.0
+ready_audio = ExtResource("2_f6wod")
+audio_mod = -6.0
+damage_level = 2
+special_info = "Bouncy."
+metadata/_custom_type_script = "uid://bgp4l7nl10lfi"

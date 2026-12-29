@@ -1,0 +1,33 @@
+[gd_resource type="Resource" script_class="WeaponData" format=3 uid="uid://b2aah4euw80i2"]
+
+[ext_resource type="PackedScene" uid="uid://dgwpxm8i0qmuw" path="res://assets/projectile/FireballProjectile.tscn" id="1_45dp7"]
+[ext_resource type="AudioStream" uid="uid://bgfa3edwr3e6j" path="res://audio/noise/weapon/loop_magic_charge.wav" id="2_bsi2n"]
+[ext_resource type="AudioStream" uid="uid://bnvvpkgt0debo" path="res://audio/noise/weapon/magic_ready_1.wav" id="3_p5qev"]
+[ext_resource type="Script" uid="uid://bgp4l7nl10lfi" path="res://scripts/weapons/weapon_data.gd" id="4_u3wg4"]
+[ext_resource type="Texture2D" uid="uid://dd05kr6et1u3n" path="res://sprites/weapons/firewand_weapon.png" id="5_45dp7"]
+
+[resource]
+script = ExtResource("4_u3wg4")
+id = "Fireball"
+identify = Array[String](["Firewand", "\"The beauty of flames.\"", "Can cause self damage."])
+weapon_img = ExtResource("5_45dp7")
+bullet = ExtResource("1_45dp7")
+bullet_type = "Projectile"
+weapon_type = "Magic"
+damage_amt = 3
+damage_type = "Cos"
+knockback = 200.0
+clip_size = 1
+reload_time = 0.3
+has_chargeup = true
+charge_time = 1.2
+charge_line_length = 25.0
+charge_line_width = 25.0
+chargeup_sound = ExtResource("2_bsi2n")
+charge_sound_mod = 2.5
+charge_sound_max_pitch = 3.15
+ready_audio = ExtResource("3_p5qev")
+audio_mod = -6.0
+damage_level = 3
+charge_weapon = true
+metadata/_custom_type_script = "uid://bgp4l7nl10lfi"

@@ -18,6 +18,7 @@ script = ExtResource("1_t6ml1")
 detection = NodePath("Area2D")
 turn_spd = 6.0
 track_mouse_instead = true
+slowdown_when_target = true
 img = NodePath("Sprite2D")
 body = NodePath(".")
 spd = 500.0

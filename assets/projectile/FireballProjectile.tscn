@@ -1,0 +1,43 @@
+[gd_scene format=3 uid="uid://dgwpxm8i0qmuw"]
+
+[ext_resource type="Script" uid="uid://71j5awutvofc" path="res://scripts/weapons/exploding_projectile.gd" id="1_tdib6"]
+[ext_resource type="PackedScene" uid="uid://dw72t0i1gvpmj" path="res://assets/projectile/MiniFireball.tscn" id="2_tdib6"]
+[ext_resource type="AudioStream" uid="uid://dyrrpejx5xgwo" path="res://audio/noise/weapon/magic_heavy.wav" id="3_tdib6"]
+[ext_resource type="Material" uid="uid://deaiqobly2dbe" path="res://sprites/objects/shader/unshaded_material.tres" id="4_bmd56"]
+[ext_resource type="Texture2D" uid="uid://iapc0doxv4vv" path="res://sprites/weapons/projectiles/triangle_bullet.png" id="5_tdib6"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_hv2lo"]
+radius = 1.0
+
+[node name="ProjectileBullet" type="CharacterBody2D" unique_id=178175801 node_paths=PackedStringArray("shoot_from", "img", "body")]
+collision_layer = 0
+collision_mask = 8
+script = ExtResource("1_tdib6")
+bullet = ExtResource("2_tdib6")
+source_name = "Player_Projectile_@"
+shoot_from = NodePath("Sprite2D")
+amount = 9
+collision_only_walls = true
+y_min_buddies = -16.0
+img = NodePath("Sprite2D")
+body = NodePath(".")
+spd = 600.0
+radius = 24.0
+rot_spd = 15.0
+gravity = -100.0
+grav_accel = 300.0
+by_lifetime = true
+lifetime = 10.0
+tracer_width = 2.0
+tracer_time = 0.15
+shot_sound = ExtResource("3_tdib6")
+audio_mod = 10.0
+make_gibs = true
+death_quote = Array[String](["\"The magic of flames\"", "\"The beauty of fire\"", "\"The majesty of the flames\"", "\"Burn it all down...\"", "\"Beautiful pyre...\"", "\"A light in the darkness\"", "\"Brighter than the sun\"", "\"Hotter than the sun\"", "\"Let it burn brighter\""])
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1458183932]
+material = ExtResource("4_bmd56")
+texture = ExtResource("5_tdib6")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1551581519]
+shape = SubResource("CircleShape2D_hv2lo")

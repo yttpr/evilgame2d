@@ -1,0 +1,36 @@
+[gd_scene format=3 uid="uid://deuvhr2pcmqg4"]
+
+[ext_resource type="Script" uid="uid://choatjytti8nn" path="res://scripts/weapons/doubletypes_projectile.gd" id="1_3lkwb"]
+[ext_resource type="AudioStream" uid="uid://dambopc515umc" path="res://audio/noise/weapon/gun_sin_small.wav" id="2_3lkwb"]
+[ext_resource type="Material" uid="uid://deaiqobly2dbe" path="res://sprites/objects/shader/unshaded_material.tres" id="3_sm0qm"]
+[ext_resource type="Texture2D" uid="uid://p805m862e1nf" path="res://sprites/weapons/projectiles/tooth_bullet.png" id="4_3lkwb"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_hv2lo"]
+radius = 1.0
+
+[node name="ProjectileBullet" type="CharacterBody2D" unique_id=178175801 node_paths=PackedStringArray("img", "body")]
+collision_layer = 0
+collision_mask = 40
+script = ExtResource("1_3lkwb")
+isPlayer = true
+bullet_offset = 5.0
+img = NodePath("Sprite2D")
+body = NodePath(".")
+spd = 4000.0
+radius = 9.0
+make_backup_colliders = true
+by_lifetime = true
+lifetime = 5.0
+tracer_width = 5.0
+tracer_time = 0.08
+shot_sound = ExtResource("2_3lkwb")
+audio_mod = 7.0
+death_quote = Array[String](["\"Teeth Hurt.\""])
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1458183932]
+material = ExtResource("3_sm0qm")
+scale = Vector2(0.8, 0.8)
+texture = ExtResource("4_3lkwb")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1551581519]
+shape = SubResource("CircleShape2D_hv2lo")

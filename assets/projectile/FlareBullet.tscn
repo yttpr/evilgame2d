@@ -1,0 +1,42 @@
+[gd_scene format=3 uid="uid://0a3suwru5ccu"]
+
+[ext_resource type="Script" uid="uid://71j5awutvofc" path="res://scripts/weapons/exploding_projectile.gd" id="1_8hupb"]
+[ext_resource type="PackedScene" uid="uid://bhlqq75m1pg73" path="res://assets/projectile/FloorFire.tscn" id="2_5mpu4"]
+[ext_resource type="AudioStream" uid="uid://pged00w656s0" path="res://audio/noise/weapon/magic_launch.wav" id="3_3cslj"]
+[ext_resource type="Material" uid="uid://deaiqobly2dbe" path="res://sprites/objects/shader/unshaded_material.tres" id="4_mrflu"]
+[ext_resource type="Texture2D" uid="uid://rive6cnfb6c2" path="res://sprites/weapons/projectiles/verybig_bullet.png" id="5_8hupb"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_hv2lo"]
+radius = 1.0
+
+[node name="ProjectileBullet" type="CharacterBody2D" unique_id=178175801 node_paths=PackedStringArray("shoot_from", "img", "body")]
+collision_layer = 0
+collision_mask = 8
+script = ExtResource("1_8hupb")
+bullet = ExtResource("2_5mpu4")
+source_name = "Player_AOE"
+shoot_from = NodePath("Sprite2D")
+amount = 1
+source_mod = "a"
+img = NodePath("Sprite2D")
+body = NodePath(".")
+spd = 800.0
+radius = 16.0
+grav_accel = 300.0
+point_in_dir = true
+by_lifetime = true
+lifetime = 10.0
+tracer_width = 2.0
+tracer_time = 0.15
+shot_sound = ExtResource("3_3cslj")
+audio_mod = 10.0
+make_gibs = true
+death_quote = Array[String](["\"S.O.S.\"", "\"Misused tools\"", "\"Not the tool, but the person.\"", "\"Alert!\"", "\"Look up!\"", "\"HELP!! HELP ME!!!!\"", "\"HEEELP!!\"", "\"Light it up.\""])
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1458183932]
+material = ExtResource("4_mrflu")
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("5_8hupb")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1551581519]
+shape = SubResource("CircleShape2D_hv2lo")

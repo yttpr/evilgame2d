@@ -7,6 +7,10 @@ extends PointedProjectile
 @export var img_rotate_spd : float
 @export var track_mouse_instead : bool
 
+@export var slowdown_when_target : bool
+@export var orig_speed : float
+@export var basic_slow_cap : float = 100
+
 var in_range : Array[Node2D]
 
 var nearest : Node2D
@@ -17,6 +21,7 @@ func _ready() -> void:
 func _shoot(direction : Vector2, origin : Vector2) -> void:
 	super._shoot(direction, origin)
 	detection.rotation = direction.angle()
+	orig_speed = body.velocity.length()
 
 func _process(delta : float) -> void:
 	super._process(delta)
@@ -30,15 +35,33 @@ func _process(delta : float) -> void:
 		var aim = body.global_position.direction_to(destination).angle()
 		aim = _normal_angle(aim)
 		var angle = _normal_angle(body.velocity.angle())
-		var result = deg_to_rad(_shortest_rotation(rad_to_deg(aim - angle)))
-		if result > 0:
-			angle += min(turn_spd * delta, result)
-		if result < 0:
-			angle -= max(turn_spd * delta, result)
-		if img_rotate_spd == 0.0:
-			img.rotation = angle
+		var temp = _shortest_rotation(rad_to_deg(aim - angle))
+		var result = temp * ((2*PI)/360)
+		if abs(result) <= 0.05 or abs(result) <= turn_spd * delta:
+			angle = aim
+		elif result > 0:
+			#print("turning +, need", temp)
+			angle += min(turn_spd * delta, abs(result))
+		elif result < 0:
+			#print("turning -, need,", temp)
+			angle -= max(turn_spd * delta, abs(result))
 		detection.rotation = angle
-		body.velocity = Vector2.from_angle(angle) * body.velocity.length()
+		var m_spd = body.velocity.length()
+		var do_img_rotate = true
+		var dist_to = body.global_position.distance_to(destination)
+		if slowdown_when_target and (dist_to < 30 or m_spd < 50):
+			do_img_rotate = false
+		
+		if slowdown_when_target and dist_to < 50:
+			m_spd = max(0.0, m_spd - m_spd * 6 * delta)
+		elif slowdown_when_target and dist_to < orig_speed / 10.0:
+			m_spd = max(100, m_spd - m_spd * 6 * delta)
+		elif slowdown_when_target:
+			m_spd = min(orig_speed, m_spd + orig_speed * 20 * delta)
+		if img_rotate_spd == 0.0 and do_img_rotate:
+			img.rotation = angle
+		body.velocity = Vector2.from_angle(angle) * m_spd
+		collider.inertia = Vector2.from_angle(angle) * knockback_mod
 
 func _get_angle(current : float, target : float) -> float:
 	var below = current - (target - 2*PI)
@@ -54,7 +77,7 @@ func _get_angle(current : float, target : float) -> float:
 func _normal_angle(angle : float) -> float:
 	if angle > 2*PI:
 		return _normal_angle(angle - 2*PI)
-	if angle < 0:
+	if angle <= 0.0:
 		return _normal_angle(angle + 2*PI)
 	return angle
 

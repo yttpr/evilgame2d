@@ -92,6 +92,7 @@ var gibs : GibHandler
 var bullet_gib : PackedScene
 
 var collision_walls : Area2D
+var collision_destructibles : Area2D
 var collision_enemyline : Area2D
 var collision_sight : Area2D
 var collision_all : Area2D
@@ -108,6 +109,11 @@ func _prep_collision_base() -> void:
 	collision_walls.set_collision_mask_value(1, false)
 	collision_walls.set_collision_mask_value(4, true)
 	self.add_child(collision_walls)
+	
+	collision_destructibles = Area2D.new()
+	collision_destructibles.set_collision_mask_value(1, false)
+	collision_destructibles.set_collision_mask_value(9, true)
+	self.add_child(collision_destructibles)
 	
 	collision_enemyline = Area2D.new()
 	collision_enemyline.set_collision_mask_value(1, false)

@@ -4,10 +4,12 @@
 [ext_resource type="Script" uid="uid://bgp4l7nl10lfi" path="res://scripts/weapons/weapon_data.gd" id="2_r28fe"]
 [ext_resource type="Resource" uid="uid://bvt3ui5lie6ak" path="res://assets/weapons/swarm.tres" id="3_io4vy"]
 [ext_resource type="Resource" uid="uid://nxm37u7fyw6g" path="res://assets/weapons/bubblewand.tres" id="4_hp4sw"]
+[ext_resource type="Resource" uid="uid://dcsnqxceajnje" path="res://assets/weapons/apocalypsenow.tres" id="4_sauhu"]
 [ext_resource type="Resource" uid="uid://drm67rm73bpch" path="res://assets/weapons/huntsman.tres" id="5_s0wfe"]
 [ext_resource type="Resource" uid="uid://dihxajuyq0e3p" path="res://assets/weapons/punch_gun.tres" id="6_i32b1"]
 [ext_resource type="Resource" uid="uid://cof8aewqlh05i" path="res://assets/weapons/revolver_sin.tres" id="7_bfqx1"]
 [ext_resource type="Resource" uid="uid://dvi2h04chhf8d" path="res://assets/weapons/the_nail.tres" id="8_fik1g"]
+[ext_resource type="Resource" uid="uid://0apo3ny7w7rh" path="res://assets/weapons/cascade.tres" id="8_iqemm"]
 [ext_resource type="Resource" uid="uid://5a45guwc0uy0" path="res://assets/weapons/antigun.tres" id="9_sdar7"]
 [ext_resource type="Resource" uid="uid://kdr7gvrk2hd" path="res://assets/weapons/toygun_cos.tres" id="10_ngr4h"]
 [ext_resource type="Resource" uid="uid://dy70aqo0jgpqw" path="res://assets/weapons/newtoy.tres" id="11_ho7ib"]
@@ -30,15 +32,25 @@
 [ext_resource type="Resource" uid="uid://c0qlsdru3h3w1" path="res://assets/weapons/bulb.tres" id="28_73j5l"]
 [ext_resource type="Resource" uid="uid://bfaey6lhdydcd" path="res://assets/weapons/eye_friend.tres" id="29_26y78"]
 [ext_resource type="Resource" uid="uid://dmnd4hu1muhna" path="res://assets/weapons/raygun.tres" id="30_j65ja"]
+[ext_resource type="Resource" uid="uid://dq4qm00kllc3x" path="res://assets/weapons/raindowner.tres" id="31_fnott"]
 [ext_resource type="Resource" uid="uid://bytkg60cc2wau" path="res://assets/weapons/harmony.tres" id="31_qa8tq"]
 [ext_resource type="Resource" uid="uid://dx7kg1pmnmpuy" path="res://assets/weapons/gerald.tres" id="32_26y78"]
 [ext_resource type="Resource" uid="uid://bdh1wgfqllc25" path="res://assets/weapons/wtmiyr.tres" id="33_qa8tq"]
 [ext_resource type="Resource" uid="uid://ds27c83tgm600" path="res://assets/weapons/ewlau.tres" id="34_4jthx"]
-[ext_resource type="Resource" uid="uid://c6r15ck1tx8cg" path="res://assets/weapons/moonlight.tres" id="35_4jthx"]
-[ext_resource type="Resource" uid="uid://c0sbe74eon172" path="res://assets/weapons/waves.tres" id="36_xdw0m"]
+[ext_resource type="Resource" uid="uid://cmjw3ypxm44ph" path="res://assets/weapons/shotgun.tres" id="37_0sdcy"]
+[ext_resource type="Resource" uid="uid://c1nty3pjo0xb3" path="res://assets/weapons/teeth_gun.tres" id="37_o1mmw"]
+[ext_resource type="Resource" uid="uid://ymrc6cyrkqxw" path="res://assets/weapons/flaregun.tres" id="38_myd0j"]
+[ext_resource type="Resource" uid="uid://0l84kwahvkb0" path="res://assets/weapons/bigbullet.tres" id="39_nre32"]
+[ext_resource type="Resource" uid="uid://c2rftd3rm6p5p" path="res://assets/weapons/sparkles.tres" id="39_yu1wp"]
+[ext_resource type="Resource" uid="uid://b8tiiv1i1s123" path="res://assets/weapons/snowglobe.tres" id="40_hsqgo"]
+[ext_resource type="Resource" uid="uid://56ehec0wvu8" path="res://assets/weapons/poison.tres" id="41_2bo1q"]
+[ext_resource type="Resource" uid="uid://dsuim1bbnmq84" path="res://assets/weapons/sheath.tres" id="42_bc3cs"]
+[ext_resource type="Resource" uid="uid://dyti3lkaiq5cg" path="res://assets/weapons/uniform.tres" id="45_rlcji"]
+[ext_resource type="Resource" uid="uid://cmkmyswk17cnr" path="res://assets/weapons/vowofsilence.tres" id="46_1wu80"]
+[ext_resource type="Resource" uid="uid://c1iudxlm3gy74" path="res://assets/weapons/the_gun.tres" id="48_iqemm"]
 
 [node name="HitscanBullet" type="Node2D" unique_id=13675771]
 script = ExtResource("1_jsfp3")
-sources = Array[ExtResource("2_r28fe")]([ExtResource("3_io4vy"), ExtResource("4_hp4sw"), ExtResource("5_s0wfe"), ExtResource("6_i32b1"), ExtResource("7_bfqx1"), ExtResource("8_fik1g"), ExtResource("9_sdar7"), ExtResource("10_ngr4h"), ExtResource("11_ho7ib"), ExtResource("12_73j5l"), ExtResource("13_26y78"), ExtResource("14_j65ja"), ExtResource("15_qa8tq"), ExtResource("16_4jthx"), ExtResource("17_xdw0m"), ExtResource("18_o1mmw"), ExtResource("20_nre32"), ExtResource("21_hsqgo"), ExtResource("22_io4vy"), ExtResource("23_hp4sw"), ExtResource("23_i32b1"), ExtResource("24_bfqx1"), ExtResource("25_fik1g"), ExtResource("26_bfqx1"), ExtResource("27_fik1g"), ExtResource("28_73j5l"), ExtResource("29_26y78"), ExtResource("30_j65ja"), ExtResource("31_qa8tq"), ExtResource("32_26y78"), ExtResource("33_qa8tq"), ExtResource("34_4jthx"), ExtResource("35_4jthx"), ExtResource("36_xdw0m")])
+sources = Array[ExtResource("2_r28fe")]([ExtResource("9_sdar7"), ExtResource("4_sauhu"), ExtResource("39_nre32"), ExtResource("4_hp4sw"), ExtResource("28_73j5l"), ExtResource("8_iqemm"), ExtResource("21_hsqgo"), ExtResource("20_nre32"), ExtResource("17_xdw0m"), ExtResource("34_4jthx"), ExtResource("29_26y78"), ExtResource("14_j65ja"), ExtResource("38_myd0j"), ExtResource("32_26y78"), ExtResource("31_qa8tq"), ExtResource("26_bfqx1"), ExtResource("5_s0wfe"), ExtResource("13_26y78"), ExtResource("27_fik1g"), ExtResource("23_i32b1"), ExtResource("12_73j5l"), ExtResource("24_bfqx1"), ExtResource("11_ho7ib"), ExtResource("23_hp4sw"), ExtResource("25_fik1g"), ExtResource("41_2bo1q"), ExtResource("6_i32b1"), ExtResource("16_4jthx"), ExtResource("31_fnott"), ExtResource("30_j65ja"), ExtResource("7_bfqx1"), ExtResource("15_qa8tq"), ExtResource("18_o1mmw"), ExtResource("42_bc3cs"), ExtResource("37_0sdcy"), ExtResource("40_hsqgo"), ExtResource("39_yu1wp"), ExtResource("3_io4vy"), ExtResource("37_o1mmw"), ExtResource("22_io4vy"), ExtResource("8_fik1g"), ExtResource("10_ngr4h"), ExtResource("45_rlcji"), ExtResource("46_1wu80"), ExtResource("33_qa8tq"), ExtResource("48_iqemm")])
 isPlayer = true
 death_quote = Array[String](["\"There are none.\"", "\"Who am I?\"", "\"I am not.\"", "\"Gamble responsibly.\"", "\"What are the odds?\"", "\"Luck of the roll.\"", "\"Flavor of the day.\"", "\"You asked for it.\"", "\"Bad RNG.\"", "\"Try again!\"", "\"Lucked out.\"", "No refunds.\"", "\"Rope? Bombs? Lamp oil?\"", "\"Who needs a medical license when you got style?\"", "\"Hope you've had your shots!\"", "\"Be careful with that!\"", "\"Try not to die!\"", "\"99% of gamblers quit before they win big.\"", "\"Thanks for the scrap!\"", "\"Don't have too much fun!\"", "\"Have you ever shot at an enemy with your life on the line?\""])
