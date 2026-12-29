@@ -19,13 +19,15 @@
 [ext_resource type="Resource" uid="uid://dyfyk03xlumk7" path="res://assets/items/beheading.tres" id="22_d3ylk"]
 [ext_resource type="Resource" uid="uid://ily3tl6ctjjj" path="res://assets/items/nosferatu.tres" id="23_1es5j"]
 [ext_resource type="Resource" uid="uid://6n4r7n5lt1k3" path="res://assets/items/violet_envelope.tres" id="23_s0c5d"]
+[ext_resource type="Resource" uid="uid://1ip8a6w2hil3" path="res://assets/items/entropy.tres" id="24_ifafa"]
 [ext_resource type="Resource" uid="uid://dmaijhqvp770i" path="res://assets/items/red_envelope.tres" id="24_w2ypx"]
 [ext_resource type="Script" uid="uid://wit6uv4lanen" path="res://scripts/items/itempooldata.gd" id="25_8a8bl"]
+[ext_resource type="Resource" uid="uid://cdamo1i7thq0l" path="res://assets/items/windupkey.tres" id="25_cjddc"]
 [ext_resource type="Resource" uid="uid://c80j155sx68an" path="res://assets/items/alarm.tres" id="26_vndrm"]
 [ext_resource type="Resource" uid="uid://bcp00fa0k2n2a" path="res://assets/items/dial.tres" id="27_wilrv"]
 [ext_resource type="Resource" uid="uid://bwt0inyj3ulwm" path="res://assets/items/glasscompass.tres" id="28_2xdyb"]
 
 [resource]
 script = ExtResource("25_8a8bl")
-base_pool = Array[ExtResource("1_yo3yb")]([ExtResource("26_vndrm"), ExtResource("16_vnp3u"), ExtResource("22_d3ylk"), ExtResource("27_wilrv"), ExtResource("21_hwq2p"), ExtResource("19_dyvn1"), ExtResource("2_0x4mc"), ExtResource("28_2xdyb"), ExtResource("3_7yfdb"), ExtResource("4_5risn"), ExtResource("5_kudxy"), ExtResource("6_nik6v"), ExtResource("11_or65b"), ExtResource("14_ilk2u"), ExtResource("13_fv8fq"), ExtResource("24_w2ypx"), ExtResource("7_n4uja"), ExtResource("8_cg1ng"), ExtResource("18_x30di"), ExtResource("9_howgd"), ExtResource("23_s0c5d"), ExtResource("23_1es5j")])
+base_pool = Array[ExtResource("1_yo3yb")]([ExtResource("26_vndrm"), ExtResource("16_vnp3u"), ExtResource("22_d3ylk"), ExtResource("27_wilrv"), ExtResource("21_hwq2p"), ExtResource("19_dyvn1"), ExtResource("2_0x4mc"), ExtResource("28_2xdyb"), ExtResource("3_7yfdb"), ExtResource("4_5risn"), ExtResource("5_kudxy"), ExtResource("6_nik6v"), ExtResource("11_or65b"), ExtResource("14_ilk2u"), ExtResource("13_fv8fq"), ExtResource("24_w2ypx"), ExtResource("7_n4uja"), ExtResource("8_cg1ng"), ExtResource("18_x30di"), ExtResource("9_howgd"), ExtResource("23_s0c5d"), ExtResource("23_1es5j"), ExtResource("24_ifafa"), ExtResource("25_cjddc")])
 metadata/_custom_type_script = "uid://wit6uv4lanen"

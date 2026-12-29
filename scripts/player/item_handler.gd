@@ -175,6 +175,8 @@ func _do_reset_player() -> void:
 	if Player.weapon_handler.reload_tick > 0.0:
 		Player.weapon_handler._set_reload(true)
 	Player.ui.Ammo._set_loaded_amt(clip)
+	
+	Player._reset_inertia_decay()
 
 func _update_selected_passive() -> void:
 	selected_passive = Manager.current_item_index

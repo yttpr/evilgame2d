@@ -91,7 +91,7 @@ func _update_cooldowns() -> void:
 	else:
 		active.cooldown.scale.y = 0.0
 	for i in passives.size():
-		if !Manager.Player.items.passives[i] or Manager.Player.items.passives[i].data.cost_type != "Cooldown":
+		if !Manager.Player.items.passives[i] or (Manager.Player.items.passives[i].data.cost_type != "Cooldown" and Manager.Player.items.passives[i].data.cost_type != "AltCooldown" and Manager.Player.items.passives[i].data.cost_type != "Danger"):
 			passives[i].cooldown.scale.y = 0.0
 		elif Manager.Player.items.passives[i].cooldown_tick > 0:
 			passives[i].cooldown.scale.y = Manager.Player.items.passives[i].cooldown_tick / Manager.Player.items.passives[i].data.cost_amt

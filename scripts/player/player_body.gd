@@ -68,6 +68,7 @@ func _ready() -> void:
 		Manager.coins = 0
 	
 	_set_data(data)
+	_reset_inertia_decay()
 	HP = Manager.current_hp
 	super._ready()
 	img.visible = true
@@ -108,6 +109,12 @@ func get_input() -> void:
 func _get_spd() -> float:
 	return items._check_items("GetSpd", mov_spd, null, self)
 
+func _add_inertia(dir : Vector2) -> void:
+	super._add_inertia(items._check_items("PlayerKnockback", dir, null, self))
+
+func _reset_inertia_decay() -> void:
+	inertia_decay = 1.0 - items._check_items("PlayerInertiaDecay", 0.4, null, self)
+
 func _make_movement(delta : float = 0.0) -> void:
 	velocity = items._check_items("AdditionalVelocity", Vector2(velocity), inertia, self)
 	super._make_movement(delta)
@@ -144,6 +151,7 @@ func _set_deathquotes(quotes : Array[String]) -> void:
 
 var global_i_frame : float
 @export var global_i_time : float = 0
+@export var invincible_icon : Sprite2D
 func _check_i_frame(source : String) -> bool:
 	if source == "Shop" or source == "Item":
 		return true
@@ -175,8 +183,11 @@ func _process(delta : float) -> void:
 			col_val -= delta * 2.0
 		else:
 			col_val += delta * 2.0
+		invincible_icon.visible = true
+		invincible_icon.self_modulate.a = min(global_i_frame, 1.0)
 	else:
 		col_val = 1.0
 		dec_col = true
+		invincible_icon.visible = false
 	img.self_modulate = Color(col_val, col_val, col_val, 1.0)
 	weapon_handler.weapon.self_modulate = img.self_modulate

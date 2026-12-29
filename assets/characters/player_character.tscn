@@ -34,6 +34,7 @@
 [ext_resource type="Script" uid="uid://b4p350jv3c3hl" path="res://scripts/player/shift_shower.gd" id="29_sd4fq"]
 [ext_resource type="Texture2D" uid="uid://23uke0k47tj0" path="res://sprites/ui/ui_filled_circle.png" id="31_x2cal"]
 [ext_resource type="Script" uid="uid://uvpai4td262g" path="res://scripts/player/character_hitbox.gd" id="34_ufw8r"]
+[ext_resource type="Texture2D" uid="uid://c6fxlhyybl8mj" path="res://sprites/ui/ui_invincible.png" id="35_semgp"]
 
 [sub_resource type="SegmentShape2D" id="SegmentShape2D_hv2lo"]
 a = Vector2(-59, 0)
@@ -79,7 +80,7 @@ shader_parameter/outline_mod = -1.0
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_semgp"]
 size = Vector2(61, 101)
 
-[node name="PlayerCharacter" type="CharacterBody2D" unique_id=1327791293 node_paths=PackedStringArray("img", "Hitbox", "camera", "ui", "weapon_handler", "items", "sprites")]
+[node name="PlayerCharacter" type="CharacterBody2D" unique_id=1327791293 node_paths=PackedStringArray("img", "Hitbox", "camera", "ui", "weapon_handler", "items", "invincible_icon", "sprites")]
 collision_layer = 1030
 collision_mask = 12424
 script = ExtResource("1_kdlwy")
@@ -91,6 +92,7 @@ camera = NodePath("camera")
 ui = NodePath("camera/PlayerUi")
 weapon_handler = NodePath("weapon_manager")
 items = NodePath("ItemHandler")
+invincible_icon = NodePath("image/Invincible")
 Identify = Array[String](["", "", "The Player Character"])
 sprites = NodePath("image")
 HP = 10
@@ -194,6 +196,13 @@ material = SubResource("ShaderMaterial_sd4fq")
 script = ExtResource("14_ocs0c")
 disable_this = true
 source = NodePath("..")
+
+[node name="Invincible" type="Sprite2D" parent="image" unique_id=1136700031]
+light_mask = 0
+z_index = 2
+material = ExtResource("12_ayaf2")
+position = Vector2(0, -38)
+texture = ExtResource("35_semgp")
 
 [node name="camera" type="Camera2D" parent="." unique_id=1559194128 node_paths=PackedStringArray("follow_node", "ui")]
 script = ExtResource("5_5pd7k")

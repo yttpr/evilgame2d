@@ -229,6 +229,11 @@ func _shoot() -> void:
 	if do_charge and chargeup_sound:
 		charge_audio.stop()
 	
+	if Player.items._check_items("ShootFail", false, weapons[gun_index], self):
+		delay_tick += Player.items._check_items("FireRateDelay", shot_delay, weapons[gun_index], self)
+		mouse_down = false
+		return
+	
 	Player.items._check_items("BeforeShoot", null, weapons[gun_index], self)
 	
 	var proj : BasicProjectile = bullet.instantiate()

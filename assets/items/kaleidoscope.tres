@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://i75knb6wyk27"]
+
+[ext_resource type="Texture2D" uid="uid://dbv1k7y460u1m" path="res://sprites/items/kaleidoscope.png" id="1_06tgl"]
+[ext_resource type="Script" uid="uid://dh6hlwmakjwi6" path="res://scripts/items/uniques/pulse_charge_active.gd" id="2_qus6u"]
+[ext_resource type="Script" uid="uid://dpfdpn0uv0xmi" path="res://scripts/items/item_data.gd" id="3_vb2wm"]
+
+[resource]
+script = ExtResource("3_vb2wm")
+id = "Kaleidoscope"
+identify = Array[String](["Kaleidoscope", "Active item, Right Click to release a pulse of projectiles.", "Deals damage equal to the amount of kills made since the last pulse, up to 20. "])
+image = ExtResource("1_06tgl")
+active = true
+logic = ExtResource("2_qus6u")
+cost_type = "Cooldown"
+cost_amt = 15.0
+metadata/_custom_type_script = "uid://dpfdpn0uv0xmi"

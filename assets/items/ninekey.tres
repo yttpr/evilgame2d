@@ -7,7 +7,7 @@
 [resource]
 script = ExtResource("3_m3543")
 id = "NineKey"
-identify = Array[String](["NineKey", "30% chance for every attack to deal double damage.", "Decreases max health by 1."])
+identify = Array[String](["Nine Key", "30% chance for every attack to deal double damage.", "Decreases max health by 1."])
 image = ExtResource("1_qhiup")
 logic = ExtResource("2_vq6yv")
 addition_mod = Dictionary[String, float]({

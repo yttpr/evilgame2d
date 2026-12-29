@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://cdamo1i7thq0l"]
+
+[ext_resource type="Texture2D" uid="uid://cc6g7py8knony" path="res://sprites/items/windupkey.png" id="1_iohvn"]
+[ext_resource type="Script" uid="uid://bi1nvowhdst2y" path="res://scripts/items/uniques/nap_item.gd" id="2_ujund"]
+[ext_resource type="Script" uid="uid://dpfdpn0uv0xmi" path="res://scripts/items/item_data.gd" id="3_p06gt"]
+
+[resource]
+script = ExtResource("3_p06gt")
+id = "WindupKey"
+identify = Array[String](["Windup Key", "Not moving for 4 seconds fully reloads all weapons.", "Receive significantly more knockback. (You cannot be knocked off edges)"])
+image = ExtResource("1_iohvn")
+logic = ExtResource("2_ujund")
+multi_mod = Dictionary[String, float]({
+"PlayerInertiaDecay": 0.25,
+"PlayerKnockback": 9.0
+})
+speed = 2
+cost_type = "Danger"
+cost_amt = 4.0
+reset_player = true
+description = "Move faster."
+metadata/_custom_type_script = "uid://dpfdpn0uv0xmi"

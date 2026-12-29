@@ -1,0 +1,35 @@
+[gd_scene format=3 uid="uid://bmcfjo1tj68yo"]
+
+[ext_resource type="Script" uid="uid://cfqi0oul21vbm" path="res://scripts/weapons/moving_projectile.gd" id="1_g5wc1"]
+[ext_resource type="AudioStream" uid="uid://bo10f63fhkw4i" path="res://audio/noise/weapon/magic_snipe.ogg" id="2_dffst"]
+[ext_resource type="Material" uid="uid://deaiqobly2dbe" path="res://sprites/objects/shader/unshaded_material.tres" id="2_jqi2g"]
+[ext_resource type="Texture2D" uid="uid://ipnwblqtldl2" path="res://sprites/weapons/projectiles/spiral_bullet.png" id="3_g5wc1"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_hv2lo"]
+radius = 1.0
+
+[node name="ProjectileBullet" type="CharacterBody2D" unique_id=178175801 node_paths=PackedStringArray("img", "body")]
+collision_layer = 0
+collision_mask = 8
+script = ExtResource("1_g5wc1")
+img = NodePath("Sprite2D")
+body = NodePath(".")
+spd = 600.0
+radius = 8.0
+rot_spd = 8.0
+by_lifetime = true
+lifetime = 3.0
+tracer_width = 12.0
+shot_sound = ExtResource("2_dffst")
+audio_mod = 2.0
+make_gibs = true
+death_quote = Array[String](["\"Player ITEM ????\""])
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1458183932]
+material = ExtResource("2_jqi2g")
+scale = Vector2(0.7, 0.7)
+texture = ExtResource("3_g5wc1")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1551581519]
+z_index = 2
+shape = SubResource("CircleShape2D_hv2lo")

@@ -1,8 +1,8 @@
+Sprite2D
 BasicAudio
 AutoRotator
 Area2D
 DamageCollider
-Sprite2D
 LoopingBasicAudio
 AimReticle
 PlayerWarper
@@ -12,4 +12,3 @@ IdentifierToggleButton
 CollisionShape2D
 WeaponIconIdentifier
 RichTextLabel
-ColorRect
