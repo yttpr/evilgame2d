@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://cnsjvljmnmjto"]
+
+[ext_resource type="Texture2D" uid="uid://b5ke1q1rghep6" path="res://sprites/items/recycler.png" id="1_v1vk2"]
+[ext_resource type="Script" uid="uid://bjdwejyk8dr3p" path="res://scripts/items/uniques/recycler_item.gd" id="2_v1vk2"]
+[ext_resource type="Script" uid="uid://dpfdpn0uv0xmi" path="res://scripts/items/item_data.gd" id="3_n3bau"]
+
+[resource]
+script = ExtResource("3_n3bau")
+id = "Recycler"
+identify = Array[String](["Recycler", "\"Waste not, want not.\"", "Every 3 attacks adds 1 ammo to all unheld weapons."])
+image = ExtResource("1_v1vk2")
+logic = ExtResource("2_v1vk2")
+metadata/_custom_type_script = "uid://dpfdpn0uv0xmi"

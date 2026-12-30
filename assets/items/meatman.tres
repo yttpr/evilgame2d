@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://cqhxdkapyqa0j"]
+
+[ext_resource type="Texture2D" uid="uid://cjpicwy5u8rm4" path="res://sprites/items/meatman.png" id="1_gj8g4"]
+[ext_resource type="Script" uid="uid://dgxbwjx4ca0f" path="res://scripts/items/uniques/reload_by_nearby_item.gd" id="2_mhrvf"]
+[ext_resource type="Script" uid="uid://dpfdpn0uv0xmi" path="res://scripts/items/item_data.gd" id="3_hh6lp"]
+
+[resource]
+script = ExtResource("3_hh6lp")
+id = "Meatman"
+identify = Array[String](["Meat Man", "\"Do you ever seek forgiveness?\"", "Reload up to 200% faster for every nearby enemy."])
+image = ExtResource("1_gj8g4")
+logic = ExtResource("2_mhrvf")
+metadata/_custom_type_script = "uid://dpfdpn0uv0xmi"

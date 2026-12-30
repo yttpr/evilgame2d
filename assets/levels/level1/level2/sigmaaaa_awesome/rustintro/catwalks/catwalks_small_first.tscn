@@ -13,14 +13,17 @@
 [ext_resource type="PackedScene" uid="uid://cijv4nhbxh4w6" path="res://assets/objects/CloudGenerator.tscn" id="8_ou6fj"]
 [ext_resource type="PackedScene" uid="uid://bfgsnhq1ggd7b" path="res://assets/objects/hanging_light_dim.tscn" id="11_tnp1u"]
 [ext_resource type="PackedScene" uid="uid://wal36xx6tlk3" path="res://assets/objects/yield.tscn" id="13_ud20n"]
+[ext_resource type="Script" uid="uid://c4l3txmv6gpvl" path="res://scripts/enemy/enemy_spawner.gd" id="14_lljxq"]
+[ext_resource type="Resource" uid="uid://dmwpsg33pv6qx" path="res://assets/enemies/spawns/spawns_catwalks_flying.tres" id="15_f4rju"]
 
-[node name="Level" type="Node2D" unique_id=1232676836 node_paths=PackedStringArray("canvasmodulate")]
+[node name="Level" type="Node2D" unique_id=1232676836 node_paths=PackedStringArray("canvasmodulate", "EnemySpawnLocs")]
 y_sort_enabled = true
 script = ExtResource("1_qedca")
 canvasmodulate = NodePath("CanvasModulate")
 entries = Array[Vector2]([Vector2(64, -561)])
 songs = Array[AudioStream]([ExtResource("2_d2tud"), ExtResource("3_evmu2"), ExtResource("4_tnp1u"), ExtResource("5_jm3gi")])
 volumes = Array[float]([0.0, -3.0, -3.0, 0.0])
+EnemySpawnLocs = [NodePath("EnemySpawner"), NodePath("EnemySpawner2"), NodePath("EnemySpawner3"), NodePath("EnemySpawner4"), NodePath("EnemySpawner5"), NodePath("EnemySpawner6")]
 water_pits = true
 water_level_mod = 64.0
 
@@ -105,3 +108,51 @@ position = Vector2(3552, 768)
 
 [node name="WIP" parent="." unique_id=653630647 instance=ExtResource("13_ud20n")]
 position = Vector2(107, -380)
+
+[node name="EnemySpawner" type="Node2D" parent="." unique_id=341526157]
+position = Vector2(1117.5703, -468.1681)
+script = ExtResource("14_lljxq")
+spawn_cap = 4
+data = ExtResource("15_f4rju")
+spawn_time = 60.0
+metadata/_custom_type_script = "uid://c4l3txmv6gpvl"
+
+[node name="EnemySpawner2" type="Node2D" parent="." unique_id=1159300957]
+position = Vector2(1615, 491)
+script = ExtResource("14_lljxq")
+spawn_cap = 4
+data = ExtResource("15_f4rju")
+spawn_time = 60.0
+metadata/_custom_type_script = "uid://c4l3txmv6gpvl"
+
+[node name="EnemySpawner3" type="Node2D" parent="." unique_id=570852152]
+position = Vector2(-183, 608)
+script = ExtResource("14_lljxq")
+spawn_cap = 4
+data = ExtResource("15_f4rju")
+spawn_time = 60.0
+metadata/_custom_type_script = "uid://c4l3txmv6gpvl"
+
+[node name="EnemySpawner4" type="Node2D" parent="." unique_id=486177557]
+position = Vector2(-1842, 194)
+script = ExtResource("14_lljxq")
+spawn_cap = 4
+data = ExtResource("15_f4rju")
+spawn_time = 60.0
+metadata/_custom_type_script = "uid://c4l3txmv6gpvl"
+
+[node name="EnemySpawner5" type="Node2D" parent="." unique_id=1477129801]
+position = Vector2(-1135, -522)
+script = ExtResource("14_lljxq")
+spawn_cap = 4
+data = ExtResource("15_f4rju")
+spawn_time = 60.0
+metadata/_custom_type_script = "uid://c4l3txmv6gpvl"
+
+[node name="EnemySpawner6" type="Node2D" parent="." unique_id=1818247412]
+position = Vector2(2383, -463)
+script = ExtResource("14_lljxq")
+spawn_cap = 4
+data = ExtResource("15_f4rju")
+spawn_time = 60.0
+metadata/_custom_type_script = "uid://c4l3txmv6gpvl"

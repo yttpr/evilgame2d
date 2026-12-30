@@ -264,6 +264,9 @@ func _shoot() -> void:
 	remaining_clips[gun_index] = current_clip
 	Player.ui.Ammo._spend_loaded(1)
 	delay_tick += Player.items._check_items("FireRateDelay", shot_delay, weapons[gun_index], self)
+	
+	Player.items._check_items("AfterShoot", null, weapons[gun_index], self)
+	
 	if current_clip <= 0 and !skip_auto_reload:
 		_set_reload(true)
 	

@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="GibData" format=3 uid="uid://cykj6pq5gqnh8"]
+
+[ext_resource type="Texture2D" uid="uid://c402sdeegs6vv" path="res://sprites/ui/reload.png" id="1_4ygrn"]
+[ext_resource type="Texture2D" uid="uid://d3mhk1ce1po23" path="res://sprites/objects/gibs/metal_shrapnel_1.png" id="5_6suwo"]
+[ext_resource type="Texture2D" uid="uid://bi1h28qacx4rb" path="res://sprites/objects/gibs/metal_shard.png" id="6_mcubn"]
+[ext_resource type="Texture2D" uid="uid://b57265iewmcua" path="res://sprites/enemies/gibs/tank/bigwheel.png" id="11_1qtuu"]
+[ext_resource type="Texture2D" uid="uid://csrapa03d3hjh" path="res://sprites/enemies/gibs/tank/smallwheel.png" id="12_p5hj8"]
+[ext_resource type="Texture2D" uid="uid://u2uhlolyq0lp" path="res://sprites/enemies/gibs/tank/bolt.png" id="16_3s0hg"]
+[ext_resource type="Script" uid="uid://cg2xf6ds8o6hj" path="res://scripts/enemy/gib_data.gd" id="19_hihni"]
+
+[resource]
+script = ExtResource("19_hihni")
+coins = 1
+blood_amt = 3
+blood_color_2 = Color(0.28235295, 0.08235294, 0.08235294, 1)
+floor_blood_amt = 1
+images = Array[Texture2D]([ExtResource("1_4ygrn"), ExtResource("11_1qtuu"), ExtResource("12_p5hj8"), ExtResource("16_3s0hg"), ExtResource("5_6suwo"), ExtResource("6_mcubn")])
+img_amts = Array[int]([2, 1, 2, 2, 2, 4])
+weights = Array[float]([1.0, 1.0, 0.8, 0.8, 1.0, 0.4])
+metadata/_custom_type_script = "uid://cg2xf6ds8o6hj"

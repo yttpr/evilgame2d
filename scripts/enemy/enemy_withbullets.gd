@@ -8,6 +8,7 @@ func _die() -> void:
 	for i in bullets.size():
 		if bullets[i]:
 			#bullets[i]._cleanup()
+			bullets[i].survive = false
 			bullets[i].reparent(Manager._get_world())
 			bullets[i]._set_collision(bullets[i].source, Manager.collision_walls, Manager.collision_forEnemy)
 			bullets[i].by_lifetime = true

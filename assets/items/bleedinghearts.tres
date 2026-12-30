@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://cwxey6r0lha7k"]
+
+[ext_resource type="Texture2D" uid="uid://b67cmaqbfpbxo" path="res://sprites/items/bleedinghearts.png" id="1_5qyyg"]
+[ext_resource type="Script" uid="uid://bhgcn1i3731js" path="res://scripts/items/uniques/lowhealth_boost.gd" id="2_r4asq"]
+[ext_resource type="Script" uid="uid://dpfdpn0uv0xmi" path="res://scripts/items/item_data.gd" id="3_hipn3"]
+
+[resource]
+script = ExtResource("3_hipn3")
+id = "BleedingHearts"
+identify = Array[String](["Bleeding Hearts", "Decreases reload time relative to your missing health points.", "Increases max health by 2."])
+image = ExtResource("1_5qyyg")
+logic = ExtResource("2_r4asq")
+addition_mod = Dictionary[String, float]({
+"MaxHP": 2.0
+})
+metadata/_custom_type_script = "uid://dpfdpn0uv0xmi"

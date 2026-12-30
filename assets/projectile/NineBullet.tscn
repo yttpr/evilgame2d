@@ -1,0 +1,40 @@
+[gd_scene format=3 uid="uid://d1yb1sqk2jnvk"]
+
+[ext_resource type="Script" uid="uid://d238n15xvb3dm" path="res://scripts/weapons/force_global_rot_proj.gd" id="1_r7y8l"]
+[ext_resource type="Material" uid="uid://deaiqobly2dbe" path="res://sprites/objects/shader/unshaded_material.tres" id="2_qsd6l"]
+[ext_resource type="Texture2D" uid="uid://c4xo4q888mpp1" path="res://sprites/weapons/projectiles/sparkle_bullet.png" id="3_r7y8l"]
+[ext_resource type="Texture2D" uid="uid://biqrtg5a1d1uu" path="res://sprites/weapons/projectiles/outlines/sparkle_bullet_outline.png" id="4_qsd6l"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_hv2lo"]
+radius = 1.0
+
+[node name="ProjectileBullet" type="CharacterBody2D" unique_id=178175801 node_paths=PackedStringArray("img", "body")]
+collision_layer = 0
+collision_mask = 4
+script = ExtResource("1_r7y8l")
+max_amt = 5
+img = NodePath("Sprite2D")
+body = NodePath(".")
+radius = 16.0
+rot_spd = 5.0
+type = "Sin"
+dmg = 1
+source = "Enemy_Projectile_Clione"
+knockback_mod = 0.0
+pierce_amt = -1
+make_gibs = true
+death_quote = Array[String](["\"Ticking ever nearer...\"", "\"Nine... Eight...\"", "\"Five... Four...\"", "\"Soon.\"", "\"Ringing in my ears...\"", "\"I can hear it coming closer...\"", "\"...Tick... Tock...\"", "\"The countdown falls.\"", "It's a bomb.\"", "\"No time left\""])
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1458183932]
+z_index = 2
+material = ExtResource("2_qsd6l")
+position = Vector2(0, -46)
+texture = ExtResource("3_r7y8l")
+
+[node name="Sprite2D2" type="Sprite2D" parent="Sprite2D" unique_id=2089582780]
+z_index = 2
+material = ExtResource("2_qsd6l")
+texture = ExtResource("4_qsd6l")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1551581519]
+shape = SubResource("CircleShape2D_hv2lo")

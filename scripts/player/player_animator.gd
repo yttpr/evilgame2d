@@ -13,6 +13,7 @@ extends Sprite2D
 @export var step_change : float
 
 @export var always_animate : bool = false
+@export var always_footstep : bool = false
 @export var loop_anim_sheet : bool = false
 var loop_anim_index : int = 0
 var loop_anim_tick : float = 0
@@ -57,8 +58,12 @@ func _process(delta: float) -> void:
 			if pace <= 0:
 				if walk > 0:
 					walk = 0
+					if footstep and make_footstep and always_footstep:
+						audio._play_sound(footstep, audio_mod)
 				else:
 					walk = 1
+					if footstep and make_footstep and always_footstep:
+						audio._play_sound(footstep, audio_mod, step_change)
 				pace = walk_time
 		else:
 			walk = 1
