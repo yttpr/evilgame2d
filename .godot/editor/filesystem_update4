@@ -27,3 +27,6 @@ res://assets/items/letter_e.tres
 res://scripts/items/uniques/preventdeathitem.gd
 res://assets/items/recycler.tres
 res://assets/items/forever.tres
+res://assets/items/pools/valid_passives_pool.tres
+res://assets/items/pools/main_item_pool.tres
+res://assets/items/pools/tag_survival_pool.tres
