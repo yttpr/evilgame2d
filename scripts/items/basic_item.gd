@@ -78,9 +78,11 @@ func _process_cost() -> void:
 func _perform_active() -> void:
 	pass
 
-
+var do_destroy : bool = true
 func _destroy_item() -> void:
 	handler._break_item()
+	if !do_destroy:
+		return
 	handler._set_item(slot_index, null)
 
 func _on_destroy() -> void:
@@ -115,3 +117,16 @@ func _fail_activation() -> void:
 
 func _get_identify() -> Array[String]:
 	return data.identify
+
+func _get_cost_type() -> String:
+	return data.cost_type
+func _get_cost_amt() -> float:
+	return data.cost_amt
+
+func _get_pass_speed() -> int:
+	return data.speed
+
+func _get_slight_faster() -> bool:
+	return data.special_runfirst
+func _get_slight_slower() -> bool:
+	return data.special_runlast

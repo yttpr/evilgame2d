@@ -4,6 +4,8 @@ extends BasicItem
 
 func _process_cost() -> void:
 	super._process_cost()
+	if !do_destroy:
+		return
 	if data.cost_amt == -1.0:
 		handler._set_item(slot_index, _load_item("letter_d"))
 	elif data.cost_amt == -2.0:

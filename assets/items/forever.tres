@@ -12,4 +12,5 @@ image = ExtResource("1_mlptr")
 logic = ExtResource("2_xggef")
 speed = 3
 cost_type = "Item"
+transform_destroys = true
 metadata/_custom_type_script = "uid://dpfdpn0uv0xmi"

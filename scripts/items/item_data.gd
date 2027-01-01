@@ -26,6 +26,7 @@ extends Resource
 @export var cost_type : String
 @export var cost_amt : float
 @export var check_player_health : bool
+@export var transform_destroys : bool
 
 @export var continuous : bool = false
 
@@ -34,6 +35,8 @@ extends Resource
 @export var allow_starter_items : bool
 @export var allow_duplicate_items : bool
 @export var really_no_duplicates : bool
+@export var special_runlast : bool
+@export var special_runfirst : bool
 
 # terminal info
 @export var description : String

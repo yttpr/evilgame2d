@@ -22,7 +22,8 @@ func _pass(parameter : String, input : Variant, args : Variant, caller : Node2D)
 		handler._display_passive(slot_index, 0.5)
 		if args.type == type:
 			_process_cost()
-			handler._set_item(slot_index, _load_item(other))
+			if do_destroy:
+				handler._set_item(slot_index, _load_item(other))
 			handler.passives[slot_index].iframes += 0.05
 		return false
 	

@@ -11,7 +11,7 @@ func _pass(parameter : String, input : Variant, args : Variant, caller : Node2D)
 		_make_shield()
 		handler._display_passive(slot_index, 0.5)
 	
-	if parameter == "OnHit" and input <= 0.0:
+	if parameter == "OnHit" and handler.Player.HP <= 0:
 		handler._display_passive(slot_index, 0.5)
 		_destroy_item()
 		Manager.current_hp += 1

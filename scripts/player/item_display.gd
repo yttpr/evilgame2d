@@ -84,17 +84,17 @@ func _update_colors() -> void:
 	else:
 		active.modulate = inactive_c
 func _update_cooldowns() -> void:
-	if !Manager.Player.items.active or Manager.Player.items.active.data.cost_type != "Cooldown":
+	if !Manager.Player.items.active or Manager.Player.items.active._get_cost_type() != "Cooldown":
 		active.cooldown.scale.y = 0.0
 	elif Manager.Player.items.active.cooldown_tick > 0:
-		active.cooldown.scale.y = Manager.Player.items.active.cooldown_tick / Manager.Player.items.active.data.cost_amt
+		active.cooldown.scale.y = Manager.Player.items.active.cooldown_tick / Manager.Player.items.active._get_cost_amt()
 	else:
 		active.cooldown.scale.y = 0.0
 	for i in passives.size():
-		if !Manager.Player.items.passives[i] or (Manager.Player.items.passives[i].data.cost_type != "Cooldown" and Manager.Player.items.passives[i].data.cost_type != "AltCooldown" and Manager.Player.items.passives[i].data.cost_type != "Danger"):
+		if !Manager.Player.items.passives[i] or (Manager.Player.items.passives[i]._get_cost_type() != "Cooldown" and Manager.Player.items.passives[i]._get_cost_type() != "AltCooldown" and Manager.Player.items.passives[i]._get_cost_type() != "Danger"):
 			passives[i].cooldown.scale.y = 0.0
 		elif Manager.Player.items.passives[i].cooldown_tick > 0:
-			passives[i].cooldown.scale.y = Manager.Player.items.passives[i].cooldown_tick / Manager.Player.items.passives[i].data.cost_amt
+			passives[i].cooldown.scale.y = Manager.Player.items.passives[i].cooldown_tick / Manager.Player.items.passives[i]._get_cost_amt()
 		else:
 			passives[i].cooldown.scale.y = 0.0
 
@@ -138,7 +138,7 @@ func _set_item_data() -> void:
 		active.item.itemdata = null
 	else:
 		active.weapon.texture = Manager.Player.items.active.data.image
-		_set_item_cost(active, Manager.Player.items.active.data)
+		_set_item_cost(active, Manager.Player.items.active)
 		active.item.itemdata = Manager.Player.items.active
 	
 	for i in passives.size():
@@ -148,11 +148,11 @@ func _set_item_data() -> void:
 			passives[i].item.itemdata = null
 		else:
 			passives[i].weapon.texture = Manager.Player.items.passives[i].data.image
-			_set_item_cost(passives[i], Manager.Player.items.passives[i].data)
+			_set_item_cost(passives[i], Manager.Player.items.passives[i])
 			passives[i].item.itemdata = Manager.Player.items.passives[i]
 
-func _set_item_cost(display : WeaponPortrait, data : ItemData) -> void:
-	if data.cost_type == "Heart":
+func _set_item_cost(display : WeaponPortrait, data : BasicItem) -> void:
+	if data._get_cost_type() == "Heart":
 		display.type.texture = health_cost
 		if Manager.Player.healthtype == "Sin":
 			display.type.modulate = Manager.sin_color
@@ -160,16 +160,16 @@ func _set_item_cost(display : WeaponPortrait, data : ItemData) -> void:
 			display.type.modulate = Manager.cos_color
 		else:
 			display.type.modulate = Color.WHITE
-	elif data.cost_type == "Coin":
+	elif data._get_cost_type() == "Coin":
 		display.type.texture = coin_cost
 		display.type.modulate = Color.from_rgba8(242, 214, 0)
-	elif data.cost_type == "Cooldown":
+	elif data._get_cost_type() == "Cooldown":
 		display.type.texture = cooldown_cost
 		display.type.modulate = Color.WHITE
-	elif data.cost_type == "Item":
+	elif data._get_cost_type() == "Item":
 		display.type.texture = item_cost
 		display.type.modulate = Color.WHITE
-	elif data.cost_type == "Danger":
+	elif data._get_cost_type() == "Danger":
 		display.type.texture = danger_cost
 		display.type.modulate = Color.WHITE
 	else:

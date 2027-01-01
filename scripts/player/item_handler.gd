@@ -39,14 +39,28 @@ func _check_items(parameter : String, input : Variant, special = null, caller = 
 	var hold = input
 	if hold is float or hold is int:
 		hold += Manager._get_run_arg("PlayerPermenantStat_" + parameter, 0)
+	
+	var list = []
+	if active and active._get_slight_faster():
+		list.append(active)
+	for item in passives:
+		if item and item._get_slight_faster():
+			list.append(item)
+	if active and !active._get_slight_slower() and !active._get_slight_faster():
+		list.append(active)
+	for item in passives:
+		if item and !item._get_slight_slower() and !item._get_slight_faster():
+			list.append(item)
+	if active and active._get_slight_slower():
+		list.append(active)
+	for item in passives:
+		if item and item._get_slight_slower():
+			list.append(item)
+	
 	for i in max_item_speed + 1:
-		for item in passives:
-			if !item:
-				continue
-			if item.data.speed == i:
-				hold = item._pass(parameter, hold, special, caller)
-		if active and active.data.speed == i:
-			hold = active._pass(parameter, hold, special, caller)
+		for n in list.size():
+			if list[n]._get_pass_speed() == i:
+				hold = list[n]._pass(parameter, hold, special, caller)
 	return hold
 
 func _set_item(index : int, data : ItemData) -> void:
@@ -124,6 +138,10 @@ func _set_item(index : int, data : ItemData) -> void:
 		passives[index].trigger_displays = data.trigger_displays
 		passives[index].inert = data.inert
 		passives[index]._initialize()
+	var temp = index
+	if data and data.active:
+		temp = -1
+	_check_items("ItemsUpdated", temp, data, self)
 	_set_items()
 
 var mouse_down : bool

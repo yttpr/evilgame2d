@@ -12,5 +12,6 @@ image = ExtResource("1_p23xu")
 logic = ExtResource("2_p23xu")
 cost_type = "Item"
 cost_amt = -1.0
+transform_destroys = true
 description = "Block an instance of damage."
 metadata/_custom_type_script = "uid://dpfdpn0uv0xmi"

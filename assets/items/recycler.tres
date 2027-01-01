@@ -7,7 +7,7 @@
 [resource]
 script = ExtResource("3_n3bau")
 id = "Recycler"
-identify = Array[String](["Recycler", "\"Waste not, want not.\"", "Every 3 attacks adds 1 ammo to all unheld weapons."])
+identify = Array[String](["Recycler", "\"Waste not, want not.\"", "Every 3rd attack adds 1 ammo to all unheld weapons."])
 image = ExtResource("1_v1vk2")
 logic = ExtResource("2_v1vk2")
 metadata/_custom_type_script = "uid://dpfdpn0uv0xmi"

@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://b8aija2bonbkd"]
+
+[ext_resource type="Texture2D" uid="uid://cn662x6v1iow2" path="res://sprites/items/mimic.png" id="1_1qvyd"]
+[ext_resource type="Script" uid="uid://dsyrbdqwmoj17" path="res://scripts/items/uniques/mimic_item.gd" id="2_1qvyd"]
+[ext_resource type="Script" uid="uid://dpfdpn0uv0xmi" path="res://scripts/items/item_data.gd" id="3_ajyou"]
+
+[resource]
+script = ExtResource("3_ajyou")
+id = "Mimic"
+identify = Array[String](["Divine Atrophy", "\"Life of the homunculus\"", "Copies the effects of the left passive item, looping to the rightmost slot if in the leftmost."])
+image = ExtResource("1_1qvyd")
+logic = ExtResource("2_1qvyd")
+reset_player = true
+special_runfirst = true
+metadata/_custom_type_script = "uid://dpfdpn0uv0xmi"
