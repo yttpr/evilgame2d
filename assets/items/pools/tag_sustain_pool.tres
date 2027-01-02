@@ -16,9 +16,11 @@
 [ext_resource type="Resource" uid="uid://b6lsy2pgcslek" path="res://assets/items/springlocks.tres" id="11_vqe71"]
 [ext_resource type="Resource" uid="uid://cqhxdkapyqa0j" path="res://assets/items/meatman.tres" id="11_yw5cf"]
 [ext_resource type="Resource" uid="uid://cwxey6r0lha7k" path="res://assets/items/bleedinghearts.tres" id="12_yw5cf"]
+[ext_resource type="Resource" uid="uid://dseqtaomrx0rm" path="res://assets/items/replicator.tres" id="13_fay6k"]
+[ext_resource type="Resource" uid="uid://b8doapolwgy" path="res://assets/items/abortion.tres" id="14_cp5dx"]
 
 [resource]
 script = ExtResource("2_3ael6")
-base_pool = Array[ExtResource("1_ijsw1")]([ExtResource("2_mvp1v"), ExtResource("3_b2l0y"), ExtResource("5_paho2"), ExtResource("6_1vsm6"), ExtResource("7_gtkxm"), ExtResource("7_nfji2"), ExtResource("8_1vsm6"), ExtResource("9_gtkxm"), ExtResource("10_gtkxm"), ExtResource("11_yw5cf"), ExtResource("12_yw5cf")])
+base_pool = Array[ExtResource("1_ijsw1")]([ExtResource("2_mvp1v"), ExtResource("3_b2l0y"), ExtResource("5_paho2"), ExtResource("6_1vsm6"), ExtResource("7_gtkxm"), ExtResource("7_nfji2"), ExtResource("8_1vsm6"), ExtResource("9_gtkxm"), ExtResource("10_gtkxm"), ExtResource("11_yw5cf"), ExtResource("12_yw5cf"), ExtResource("13_fay6k"), ExtResource("14_cp5dx")])
 starters = Array[ExtResource("1_ijsw1")]([ExtResource("5_cvkbl"), ExtResource("6_lwava"), ExtResource("11_vqe71")])
 metadata/_custom_type_script = "uid://wit6uv4lanen"

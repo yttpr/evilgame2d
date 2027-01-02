@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://b37208lngofta"]
+
+[ext_resource type="Texture2D" uid="uid://crb5ilgt40x8j" path="res://sprites/items/evilnail.png" id="1_mwk1g"]
+[ext_resource type="Script" uid="uid://dapml4vgoocen" path="res://scripts/items/uniques/highest_damagebuff.gd" id="2_mwk1g"]
+[ext_resource type="Script" uid="uid://dpfdpn0uv0xmi" path="res://scripts/items/item_data.gd" id="3_scwke"]
+
+[resource]
+script = ExtResource("3_scwke")
+id = "EvilNail"
+identify = Array[String](["Nail of the Left Eye", "\"It hates you so much\"", "Increase the damage of the equipped weapon(s) with the highest base damage by 2."])
+image = ExtResource("1_mwk1g")
+logic = ExtResource("2_mwk1g")
+metadata/_custom_type_script = "uid://dpfdpn0uv0xmi"

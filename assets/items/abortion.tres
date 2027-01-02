@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://b8doapolwgy"]
+
+[ext_resource type="Texture2D" uid="uid://bmneaaolxa8pb" path="res://sprites/items/abortion.png" id="1_nb0uu"]
+[ext_resource type="Script" uid="uid://dlgc8w7d5jcu0" path="res://scripts/items/uniques/killreloads_item.gd" id="2_oicpi"]
+[ext_resource type="Script" uid="uid://dpfdpn0uv0xmi" path="res://scripts/items/item_data.gd" id="3_nfh6t"]
+
+[resource]
+script = ExtResource("3_nfh6t")
+id = "Abortion"
+identify = Array[String](["Coat Hanger", "\"...\"", "Whenever an enemy dies, progress all in-progress reloads by 3 seconds."])
+image = ExtResource("1_nb0uu")
+logic = ExtResource("2_oicpi")
+metadata/_custom_type_script = "uid://dpfdpn0uv0xmi"

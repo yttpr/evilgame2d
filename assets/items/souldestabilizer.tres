@@ -7,7 +7,7 @@
 [resource]
 script = ExtResource("3_fykfn")
 id = "SoulDestabilizer"
-identify = Array[String](["Soul Destabilizer", "\"GONE!??\"", "If a weapon's base damage is 1 or lower, increase it's clip size by 25%."])
+identify = Array[String](["Soul Destabilizer", "\"GONE!??\"", "If a weapon's base damage is 1 or lower, increase it's clip size by 50%."])
 image = ExtResource("1_f5p74")
 logic = ExtResource("2_6cta8")
 speed = 2

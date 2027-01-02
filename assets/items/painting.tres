@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://cfqiiwebm26q0"]
+
+[ext_resource type="Texture2D" uid="uid://bq3fyi5bnf1jb" path="res://sprites/items/painting.png" id="1_xnuri"]
+[ext_resource type="Script" uid="uid://fei0viv3dpjb" path="res://scripts/items/uniques/warp_active.gd" id="2_b5dxd"]
+[ext_resource type="Script" uid="uid://dpfdpn0uv0xmi" path="res://scripts/items/item_data.gd" id="3_6vy23"]
+
+[resource]
+script = ExtResource("3_6vy23")
+id = "Painting"
+identify = Array[String](["Depiction of Sorrow", "Active item, Right Click to use. Costs 2 Coins to activate.", "Warp to the cursor's position."])
+image = ExtResource("1_xnuri")
+active = true
+logic = ExtResource("2_b5dxd")
+cost_type = "Coin"
+cost_amt = 2.0
+metadata/_custom_type_script = "uid://dpfdpn0uv0xmi"

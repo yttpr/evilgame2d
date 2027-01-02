@@ -102,6 +102,7 @@ var collision_onlyPlayer : Area2D
 var collision_onlyEnemies : Area2D
 var collision_pit : Area2D
 var collision_pit_top : Area2D
+var collision_unwalkables : Area2D
 var collision_nothing : Area2D
 
 func _prep_collision_base() -> void:
@@ -166,6 +167,13 @@ func _prep_collision_base() -> void:
 	collision_pit_top.set_collision_mask_value(1, false)
 	collision_pit_top.set_collision_mask_value(13, true)
 	self.add_child(collision_pit_top)
+	
+	collision_unwalkables = Area2D.new()
+	collision_unwalkables.set_collision_mask_value(1, false)
+	collision_unwalkables.set_collision_mask_value(4, true)
+	collision_unwalkables.set_collision_mask_value(8, true)
+	collision_unwalkables.set_collision_mask_value(13, true)
+	self.add_child(collision_unwalkables)
 	
 	collision_nothing = Area2D.new()
 	collision_nothing.set_collision_mask_value(1, false)
@@ -534,6 +542,18 @@ func _check_in_pit_top(targetNode : Node2D) -> bool:
 	return false
 func _check_in_wall(pos : Vector2) -> bool:
 	var query = PhysicsRayQueryParameters2D.create(pos, pos + Vector2(0, 500), Manager.collision_walls.collision_mask)
+	query.collide_with_areas = true
+	query.collide_with_bodies = true
+	query.hit_from_inside = true
+	
+	var space_state = world.get_world_2d().direct_space_state
+	var result = space_state.intersect_ray(query);
+	
+	if result:
+		return result.position == pos or result.normal == Vector2.ZERO
+	return false
+func _check_valid_position(pos : Vector2) -> bool:
+	var query = PhysicsRayQueryParameters2D.create(pos, pos + Vector2(0, 500), Manager.collision_unwalkables.collision_mask)
 	query.collide_with_areas = true
 	query.collide_with_bodies = true
 	query.hit_from_inside = true

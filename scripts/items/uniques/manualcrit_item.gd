@@ -49,7 +49,7 @@ func _process(delta: float) -> void:
 	super._process(delta)
 	
 	if crit_queued:
-		if !audio or !audio.playing:
+		if !Manager.is_paused and (!audio or !audio.playing):
 			audio = Manager._play_oneshot(handler.Player.global_position, ResourceLoader.load("res://audio/noise/weapon/long_charge.wav"), 6, 1.7)
 			audio.reparent(handler.Player)
 			audio.global_position = handler.Player.global_position

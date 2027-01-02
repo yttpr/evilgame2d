@@ -6,10 +6,10 @@
 [resource]
 script = ExtResource("2_4fgi1")
 id = "StalkingLens"
-identify = Array[String](["Stalking Lens", "\"Through you.\"", "Increase maximum clip size on all weapons by 1."])
+identify = Array[String](["Stalking Lens", "\"Through you.\"", "Increase maximum clip size on all weapons by 2."])
 image = ExtResource("1_27wkr")
 addition_mod = Dictionary[String, float]({
-"MaxClip": 1.0
+"MaxClip": 2.0
 })
 reset_player = true
 description = "Increase maximum clip size on all weapons by 1."

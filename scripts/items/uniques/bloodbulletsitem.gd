@@ -12,6 +12,6 @@ func _pass(parameter : String, input : Variant, args : Variant, caller : Node2D)
 			if audio:
 				audio.stop()
 				audio.queue_free()
-			audio = Manager._play_oneshot(handler.Player.global_position, ResourceLoader.load("res://audio/noise/ui/ui_jingle.wav"), 10.0, randf_range(0.8, 1.0))
+			audio = Manager._play_oneshot(handler.Player.global_position, ResourceLoader.load("res://audio/noise/ui/ui_jingle.wav"), 7.5, randf_range(0.8, 1.0))
 		handler._display_passive(slot_index, 0.5)
 	return super._pass(parameter, input, args, caller)

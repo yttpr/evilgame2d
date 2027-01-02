@@ -7,7 +7,7 @@
 [resource]
 script = ExtResource("2_er388")
 id = "Martyr"
-identify = Array[String](["Martyr", "", "Immune to all damage for 7 seconds after being damaged."])
+identify = Array[String](["Martyr", "\"Don't interrupt.\"", "Immune to all damage for 7 seconds after being damaged."])
 image = ExtResource("1_2gatm")
 logic = ExtResource("2_vqlr2")
 addition_mod = Dictionary[String, float]({

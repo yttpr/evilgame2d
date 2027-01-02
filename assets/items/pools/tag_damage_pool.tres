@@ -13,8 +13,11 @@
 [ext_resource type="Resource" uid="uid://dngwh36obasoo" path="res://assets/items/secondstop.tres" id="10_n06pe"]
 [ext_resource type="Resource" uid="uid://qcih3xaued0q" path="res://assets/items/greed.tres" id="11_iwjn6"]
 [ext_resource type="Resource" uid="uid://i75knb6wyk27" path="res://assets/items/kaleidoscope.tres" id="12_ueviy"]
+[ext_resource type="Resource" uid="uid://b37208lngofta" path="res://assets/items/evilnail.tres" id="13_0icn0"]
+[ext_resource type="Resource" uid="uid://bkw02wt4wx2jc" path="res://assets/items/humanalgorithm.tres" id="14_ug6j2"]
+[ext_resource type="Resource" uid="uid://b0cqpprglsmyc" path="res://assets/items/euthanasia.tres" id="15_ceesr"]
 
 [resource]
 script = ExtResource("4_xcfej")
-base_pool = Array[ExtResource("1_0dvfh")]([ExtResource("2_akvem"), ExtResource("3_sjpwk"), ExtResource("4_sw2m7"), ExtResource("5_iwjn6"), ExtResource("6_ueviy"), ExtResource("7_0icn0"), ExtResource("8_ug6j2"), ExtResource("9_ceesr"), ExtResource("10_n06pe"), ExtResource("11_iwjn6"), ExtResource("12_ueviy")])
+base_pool = Array[ExtResource("1_0dvfh")]([ExtResource("2_akvem"), ExtResource("3_sjpwk"), ExtResource("4_sw2m7"), ExtResource("5_iwjn6"), ExtResource("6_ueviy"), ExtResource("7_0icn0"), ExtResource("8_ug6j2"), ExtResource("9_ceesr"), ExtResource("10_n06pe"), ExtResource("11_iwjn6"), ExtResource("12_ueviy"), ExtResource("13_0icn0"), ExtResource("14_ug6j2"), ExtResource("15_ceesr")])
 metadata/_custom_type_script = "uid://wit6uv4lanen"

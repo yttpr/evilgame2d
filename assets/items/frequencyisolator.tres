@@ -7,7 +7,7 @@
 [resource]
 script = ExtResource("3_80m1n")
 id = "FrequencyIsolator"
-identify = Array[String](["Frequency Isolator", "Blocks damage, on a cooldown."])
+identify = Array[String](["Frequency Isolator", "\"Somewhere in the universe...\"", "Blocks damage, on a cooldown."])
 image = ExtResource("1_gkul2")
 logic = ExtResource("2_gkul2")
 speed = 2

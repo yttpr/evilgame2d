@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://bkw02wt4wx2jc"]
+
+[ext_resource type="Texture2D" uid="uid://bpstkrh0owbdi" path="res://sprites/items/humanalgorithm.png" id="1_teirr"]
+[ext_resource type="Script" uid="uid://bsujtnjwm8iqa" path="res://scripts/items/uniques/force_shooter.gd" id="2_1alla"]
+[ext_resource type="Script" uid="uid://dpfdpn0uv0xmi" path="res://scripts/items/item_data.gd" id="3_6d2ea"]
+
+[resource]
+script = ExtResource("3_6d2ea")
+id = "HumanAlgorithm"
+identify = Array[String](["The Human Algorithm", "Active item, Right Click to use. Dealing damage from any other source refreshes this item.", "Forces the currently held weapon to fire, does not consume ammo."])
+image = ExtResource("1_teirr")
+active = true
+logic = ExtResource("2_1alla")
+cost_type = "Cooldown"
+cost_amt = 666.0
+metadata/_custom_type_script = "uid://dpfdpn0uv0xmi"

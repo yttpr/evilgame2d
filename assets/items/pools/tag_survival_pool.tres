@@ -15,10 +15,11 @@
 [ext_resource type="Resource" uid="uid://cl0gjbslrcoly" path="res://assets/items/littleflower.tres" id="11_g56em"]
 [ext_resource type="Resource" uid="uid://b8aija2bonbkd" path="res://assets/items/mimic.tres" id="12_ykmww"]
 [ext_resource type="Resource" uid="uid://cwam3pdcyiobt" path="res://assets/items/familiarbook.tres" id="13_7ds3b"]
+[ext_resource type="Resource" uid="uid://cfqiiwebm26q0" path="res://assets/items/painting.tres" id="13_syusj"]
 [ext_resource type="Resource" uid="uid://bwt0inyj3ulwm" path="res://assets/items/glasscompass.tres" id="14_s8ssd"]
 
 [resource]
 script = ExtResource("2_biq1b")
-base_pool = Array[ExtResource("1_qvpmn")]([ExtResource("2_2r7uy"), ExtResource("4_r12b8"), ExtResource("5_ykmww"), ExtResource("6_syusj"), ExtResource("7_0bdnm"), ExtResource("8_qbkhj"), ExtResource("9_stgjd"), ExtResource("10_xkvn8"), ExtResource("3_g56em"), ExtResource("11_g56em"), ExtResource("12_ykmww")])
+base_pool = Array[ExtResource("1_qvpmn")]([ExtResource("2_2r7uy"), ExtResource("4_r12b8"), ExtResource("5_ykmww"), ExtResource("6_syusj"), ExtResource("7_0bdnm"), ExtResource("8_qbkhj"), ExtResource("9_stgjd"), ExtResource("10_xkvn8"), ExtResource("3_g56em"), ExtResource("11_g56em"), ExtResource("12_ykmww"), ExtResource("13_syusj")])
 starters = Array[ExtResource("1_qvpmn")]([ExtResource("3_8f670"), ExtResource("14_s8ssd"), ExtResource("13_7ds3b")])
 metadata/_custom_type_script = "uid://wit6uv4lanen"

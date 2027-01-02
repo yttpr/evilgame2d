@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://b0cqpprglsmyc"]
+
+[ext_resource type="Texture2D" uid="uid://dmakdjnunwncu" path="res://sprites/items/euthanasia.png" id="1_5tey4"]
+[ext_resource type="Script" uid="uid://bc8bm8f8j1gh8" path="res://scripts/items/uniques/damage_builder_item.gd" id="2_440or"]
+[ext_resource type="Script" uid="uid://dpfdpn0uv0xmi" path="res://scripts/items/item_data.gd" id="3_prrlo"]
+
+[resource]
+script = ExtResource("3_prrlo")
+id = "Euthanasia"
+identify = Array[String](["Euthanasia", "Active item. Stores 1 damage every time you deal damage to an enemy, up to 7.", "Right Click to add the stored damage to your next attack. "])
+image = ExtResource("1_5tey4")
+active = true
+logic = ExtResource("2_440or")
+cost_type = "Cooldown"
+cost_amt = 20.0
+metadata/_custom_type_script = "uid://dpfdpn0uv0xmi"

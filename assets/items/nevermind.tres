@@ -7,7 +7,7 @@
 [resource]
 script = ExtResource("3_flvur")
 id = "NeverMind"
-identify = Array[String](["The Never-Mind", "", "On being damaged, produce a burst of projectiles that damage nearby enemies."])
+identify = Array[String](["The Never-Mind", "\"Audio-visual nonsense\"", "On being damaged, produce a burst of projectiles that damage nearby enemies."])
 image = ExtResource("1_uv68l")
 logic = ExtResource("2_j4jir")
 metadata/_custom_type_script = "uid://dpfdpn0uv0xmi"

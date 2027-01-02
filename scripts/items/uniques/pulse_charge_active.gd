@@ -15,6 +15,7 @@ var save_id : String
 func _initialize() -> void:
 	super._initialize()
 	save_id = "ChargePulse_"
+	_get_boost_val()
 
 func _set_boost_val(amt : int) -> void:
 	if amt > 20:

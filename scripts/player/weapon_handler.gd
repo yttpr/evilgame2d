@@ -107,6 +107,7 @@ func _set_data(data : WeaponData) -> void:
 	_set_melee(data.melee, data.melee_range)
 	if secondary:
 		secondary.texture = weapons[_alt_weapon(gun_index)].weapon_img
+	Player.items._check_items("UpdatedHeldWeapon", gun_index, data, self)
 func _alt_weapon(current : int) -> int:
 	var ret = current + 1
 	if ret >= weapons.size():
